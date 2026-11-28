@@ -1,37 +1,12 @@
 {
-  "generated_at": "2026-11-28T07:28:41.722019+00:00",
+  "generated_at": "2026-11-28T19:52:54.683514+00:00",
   "total_articles": 55,
   "coins": {
-    "LINK": {
-      "article_count": 1,
-      "avg_compound": 0.8126,
-      "overall": "BULLISH",
-      "bullish": 1,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [
-        {
-          "source": "TheBlock",
-          "title": "Fidelity files for Chainlink ETF, Musk\u2019s X wins ruling in alleged bitcoin content-farm case, and more",
-          "summary": "In today's newsletter, Fidelity files for spot Chainlink ETF; Musk's X wins ruling in alleged bitcoin content-farm case; and more.",
-          "url": "https://www.theblock.co/newsletters/the-daily/2026-11-26-fidelity-chainlink-etf-musk-x-ruling-alleged-bitcoin-content-farm-case-more-crypto-news-446755",
-          "published": "2026-11-26T05:45:00+00:00",
-          "coins": [
-            "LINK",
-            "BTC"
-          ],
-          "compound": 0.8126,
-          "label": "BULLISH",
-          "confidence": 0.8126
-        }
-      ],
-      "no_news": false
-    },
     "ETH": {
-      "article_count": 4,
-      "avg_compound": 0.2105,
+      "article_count": 3,
+      "avg_compound": 0.2464,
       "overall": "BULLISH",
-      "bullish": 4,
+      "bullish": 3,
       "bearish": 0,
       "neutral": 0,
       "top_articles": [
@@ -78,26 +53,13 @@
       "no_news": false
     },
     "BTC": {
-      "article_count": 29,
-      "avg_compound": -0.167,
+      "article_count": 27,
+      "avg_compound": -0.1537,
       "overall": "BEARISH",
       "bullish": 9,
-      "bearish": 17,
-      "neutral": 3,
+      "bearish": 16,
+      "neutral": 2,
       "top_articles": [
-        {
-          "source": "Decrypt",
-          "title": "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-          "summary": "Bitcoin and major altcoins rose slightly on Thanksgiving, but a bearish death cross suggests crypto remains weaker than stocks.",
-          "url": "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery",
-          "published": "2026-11-26T18:15:29+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.9127,
-          "label": "BEARISH",
-          "confidence": 0.9127
-        },
         {
           "source": "Bitcoin Magazine",
           "title": "Peter St. Onge: \u201cMassively Bullish\u201d for Bitcoin if Fed Abandons 2% Inflation Target",
@@ -123,16 +85,67 @@
           "compound": 0.8316,
           "label": "BULLISH",
           "confidence": 0.8316
+        },
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Bitcoin Has Become Boring, Finally",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/11/boringbitcoin-scaled.jpeg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/culture/bitcoin-has-become-boring-finally\" rel=\"nofollow\">Bitcoin Has Become Boring, Finally</a></p>\n<p>Bitcoin isn't a shiny new technology any more, it is established, and it is here to stay. </p>\n<p>This post <a href=\"https://bitcoinmagazine.com/culture/bitcoin-has-become-boring-finally\" rel=\"nofollow\">Bitcoin Has Become Boring, Finally</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/roy-sheinfeld\" rel=\"nofollow\">Roy Sheinfeld</a>.</p>",
+          "url": "https://bitcoinmagazine.com/culture/bitcoin-has-become-boring-finally",
+          "published": "2026-11-26T15:51:27+00:00",
+          "coins": [
+            "BTC"
+          ],
+          "compound": -0.8316,
+          "label": "BEARISH",
+          "confidence": 0.8316
+        }
+      ],
+      "no_news": false
+    },
+    "BNB": {
+      "article_count": 2,
+      "avg_compound": -0.0699,
+      "overall": "BEARISH",
+      "bullish": 1,
+      "bearish": 1,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/11/Binance-Says-6.34-Billion-Hack-Began-With-Fake-Job-Interview-.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack\" rel=\"nofollow\">Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack</a></p>\n<p>Binance said its withdrawal recovery work is complete and the suspension tied to the Oct. 29 hack has been fully lifted, as researchers track North Korean launderers moving the stolen funds.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack\" rel=\"nofollow\">Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack",
+          "published": "2026-11-27T18:00:00+00:00",
+          "coins": [
+            "BNB",
+            "BTC"
+          ],
+          "compound": -0.5947,
+          "label": "BEARISH",
+          "confidence": 0.5947
+        },
+        {
+          "source": "Decrypt",
+          "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
+          "summary": "Binance has restored all withdrawals after October's hack, as the U.S. says it has helped freeze, seize or return $2.9 billion of the funds.",
+          "url": "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack",
+          "published": "2026-11-27T13:24:17+00:00",
+          "coins": [
+            "BNB"
+          ],
+          "compound": 0.4549,
+          "label": "BULLISH",
+          "confidence": 0.4549
         }
       ],
       "no_news": false
     },
     "USDT": {
-      "article_count": 4,
-      "avg_compound": 0.1245,
-      "overall": "BULLISH",
+      "article_count": 5,
+      "avg_compound": 0.045,
+      "overall": "NEUTRAL",
       "bullish": 3,
-      "bearish": 1,
+      "bearish": 2,
       "neutral": 0,
       "top_articles": [
         {
@@ -178,105 +191,6 @@
       ],
       "no_news": false
     },
-    "BNB": {
-      "article_count": 3,
-      "avg_compound": 0.0869,
-      "overall": "BULLISH",
-      "bullish": 2,
-      "bearish": 1,
-      "neutral": 0,
-      "top_articles": [
-        {
-          "source": "Bitcoin Magazine",
-          "title": "Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/11/Binance-Says-6.34-Billion-Hack-Began-With-Fake-Job-Interview-.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack\" rel=\"nofollow\">Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack</a></p>\n<p>Binance said its withdrawal recovery work is complete and the suspension tied to the Oct. 29 hack has been fully lifted, as researchers track North Korean launderers moving the stolen funds.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack\" rel=\"nofollow\">Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack",
-          "published": "2026-11-27T18:00:00+00:00",
-          "coins": [
-            "BNB",
-            "BTC"
-          ],
-          "compound": -0.5947,
-          "label": "BEARISH",
-          "confidence": 0.5947
-        },
-        {
-          "source": "Decrypt",
-          "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
-          "summary": "Binance has restored all withdrawals after October's hack, as the U.S. says it has helped freeze, seize or return $2.9 billion of the funds.",
-          "url": "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack",
-          "published": "2026-11-27T13:24:17+00:00",
-          "coins": [
-            "BNB"
-          ],
-          "compound": 0.4549,
-          "label": "BULLISH",
-          "confidence": 0.4549
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
-          "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
-          "published": "2026-11-27T04:45:47+00:00",
-          "coins": [
-            "BNB"
-          ],
-          "compound": 0.4005,
-          "label": "BULLISH",
-          "confidence": 0.4005
-        }
-      ],
-      "no_news": false
-    },
-    "DOT": {
-      "article_count": 1,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "top_articles": [
-        {
-          "source": "Decrypt",
-          "title": "Before the Sell-Off, AI Stocks Showed Dot-Com-Level Bubble Signals: Study",
-          "summary": "A study of 170 years of financial journalism suggests AI stocks rivaled dot-com bubble levels, but estimates vary.",
-          "url": "https://decrypt.co/384066/before-the-sell-off-ai-stocks-showed-dot-com-level-bubble-signals-study",
-          "published": "2026-11-26T19:01:02+00:00",
-          "coins": [
-            "DOT"
-          ],
-          "compound": 0.0,
-          "label": "NEUTRAL",
-          "confidence": 0.0
-        }
-      ],
-      "no_news": false
-    },
-    "XRP": {
-      "article_count": 1,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "top_articles": [
-        {
-          "source": "CoinDesk",
-          "title": "Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins",
-          "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
-          "published": "2026-11-27T05:06:32+00:00",
-          "coins": [
-            "XRP"
-          ],
-          "compound": 0.0,
-          "label": "NEUTRAL",
-          "confidence": 0.0
-        }
-      ],
-      "no_news": false
-    },
     "ADA": {
       "article_count": 0,
       "avg_compound": 0.0,
@@ -308,6 +222,26 @@
       "no_news": true
     },
     "DOGE": {
+      "article_count": 0,
+      "avg_compound": 0.0,
+      "overall": "NEUTRAL",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [],
+      "no_news": true
+    },
+    "DOT": {
+      "article_count": 0,
+      "avg_compound": 0.0,
+      "overall": "NEUTRAL",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [],
+      "no_news": true
+    },
+    "LINK": {
       "article_count": 0,
       "avg_compound": 0.0,
       "overall": "NEUTRAL",
@@ -388,6 +322,16 @@
       "no_news": true
     },
     "USDC": {
+      "article_count": 0,
+      "avg_compound": 0.0,
+      "overall": "NEUTRAL",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [],
+      "no_news": true
+    },
+    "XRP": {
       "article_count": 0,
       "avg_compound": 0.0,
       "overall": "NEUTRAL",
@@ -477,6 +421,28 @@
       "confidence": 0.4588
     },
     {
+      "source": "CoinDesk",
+      "title": "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it.",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+      "published": "2026-11-28T14:00:00+00:00",
+      "coins": [],
+      "compound": 0.3612,
+      "label": "BULLISH",
+      "confidence": 0.3612
+    },
+    {
+      "source": "TheBlock",
+      "title": "CZ says Netflix\u2019s \u2018The Altruists\u2019 is \u2018basically defamation,\u2019 says he is talking to lawyers",
+      "summary": "Zhao said the show may be trying to shift public perception ahead of a possible pardon push for convicted FTX founder Sam Bankman-Fried.",
+      "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
+      "published": "2026-11-28T15:16:48+00:00",
+      "coins": [],
+      "compound": 0.3182,
+      "label": "BULLISH",
+      "confidence": 0.3182
+    },
+    {
       "source": "Decrypt",
       "title": "OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims",
       "summary": "The ChatGPT maker\u2019s counterclaims flip the script on a dispute Apple started in July, alleging the iPhone maker took its trade secrets and pressured shared hardware suppliers to freeze it out of the AI-device race.",
@@ -499,15 +465,26 @@
       "confidence": 0.2263
     },
     {
-      "source": "Decrypt",
-      "title": "What Is Self-Custody? How to Hold Your Own Crypto Keys",
-      "summary": "Self-custody means holding your own crypto instead of trusting an exchange. Here's how it works, the wallets involved and the risks.",
-      "url": "https://decrypt.co/resources/what-is-self-custody-how-to-hold-your-own-crypto-keys",
-      "published": "2026-11-26T21:01:03+00:00",
+      "source": "CoinDesk",
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "summary": "",
+      "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+      "published": "2026-11-28T09:32:51+00:00",
       "coins": [],
-      "compound": 0.1531,
+      "compound": -0.2023,
+      "label": "BEARISH",
+      "confidence": 0.2023
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "summary": "Japan\u2019s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
+      "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+      "published": "2026-11-28T17:01:02+00:00",
+      "coins": [],
+      "compound": 0.128,
       "label": "BULLISH",
-      "confidence": 0.1531
+      "confidence": 0.128
     },
     {
       "source": "TheBlock",
@@ -532,11 +509,33 @@
       "confidence": 0.1027
     },
     {
+      "source": "Decrypt",
+      "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+      "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
+      "url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+      "published": "2026-11-28T18:01:02+00:00",
+      "coins": [],
+      "compound": -0.0772,
+      "label": "BEARISH",
+      "confidence": 0.0772
+    },
+    {
       "source": "CoinDesk",
       "title": "Brazil\u2019s stock exchange teams up with major banks to launch real-pegged stablecoin",
       "summary": "",
       "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
       "published": "2026-11-27T10:51:27+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "Decrypt",
+      "title": "Russia Is Turning Pigeons Into Cyborg Drones\u2014and You Can Now Hire Them",
+      "summary": "A Russian neurotechnology company is taking commercial orders for brain-implanted pigeons that it says can follow remote commands and fly for more than 10 hours.",
+      "url": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
+      "published": "2026-11-28T14:01:02+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
