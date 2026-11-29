@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T07:00:25.725120+00:00",
+  "generated_at": "2026-11-29T20:20:35.597715+00:00",
   "total_articles": 55,
   "coins": {
     "ETH": {
-      "article_count": 3,
-      "avg_compound": 0.2464,
+      "article_count": 2,
+      "avg_compound": 0.3056,
       "overall": "BULLISH",
-      "bullish": 3,
+      "bullish": 2,
       "bearish": 0,
       "neutral": 0,
       "top_articles": [
@@ -35,26 +35,13 @@
           "compound": 0.25,
           "label": "BULLISH",
           "confidence": 0.25
-        },
-        {
-          "source": "Decrypt",
-          "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-          "summary": "Core developers will ship Glamsterdam's contested gas changes unaltered, after security concerns halted the Hoodi fork in October.",
-          "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
-          "published": "2026-11-27T10:15:51+00:00",
-          "coins": [
-            "ETH"
-          ],
-          "compound": 0.128,
-          "label": "BULLISH",
-          "confidence": 0.128
         }
       ],
       "no_news": false
     },
     "BTC": {
       "article_count": 25,
-      "avg_compound": -0.1578,
+      "avg_compound": -0.1834,
       "overall": "BEARISH",
       "bullish": 8,
       "bearish": 15,
@@ -154,12 +141,12 @@
       "no_news": false
     },
     "BNB": {
-      "article_count": 3,
-      "avg_compound": -0.0039,
+      "article_count": 4,
+      "avg_compound": -0.0029,
       "overall": "NEUTRAL",
       "bullish": 2,
       "bearish": 1,
-      "neutral": 0,
+      "neutral": 1,
       "top_articles": [
         {
           "source": "Bitcoin Magazine",
@@ -401,28 +388,6 @@
       "confidence": 0.4939
     },
     {
-      "source": "CoinDesk",
-      "title": "Monero suffers biggest single-day slide in over 5 months. Here\u2019s why",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/11/27/monero-suffers-biggest-single-day-slide-in-over-5-months-here-s-why",
-      "published": "2026-11-27T07:33:01+00:00",
-      "coins": [],
-      "compound": -0.4767,
-      "label": "BEARISH",
-      "confidence": 0.4767
-    },
-    {
-      "source": "TheBlock",
-      "title": "Switzerland approves 57 jurisdictions for crypto data exchange from 2028",
-      "summary": "The Swiss Federal Council cleared 57 potential partners for cryptoasset tax-information exchanges beginning in 2028.",
-      "url": "https://www.theblock.co/news/regulation/2026-11-26-switzerland-approves-57-jurisdictions-for-crypto-data-exchange-from-2028-446821",
-      "published": "2026-11-26T09:40:41+00:00",
-      "coins": [],
-      "compound": 0.4767,
-      "label": "BULLISH",
-      "confidence": 0.4767
-    },
-    {
       "source": "Decrypt",
       "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake",
       "summary": "Banned Nvidia racks were found at a Shanghai data center tied to Alice Huang, as Trump said the U.S. could still take a stake in the firm.",
@@ -476,6 +441,17 @@
       "compound": 0.2263,
       "label": "BULLISH",
       "confidence": 0.2263
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "summary": "",
+      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "published": "2026-11-29T18:27:05+00:00",
+      "coins": [],
+      "compound": 0.2023,
+      "label": "BULLISH",
+      "confidence": 0.2023
     },
     {
       "source": "CoinDesk",
@@ -545,6 +521,17 @@
     },
     {
       "source": "Decrypt",
+      "title": "What Is Qwen? A Guide to Alibaba\u2019s AI Model Family",
+      "summary": "Alibaba\u2019s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here\u2019s how it overtook Meta\u2019s Llama, how its models work, and which ones you should use right now.",
+      "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+      "published": "2026-11-29T16:01:02+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "Decrypt",
       "title": "Russia Is Turning Pigeons Into Cyborg Drones\u2014and You Can Now Hire Them",
       "summary": "A Russian neurotechnology company is taking commercial orders for brain-implanted pigeons that it says can follow remote commands and fly for more than 10 hours.",
       "url": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
@@ -566,11 +553,11 @@
       "confidence": 0.0
     },
     {
-      "source": "Decrypt",
-      "title": "Vibecoded GTA 6 PC Ports Are Now Rendering In-Game Graphics Despite Take-Two Crackdown",
-      "summary": "Some unofficial ports now hit around 20 frames per second, as developers move their work into private communities to dodge takedowns.",
-      "url": "https://decrypt.co/384061/vibecoded-gta-6-pc-ports-are-now-rendering-in-game-graphics-despite-take-two-crackdown",
-      "published": "2026-11-26T22:01:02+00:00",
+      "source": "TheBlock",
+      "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+      "summary": "Anthropic engineer Steve Weis, who drew attention to the group, said the group was not formed by the frontier AI lab.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+      "published": "2026-11-29T19:53:07+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
