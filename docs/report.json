@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-11-29T20:20:35.597715+00:00",
+  "generated_at": "2026-11-30T07:49:25.950837+00:00",
   "total_articles": 55,
   "coins": {
+    "XRP": {
+      "article_count": 1,
+      "avg_compound": 0.7717,
+      "overall": "BULLISH",
+      "bullish": 1,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "CoinDesk",
+          "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+          "summary": "",
+          "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+          "published": "2026-11-30T05:13:26+00:00",
+          "coins": [
+            "XRP"
+          ],
+          "compound": 0.7717,
+          "label": "BULLISH",
+          "confidence": 0.7717
+        }
+      ],
+      "no_news": false
+    },
     "ETH": {
       "article_count": 2,
       "avg_compound": 0.3056,
@@ -41,11 +65,11 @@
     },
     "BTC": {
       "article_count": 25,
-      "avg_compound": -0.1834,
+      "avg_compound": -0.1934,
       "overall": "BEARISH",
-      "bullish": 8,
+      "bullish": 7,
       "bearish": 15,
-      "neutral": 2,
+      "neutral": 3,
       "top_articles": [
         {
           "source": "Bitcoin Magazine",
@@ -90,11 +114,11 @@
       "no_news": false
     },
     "USDT": {
-      "article_count": 6,
-      "avg_compound": 0.0375,
-      "overall": "NEUTRAL",
+      "article_count": 5,
+      "avg_compound": 0.1367,
+      "overall": "BULLISH",
       "bullish": 3,
-      "bearish": 2,
+      "bearish": 1,
       "neutral": 1,
       "top_articles": [
         {
@@ -112,19 +136,6 @@
           "confidence": 0.5106
         },
         {
-          "source": "CoinDesk",
-          "title": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
-          "summary": "",
-          "url": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
-          "published": "2026-11-27T10:00:00+00:00",
-          "coins": [
-            "USDT"
-          ],
-          "compound": -0.4588,
-          "label": "BEARISH",
-          "confidence": 0.4588
-        },
-        {
           "source": "TheBlock",
           "title": "Tether buys $10 million of Bitdeer shares as stock hovers near all-time low",
           "summary": "USDT issuer Tether spent about $10 million earlier this week to acquire 3.72 million Bitdeer Class A ordinary shares.",
@@ -136,6 +147,19 @@
           "compound": 0.3182,
           "label": "BULLISH",
           "confidence": 0.3182
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+          "summary": "",
+          "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+          "published": "2026-11-28T16:01:54+00:00",
+          "coins": [
+            "USDT"
+          ],
+          "compound": -0.2732,
+          "label": "BEARISH",
+          "confidence": 0.2732
         }
       ],
       "no_news": false
@@ -330,16 +354,6 @@
       "neutral": 0,
       "top_articles": [],
       "no_news": true
-    },
-    "XRP": {
-      "article_count": 0,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [],
-      "no_news": true
     }
   },
   "uncategorised": [
@@ -433,17 +447,6 @@
     },
     {
       "source": "CoinDesk",
-      "title": "Injective asks SEC to allow order books for tokenized stock trading",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-      "published": "2026-11-27T11:07:17+00:00",
-      "coins": [],
-      "compound": 0.2263,
-      "label": "BULLISH",
-      "confidence": 0.2263
-    },
-    {
-      "source": "CoinDesk",
       "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
       "summary": "",
       "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
@@ -487,17 +490,6 @@
       "confidence": 0.1027
     },
     {
-      "source": "TheBlock",
-      "title": "\u2018The time to prepare for a cryptographic breakthrough is before it happens\u2019: Zcash team urges faster deprecation of legacy shielded pool",
-      "summary": "Zakura wants Zcash to disable Sapling deposits over speculative concerns about AI-assisted mathematical breakthroughs.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-11-26-the-time-to-prepare-for-a-cryptographic-breakthrough-is-before-it-happens-zcash-team-urges-faster-deprecation-of-legacy-shielded-pool-447000",
-      "published": "2026-11-26T13:22:47+00:00",
-      "coins": [],
-      "compound": 0.1027,
-      "label": "BULLISH",
-      "confidence": 0.1027
-    },
-    {
       "source": "Decrypt",
       "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
       "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
@@ -510,10 +502,21 @@
     },
     {
       "source": "CoinDesk",
-      "title": "Brazil\u2019s stock exchange teams up with major banks to launch real-pegged stablecoin",
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
       "summary": "",
-      "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-      "published": "2026-11-27T10:51:27+00:00",
+      "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+      "published": "2026-11-29T22:37:00+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Prediction market court moves will take some time: State of Crypto",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+      "published": "2026-11-29T22:22:44+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
@@ -547,6 +550,17 @@
       "summary": "Modders have added multiplayer to an unofficial PC port and unlocked higher frame rates on jailbroken consoles.",
       "url": "https://decrypt.co/384138/ai-powered-gta-6-pc-ports-now-have-multiplayer-as-modders-unlock-30-and-60-fps",
       "published": "2026-11-27T16:21:40+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "TheBlock",
+      "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
+      "summary": "Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies.",
+      "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
+      "published": "2026-11-29T21:21:22+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
