@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-05T07:20:14.532854+00:00",
+  "generated_at": "2026-12-05T20:16:55.215346+00:00",
   "total_articles": 55,
   "coins": {
     "XRP": {
       "article_count": 1,
-      "avg_compound": 0.5859,
+      "avg_compound": 0.5267,
       "overall": "BULLISH",
       "bullish": 1,
       "bearish": 0,
       "neutral": 0,
       "top_articles": [
         {
-          "source": "TheBlock",
-          "title": "Ripple CEO says firm \u2018moving faster\u2019 to make XRP \u2018quantum-safe\u2019 as crypto scrambles to upgrade security",
-          "summary": "Ripple is bringing forward its quantum security plans as blockchains and exchanges prepare to replace some cryptographic systems.",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
-          "published": "2026-12-04T13:59:19+00:00",
+          "source": "Decrypt",
+          "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+          "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+          "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+          "published": "2026-12-05T17:01:02+00:00",
           "coins": [
             "XRP"
           ],
-          "compound": 0.5859,
+          "compound": 0.5267,
           "label": "BULLISH",
-          "confidence": 0.5859
+          "confidence": 0.5267
         }
       ],
       "no_news": false
     },
     "BTC": {
-      "article_count": 38,
-      "avg_compound": -0.2753,
+      "article_count": 36,
+      "avg_compound": -0.2821,
       "overall": "BEARISH",
-      "bullish": 5,
-      "bearish": 28,
-      "neutral": 5,
+      "bullish": 4,
+      "bearish": 26,
+      "neutral": 6,
       "top_articles": [
         {
           "source": "Bitcoin Magazine",
@@ -277,6 +277,17 @@
   "uncategorised": [
     {
       "source": "TheBlock",
+      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "summary": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
+      "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+      "published": "2026-12-05T16:46:36+00:00",
+      "coins": [],
+      "compound": 0.8779,
+      "label": "BULLISH",
+      "confidence": 0.8779
+    },
+    {
+      "source": "TheBlock",
       "title": "CFTC moves to cement sports betting oversight with public interest rule",
       "summary": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming.",
       "url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
@@ -285,28 +296,6 @@
       "compound": -0.8225,
       "label": "BEARISH",
       "confidence": 0.8225
-    },
-    {
-      "source": "TheBlock",
-      "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
-      "summary": "The Hyperliquid Policy Center argues perpetuals are futures, not swaps, in the CFTC's court fight with CME Group.",
-      "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
-      "published": "2026-12-04T15:41:36+00:00",
-      "coins": [],
-      "compound": -0.7717,
-      "label": "BEARISH",
-      "confidence": 0.7717
-    },
-    {
-      "source": "Decrypt",
-      "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-      "summary": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.",
-      "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-      "published": "2026-12-03T21:16:02+00:00",
-      "coins": [],
-      "compound": 0.7332,
-      "label": "BULLISH",
-      "confidence": 0.7332
     },
     {
       "source": "CoinDesk",
@@ -354,6 +343,28 @@
     },
     {
       "source": "CoinDesk",
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "published": "2026-12-05T16:10:48+00:00",
+      "coins": [],
+      "compound": -0.5574,
+      "label": "BEARISH",
+      "confidence": 0.5574
+    },
+    {
+      "source": "CoinDesk",
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+      "published": "2026-12-05T14:28:51+00:00",
+      "coins": [],
+      "compound": -0.5574,
+      "label": "BEARISH",
+      "confidence": 0.5574
+    },
+    {
+      "source": "CoinDesk",
       "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
       "summary": "",
       "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
@@ -362,6 +373,17 @@
       "compound": 0.5574,
       "label": "BULLISH",
       "confidence": 0.5574
+    },
+    {
+      "source": "Decrypt",
+      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
+      "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
+      "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+      "published": "2026-12-05T16:01:02+00:00",
+      "coins": [],
+      "compound": 0.5423,
+      "label": "BULLISH",
+      "confidence": 0.5423
     },
     {
       "source": "Decrypt",
@@ -386,17 +408,6 @@
       "confidence": 0.4939
     },
     {
-      "source": "CoinDesk",
-      "title": "Quantum security scare aside, don\u2019t forget the dollar and U.S. payrolls data",
-      "summary": "",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-      "published": "2026-12-04T12:17:26+00:00",
-      "coins": [],
-      "compound": -0.4019,
-      "label": "BEARISH",
-      "confidence": 0.4019
-    },
-    {
       "source": "Decrypt",
       "title": "Your Coins Are Fine? OpenAI and Anthropic Haven\u2019t Broken RSA Encryption: Report",
       "summary": "New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact.",
@@ -409,10 +420,21 @@
     },
     {
       "source": "CoinDesk",
-      "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
       "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
-      "published": "2026-12-04T11:01:10+00:00",
+      "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+      "published": "2026-12-05T13:00:00+00:00",
+      "coins": [],
+      "compound": -0.0516,
+      "label": "BEARISH",
+      "confidence": 0.0516
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+      "published": "2026-12-05T09:00:00+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
