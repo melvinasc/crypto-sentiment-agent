@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:16:55.215346+00:00",
+  "generated_at": "2026-12-06T07:07:12.379204+00:00",
   "total_articles": 55,
   "coins": {
     "XRP": {
@@ -26,13 +26,37 @@
       ],
       "no_news": false
     },
+    "BNB": {
+      "article_count": 1,
+      "avg_compound": -0.4552,
+      "overall": "BEARISH",
+      "bullish": 0,
+      "bearish": 1,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "TheBlock",
+          "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+          "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+          "published": "2026-12-05T21:31:28+00:00",
+          "coins": [
+            "BNB"
+          ],
+          "compound": -0.4552,
+          "label": "BEARISH",
+          "confidence": 0.4552
+        }
+      ],
+      "no_news": false
+    },
     "BTC": {
-      "article_count": 36,
-      "avg_compound": -0.2821,
+      "article_count": 35,
+      "avg_compound": -0.2902,
       "overall": "BEARISH",
       "bullish": 4,
       "bearish": 26,
-      "neutral": 6,
+      "neutral": 5,
       "top_articles": [
         {
           "source": "Bitcoin Magazine",
@@ -124,16 +148,6 @@
       "no_news": true
     },
     "AVAX": {
-      "article_count": 0,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [],
-      "no_news": true
-    },
-    "BNB": {
       "article_count": 0,
       "avg_compound": 0.0,
       "overall": "NEUTRAL",
