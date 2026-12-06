@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:07:12.379204+00:00",
+  "generated_at": "2026-12-06T20:17:51.271682+00:00",
   "total_articles": 55,
   "coins": {
     "XRP": {
@@ -52,12 +52,25 @@
     },
     "BTC": {
       "article_count": 35,
-      "avg_compound": -0.2902,
+      "avg_compound": -0.3639,
       "overall": "BEARISH",
-      "bullish": 4,
-      "bearish": 26,
+      "bullish": 2,
+      "bearish": 28,
       "neutral": 5,
       "top_articles": [
+        {
+          "source": "Bitcoin Magazine",
+          "title": "\u2018Rich Dad Poor Dad\u2019 Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Pics-56.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai\" rel=\"nofollow\">&#8216;Rich Dad Poor Dad&#8217; Author Robert Kiyosaki Dumps Bitcoin Over AI Fears</a></p>\n<p>The \"Rich Dad Poor Dad\" author said he sold all his crypto after being told AI could hack it, weeks after saying he was waiting to buy more bitcoin.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai\" rel=\"nofollow\">&#8216;Rich Dad Poor Dad&#8217; Author Robert Kiyosaki Dumps Bitcoin Over AI Fears</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
+          "published": "2026-12-06T18:00:00+00:00",
+          "coins": [
+            "BTC"
+          ],
+          "compound": -0.9666,
+          "label": "BEARISH",
+          "confidence": 0.9666
+        },
         {
           "source": "Bitcoin Magazine",
           "title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
@@ -70,19 +83,6 @@
           "compound": -0.9442,
           "label": "BEARISH",
           "confidence": 0.9442
-        },
-        {
-          "source": "Bitcoin Magazine",
-          "title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Crashes-15-to-Two-Year-Low-as-Quantum-Fears-Spread.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000\" rel=\"nofollow\">Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears</a></p>\n<p>Standard Chartered cut its year-end bitcoin target to $60,000 from $100,000 and halved its forecasts through 2030, citing AI and quantum risks to wallets with exposed public keys.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000\" rel=\"nofollow\">Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000",
-          "published": "2026-12-04T19:56:15+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.9118,
-          "label": "BEARISH",
-          "confidence": 0.9118
         },
         {
           "source": "Bitcoin Magazine",
@@ -101,38 +101,51 @@
       "no_news": false
     },
     "ETH": {
-      "article_count": 2,
-      "avg_compound": 0.1442,
-      "overall": "BULLISH",
+      "article_count": 3,
+      "avg_compound": -0.249,
+      "overall": "BEARISH",
       "bullish": 1,
-      "bearish": 1,
+      "bearish": 2,
       "neutral": 0,
       "top_articles": [
         {
-          "source": "CoinDesk",
-          "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-          "summary": "",
-          "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-          "published": "2026-12-04T15:10:31+00:00",
+          "source": "Decrypt",
+          "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+          "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+          "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+          "published": "2026-12-06T15:18:20+00:00",
           "coins": [
             "ETH"
           ],
-          "compound": 0.34,
-          "label": "BULLISH",
-          "confidence": 0.34
+          "compound": -0.6369,
+          "label": "BEARISH",
+          "confidence": 0.6369
         },
         {
           "source": "TheBlock",
-          "title": "\u2018Big comms failure\u2019: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
-          "summary": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment.",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
-          "published": "2026-12-04T16:16:47+00:00",
+          "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+          "summary": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+          "published": "2026-12-06T17:14:44+00:00",
           "coins": [
             "ETH"
           ],
-          "compound": -0.0516,
+          "compound": -0.2382,
           "label": "BEARISH",
-          "confidence": 0.0516
+          "confidence": 0.2382
+        },
+        {
+          "source": "TheBlock",
+          "title": "Vitalik Buterin says cryptography behind Ethereum\u2019s validators is \u2018no longer comfortably safe\u2019",
+          "summary": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"",
+          "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+          "published": "2026-12-06T20:13:40+00:00",
+          "coins": [
+            "ETH"
+          ],
+          "compound": 0.128,
+          "label": "BULLISH",
+          "confidence": 0.128
         }
       ],
       "no_news": false
@@ -323,17 +336,6 @@
       "confidence": 0.6808
     },
     {
-      "source": "Decrypt",
-      "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
-      "summary": "Nvidia's CEO conceded chips were being smuggled into China, as Elizabeth Warren accused him of lying to Congress and Trump hedged his support.",
-      "url": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
-      "published": "2026-12-04T10:36:15+00:00",
-      "coins": [],
-      "compound": -0.6597,
-      "label": "BEARISH",
-      "confidence": 0.6597
-    },
-    {
       "source": "TheBlock",
       "title": "AI threat is \u2018equally, if not more worrisome\u2019 than quantum threat, Aptos CEO says",
       "summary": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades.",
@@ -343,17 +345,6 @@
       "compound": -0.6597,
       "label": "BEARISH",
       "confidence": 0.6597
-    },
-    {
-      "source": "CoinDesk",
-      "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-      "published": "2026-12-04T13:32:32+00:00",
-      "coins": [],
-      "compound": -0.6369,
-      "label": "BEARISH",
-      "confidence": 0.6369
     },
     {
       "source": "CoinDesk",
@@ -422,15 +413,26 @@
       "confidence": 0.4939
     },
     {
-      "source": "Decrypt",
-      "title": "Your Coins Are Fine? OpenAI and Anthropic Haven\u2019t Broken RSA Encryption: Report",
-      "summary": "New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact.",
-      "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
-      "published": "2026-12-03T22:06:03+00:00",
+      "source": "CoinDesk",
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "published": "2026-12-06T19:30:00+00:00",
       "coins": [],
-      "compound": -0.1406,
+      "compound": -0.4215,
       "label": "BEARISH",
-      "confidence": 0.1406
+      "confidence": 0.4215
+    },
+    {
+      "source": "Decrypt",
+      "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+      "summary": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do.",
+      "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+      "published": "2026-12-06T14:01:02+00:00",
+      "coins": [],
+      "compound": 0.34,
+      "label": "BULLISH",
+      "confidence": 0.34
     },
     {
       "source": "CoinDesk",
