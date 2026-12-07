@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T20:17:51.271682+00:00",
+  "generated_at": "2026-12-07T07:43:54.554180+00:00",
   "total_articles": 55,
   "coins": {
     "XRP": {
-      "article_count": 1,
-      "avg_compound": 0.5267,
+      "article_count": 2,
+      "avg_compound": 0.4334,
       "overall": "BULLISH",
-      "bullish": 1,
+      "bullish": 2,
       "bearish": 0,
       "neutral": 0,
       "top_articles": [
@@ -22,40 +22,29 @@
           "compound": 0.5267,
           "label": "BULLISH",
           "confidence": 0.5267
-        }
-      ],
-      "no_news": false
-    },
-    "BNB": {
-      "article_count": 1,
-      "avg_compound": -0.4552,
-      "overall": "BEARISH",
-      "bullish": 0,
-      "bearish": 1,
-      "neutral": 0,
-      "top_articles": [
+        },
         {
-          "source": "TheBlock",
-          "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
-          "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
-          "published": "2026-12-05T21:31:28+00:00",
+          "source": "CoinDesk",
+          "title": "XRP Ledger tests quantum-safe security without restarting its network",
+          "summary": "",
+          "url": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
+          "published": "2026-12-07T05:02:08+00:00",
           "coins": [
-            "BNB"
+            "XRP"
           ],
-          "compound": -0.4552,
-          "label": "BEARISH",
-          "confidence": 0.4552
+          "compound": 0.34,
+          "label": "BULLISH",
+          "confidence": 0.34
         }
       ],
       "no_news": false
     },
     "BTC": {
-      "article_count": 35,
-      "avg_compound": -0.3639,
+      "article_count": 34,
+      "avg_compound": -0.3708,
       "overall": "BEARISH",
       "bullish": 2,
-      "bearish": 28,
+      "bearish": 27,
       "neutral": 5,
       "top_articles": [
         {
@@ -96,6 +85,44 @@
           "compound": -0.891,
           "label": "BEARISH",
           "confidence": 0.891
+        }
+      ],
+      "no_news": false
+    },
+    "BNB": {
+      "article_count": 2,
+      "avg_compound": -0.2662,
+      "overall": "BEARISH",
+      "bullish": 0,
+      "bearish": 2,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "TheBlock",
+          "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+          "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+          "published": "2026-12-05T21:31:28+00:00",
+          "coins": [
+            "BNB"
+          ],
+          "compound": -0.4552,
+          "label": "BEARISH",
+          "confidence": 0.4552
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+          "summary": "",
+          "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
+          "published": "2026-12-07T04:39:32+00:00",
+          "coins": [
+            "BNB",
+            "BTC"
+          ],
+          "compound": -0.0772,
+          "label": "BEARISH",
+          "confidence": 0.0772
         }
       ],
       "no_news": false
@@ -315,28 +342,6 @@
     },
     {
       "source": "TheBlock",
-      "title": "CFTC moves to cement sports betting oversight with public interest rule",
-      "summary": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
-      "published": "2026-12-04T16:49:11+00:00",
-      "coins": [],
-      "compound": -0.8225,
-      "label": "BEARISH",
-      "confidence": 0.8225
-    },
-    {
-      "source": "CoinDesk",
-      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-      "published": "2026-12-04T17:11:04+00:00",
-      "coins": [],
-      "compound": 0.6808,
-      "label": "BULLISH",
-      "confidence": 0.6808
-    },
-    {
-      "source": "TheBlock",
       "title": "AI threat is \u2018equally, if not more worrisome\u2019 than quantum threat, Aptos CEO says",
       "summary": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades.",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
@@ -366,17 +371,6 @@
       "coins": [],
       "compound": -0.5574,
       "label": "BEARISH",
-      "confidence": 0.5574
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-      "published": "2026-12-04T23:08:22+00:00",
-      "coins": [],
-      "compound": 0.5574,
-      "label": "BULLISH",
       "confidence": 0.5574
     },
     {
@@ -424,6 +418,28 @@
       "confidence": 0.4215
     },
     {
+      "source": "CoinDesk",
+      "title": "U.K. Highstreet lender Lloyds Bank joins the FCA\u2019s crypto asset register",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register",
+      "published": "2026-12-07T05:15:43+00:00",
+      "coins": [],
+      "compound": 0.3612,
+      "label": "BULLISH",
+      "confidence": 0.3612
+    },
+    {
+      "source": "TheBlock",
+      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "summary": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+      "published": "2026-12-06T21:53:21+00:00",
+      "coins": [],
+      "compound": -0.3612,
+      "label": "BEARISH",
+      "confidence": 0.3612
+    },
+    {
       "source": "Decrypt",
       "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
       "summary": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do.",
@@ -444,6 +460,17 @@
       "compound": -0.0516,
       "label": "BEARISH",
       "confidence": 0.0516
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+      "summary": "",
+      "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+      "published": "2026-12-07T04:54:08+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
     },
     {
       "source": "CoinDesk",
