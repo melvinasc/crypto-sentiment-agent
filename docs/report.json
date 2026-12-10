@@ -1,101 +1,38 @@
 {
-  "generated_at": "2026-12-10T02:48:51.739295+00:00",
+  "generated_at": "2026-12-10T22:21:05.873317+00:00",
   "total_articles": 55,
   "coins": {
-    "XRP": {
-      "article_count": 2,
-      "avg_compound": 0.2997,
+    "AVAX": {
+      "article_count": 1,
+      "avg_compound": 0.6369,
       "overall": "BULLISH",
       "bullish": 1,
       "bearish": 0,
-      "neutral": 1,
+      "neutral": 0,
       "top_articles": [
         {
           "source": "TheBlock",
-          "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
-          "summary": "In a letter released by the Blockchain Association, the signatories said they were committing to protecting the blockchain ecosystem.",
-          "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
-          "published": "2026-12-09T19:27:10+00:00",
+          "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+          "summary": "Clear Street will use an Avalanche-based settlement ledger to instantly settle trades between sellers and buyers on the ATS.",
+          "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+          "published": "2026-12-10T14:00:00+00:00",
           "coins": [
-            "XRP"
+            "AVAX"
           ],
-          "compound": 0.5994,
+          "compound": 0.6369,
           "label": "BULLISH",
-          "confidence": 0.5994
-        },
-        {
-          "source": "Decrypt",
-          "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-          "summary": "Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.",
-          "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
-          "published": "2026-12-09T19:28:03+00:00",
-          "coins": [
-            "XRP"
-          ],
-          "compound": 0.0,
-          "label": "NEUTRAL",
-          "confidence": 0.0
-        }
-      ],
-      "no_news": false
-    },
-    "BTC": {
-      "article_count": 27,
-      "avg_compound": -0.2468,
-      "overall": "BEARISH",
-      "bullish": 8,
-      "bearish": 17,
-      "neutral": 2,
-      "top_articles": [
-        {
-          "source": "Bitcoin Magazine",
-          "title": "French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/French-Lawmakers-Propose-5-Year-Prison-Terms-for-Privacy-Coin-and-Mixer-Use.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison\" rel=\"nofollow\">French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use</a></p>\n<p>A bill filed Tuesday by communist deputy Nicolas Sansu and 25 others would punish transactions using privacy coins or mixers with up to five years in prison.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison\" rel=\"nofollow\">French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison",
-          "published": "2026-12-09T18:30:45+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.9451,
-          "label": "BEARISH",
-          "confidence": 0.9451
-        },
-        {
-          "source": "Bitcoin Magazine",
-          "title": "Jack Mallers: \u201cProve You Broke Cryptography or Shut Up\u201d",
-          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=hhaPEz6D9Gk\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/hhaPEz6D9Gk/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/jack-mallers-prove-you-broke-cryptography-or-shut-up-hhaPEz6D9Gk.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/jack-mallers-prove-you-broke-cryptography-or-shut-up\" rel=\"nofollow\">Jack Mallers: \u201cProve You Broke Cryptography or Shut Up\u201d</a></p>\n<p>Bitcoin lost nearly a third of its value on quantum fears, and Strike CEO Jack Mallers says it's largely overblown.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/jack-mallers-prove-you-broke-cryptography-or-shut-up\" rel=\"nofollow\">Jack Mallers: \u201cProve You Broke Cryptography or Shut Up\u201d</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/patrickgreen\" rel=\"nofollow\">Patrick Green</a>.</p>",
-          "url": "https://bitcoinmagazine.com/videos/jack-mallers-prove-you-broke-cryptography-or-shut-up",
-          "published": "2026-12-09T20:36:03+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.9413,
-          "label": "BEARISH",
-          "confidence": 0.9413
-        },
-        {
-          "source": "Decrypt",
-          "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
-          "summary": "Kristijan Krstic ran more than 20 fake trading and Bitcoin mining platforms, using false identities and disguises to deceive investors.",
-          "url": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
-          "published": "2026-12-09T13:23:41+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.9378,
-          "label": "BEARISH",
-          "confidence": 0.9378
+          "confidence": 0.6369
         }
       ],
       "no_news": false
     },
     "ETH": {
-      "article_count": 4,
-      "avg_compound": -0.1484,
+      "article_count": 2,
+      "avg_compound": -0.4078,
       "overall": "BEARISH",
-      "bullish": 1,
+      "bullish": 0,
       "bearish": 2,
-      "neutral": 1,
+      "neutral": 0,
       "top_articles": [
         {
           "source": "Decrypt",
@@ -112,55 +49,78 @@
         },
         {
           "source": "TheBlock",
-          "title": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in \u2018war mode\u2019",
-          "summary": "Decentralization Research Center lands 2027 funding from EF and Bitmine as post-quantum security concerns mount on Ethereum.",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
-          "published": "2026-12-09T14:00:00+00:00",
+          "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+          "summary": "Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+          "published": "2026-12-10T18:41:19+00:00",
           "coins": [
             "ETH"
           ],
-          "compound": -0.1027,
+          "compound": -0.2732,
           "label": "BEARISH",
-          "confidence": 0.1027
+          "confidence": 0.2732
+        }
+      ],
+      "no_news": false
+    },
+    "BTC": {
+      "article_count": 26,
+      "avg_compound": -0.1687,
+      "overall": "BEARISH",
+      "bullish": 7,
+      "bearish": 13,
+      "neutral": 6,
+      "top_articles": [
+        {
+          "source": "Bitcoin Magazine",
+          "title": "BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty",
+          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=Moep_6TQAPU\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/Moep_6TQAPU/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/bitgo-ceo-mike-belshe-dares-anthropic-to-steal-100-bitcoin-bounty-Moep_6TQAPU.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/bitgo-ceo-mike-belshe-dares-anthropic-to-steal-100-bitcoin-bounty\" rel=\"nofollow\">BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty</a></p>\n<p>In August, BitGo CEO Mike Belshe put 100 Bitcoin in a public wallet and dared Anthropic to come and take it.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/bitgo-ceo-mike-belshe-dares-anthropic-to-steal-100-bitcoin-bounty\" rel=\"nofollow\">BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/patrickgreen\" rel=\"nofollow\">Patrick Green</a>.</p>",
+          "url": "https://bitcoinmagazine.com/videos/bitgo-ceo-mike-belshe-dares-anthropic-to-steal-100-bitcoin-bounty",
+          "published": "2026-12-10T19:45:29+00:00",
+          "coins": [
+            "BTC"
+          ],
+          "compound": -0.93,
+          "label": "BEARISH",
+          "confidence": 0.93
         },
         {
-          "source": "TheBlock",
-          "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
-          "summary": "The price of bitcoin slipped below $50,000 following the Fed's unanimous decision to raise rates by 25 basis points.",
-          "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
-          "published": "2026-12-09T20:23:39+00:00",
+          "source": "Bitcoin Magazine",
+          "title": "Doomberg: The Fed Hike Is \u201cTheater\u201d to Unleash the Money Printer",
+          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=XNuDoZWVr_w\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/XNuDoZWVr_w/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer-XNuDoZWVr_w.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer\" rel=\"nofollow\">Doomberg: The Fed Hike Is \u201cTheater\u201d to Unleash the Money Printer</a></p>\n<p>Doomberg says the Fed's latest rate hike is a policy error, and possibly \"theater to provoke the crisis that's needed to print.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer\" rel=\"nofollow\">Doomberg: The Fed Hike Is \u201cTheater\u201d to Unleash the Money Printer</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/patrickgreen\" rel=\"nofollow\">Patrick Green</a>.</p>",
+          "url": "https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer",
+          "published": "2026-12-10T18:51:25+00:00",
           "coins": [
-            "BTC",
-            "ETH"
+            "BTC"
           ],
-          "compound": 0.0516,
-          "label": "BULLISH",
-          "confidence": 0.0516
+          "compound": -0.9287,
+          "label": "BEARISH",
+          "confidence": 0.9287
+        },
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Sinks-Below-Average-Holders-Cost-Basis-First-Time-Since-2023.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000\" rel=\"nofollow\">Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000</a></p>\n<p>The bitcoin price fell as low as $47,462 on Thursday, erasing Wednesday\u2019s push above $50,000, as an AI data center pause hit risk markets and November inflation matched forecasts.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000\" rel=\"nofollow\">Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000",
+          "published": "2026-12-10T14:31:16+00:00",
+          "coins": [
+            "BTC"
+          ],
+          "compound": -0.9169,
+          "label": "BEARISH",
+          "confidence": 0.9169
         }
       ],
       "no_news": false
     },
     "SOL": {
-      "article_count": 2,
-      "avg_compound": -0.1467,
-      "overall": "BEARISH",
+      "article_count": 1,
+      "avg_compound": 0.128,
+      "overall": "BULLISH",
       "bullish": 1,
-      "bearish": 1,
+      "bearish": 0,
       "neutral": 0,
       "top_articles": [
-        {
-          "source": "CoinDesk",
-          "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
-          "summary": "",
-          "url": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board",
-          "published": "2026-12-09T17:23:14+00:00",
-          "coins": [
-            "SOL"
-          ],
-          "compound": -0.4215,
-          "label": "BEARISH",
-          "confidence": 0.4215
-        },
         {
           "source": "Decrypt",
           "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
@@ -177,39 +137,26 @@
       ],
       "no_news": false
     },
-    "BNB": {
-      "article_count": 2,
-      "avg_compound": -0.0951,
-      "overall": "BEARISH",
-      "bullish": 1,
-      "bearish": 1,
-      "neutral": 0,
+    "DOT": {
+      "article_count": 1,
+      "avg_compound": 0.0,
+      "overall": "NEUTRAL",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
       "top_articles": [
         {
-          "source": "TheBlock",
-          "title": "Binance patches security flaw that let outsiders see users\u2019 trades and positions in real time",
-          "summary": "Binance said no user funds were affected and that it fixed the vulnerability immediately.",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
-          "published": "2026-12-09T17:53:01+00:00",
-          "coins": [
-            "BNB"
-          ],
-          "compound": -0.3182,
-          "label": "BEARISH",
-          "confidence": 0.3182
-        },
-        {
           "source": "Decrypt",
-          "title": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
-          "summary": "FATF President Giles Thomson said the watchdog has launched a \"short, sharp review\" of countries yet to implement its crypto standard.",
-          "url": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
-          "published": "2026-12-09T12:06:00+00:00",
+          "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+          "summary": "Warsh and the Fed hiked rates 25 bps at FOMC yesterday, but the bigger news was their forward-looking dot plot.",
+          "url": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+          "published": "2026-12-10T14:11:40+00:00",
           "coins": [
-            "BNB"
+            "DOT"
           ],
-          "compound": 0.128,
-          "label": "BULLISH",
-          "confidence": 0.128
+          "compound": 0.0,
+          "label": "NEUTRAL",
+          "confidence": 0.0
         }
       ],
       "no_news": false
@@ -224,7 +171,7 @@
       "top_articles": [],
       "no_news": true
     },
-    "AVAX": {
+    "BNB": {
       "article_count": 0,
       "avg_compound": 0.0,
       "overall": "NEUTRAL",
@@ -245,16 +192,6 @@
       "no_news": true
     },
     "DOGE": {
-      "article_count": 0,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [],
-      "no_news": true
-    },
-    "DOT": {
       "article_count": 0,
       "avg_compound": 0.0,
       "overall": "NEUTRAL",
@@ -353,59 +290,102 @@
       "neutral": 0,
       "top_articles": [],
       "no_news": true
+    },
+    "XRP": {
+      "article_count": 0,
+      "avg_compound": 0.0,
+      "overall": "NEUTRAL",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [],
+      "no_news": true
     }
   },
   "uncategorised": [
     {
-      "source": "TheBlock",
-      "title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
-      "summary": "The Senate version of the bill includes markets tied to sports, military actions, and elections in its prediction market definition.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
-      "published": "2026-12-09T10:45:27+00:00",
-      "coins": [],
-      "compound": 0.5574,
-      "label": "BULLISH",
-      "confidence": 0.5574
-    },
-    {
       "source": "CoinDesk",
-      "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
+      "title": "Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes",
       "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
-      "published": "2026-12-10T02:23:51+00:00",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/10/crypto-for-advisors",
+      "published": "2026-12-10T16:12:47+00:00",
       "coins": [],
-      "compound": -0.5106,
+      "compound": -0.802,
       "label": "BEARISH",
-      "confidence": 0.5106
+      "confidence": 0.802
     },
     {
-      "source": "CoinDesk",
-      "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
-      "published": "2026-12-09T18:59:39+00:00",
+      "source": "TheBlock",
+      "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
+      "summary": "BitGo launched Managed Security, offering businesses AI-assisted reviews of code and infrastructure backed by its security engineers.",
+      "url": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+      "published": "2026-12-10T13:01:19+00:00",
       "coins": [],
-      "compound": 0.4588,
+      "compound": 0.7783,
       "label": "BULLISH",
-      "confidence": 0.4588
+      "confidence": 0.7783
     },
     {
       "source": "Decrypt",
-      "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-      "summary": "AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find cheaper ways to run increasingly complex tasks.",
-      "url": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
-      "published": "2026-12-09T18:15:03+00:00",
+      "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
+      "summary": "Music publishers allege Dario Amodei personally authorized downloading pirated material containing copyrighted musical compositions, with potential damages exceeding $107 million for the torrenting claims alone.",
+      "url": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
+      "published": "2026-12-10T17:06:15+00:00",
       "coins": [],
-      "compound": 0.4215,
-      "label": "BULLISH",
-      "confidence": 0.4215
+      "compound": -0.6597,
+      "label": "BEARISH",
+      "confidence": 0.6597
     },
     {
       "source": "CoinDesk",
-      "title": "Some U.S. House Democrats think there\u2019s still a place for next version of Clarity Act",
+      "title": "Optimism developer OP Labs lays off roughly half its workforce, engineer says",
       "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
-      "published": "2026-12-09T23:37:07+00:00",
+      "url": "https://www.coindesk.com/business/2026/12/10/optimism-developer-op-labs-lays-off-roughly-half-its-workforce-engineer-says",
+      "published": "2026-12-10T11:30:16+00:00",
+      "coins": [],
+      "compound": 0.5423,
+      "label": "BULLISH",
+      "confidence": 0.5423
+    },
+    {
+      "source": "Decrypt",
+      "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
+      "summary": "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven by a single operator's prompts.",
+      "url": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
+      "published": "2026-12-10T22:16:03+00:00",
+      "coins": [],
+      "compound": 0.5423,
+      "label": "BULLISH",
+      "confidence": 0.5423
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+      "published": "2026-12-10T16:25:10+00:00",
+      "coins": [],
+      "compound": 0.4767,
+      "label": "BULLISH",
+      "confidence": 0.4767
+    },
+    {
+      "source": "Decrypt",
+      "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
+      "summary": "EU lawmakers and member states have agreed on rules for a central bank digital currency, with the ECB expected to run a pilot in 2027.",
+      "url": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
+      "published": "2026-12-10T11:41:57+00:00",
+      "coins": [],
+      "compound": -0.4404,
+      "label": "BEARISH",
+      "confidence": 0.4404
+    },
+    {
+      "source": "TheBlock",
+      "title": "Cagney\u2019s Navra says investors bought and financed AAA-rated onchain bonds in Figure\u2019s $261M HELOC deal",
+      "summary": "An asset manager and a family office used Navra  to buy, custody and finance AAA-rated onchain bonds from Figure's $261 million HELOC securitization.",
+      "url": "https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237",
+      "published": "2026-12-10T17:40:03+00:00",
       "coins": [],
       "compound": 0.4019,
       "label": "BULLISH",
@@ -413,10 +393,10 @@
     },
     {
       "source": "CoinDesk",
-      "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
+      "title": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
       "summary": "",
-      "url": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
-      "published": "2026-12-09T17:14:15+00:00",
+      "url": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
+      "published": "2026-12-10T15:20:32+00:00",
       "coins": [],
       "compound": 0.3818,
       "label": "BULLISH",
@@ -424,36 +404,36 @@
     },
     {
       "source": "CoinDesk",
-      "title": "How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach",
+      "title": "Nvidia cuts Jensen Huang\u2019s salary to $1 and warns of \u2018material\u2019 export-control fines",
       "summary": "",
-      "url": "https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach",
-      "published": "2026-12-09T17:09:04+00:00",
+      "url": "https://www.coindesk.com/markets/2026/12/10/nvidia-cuts-jensen-huang-s-salary-to-usd1-and-warns-of-material-export-control-fines",
+      "published": "2026-12-10T11:17:50+00:00",
       "coins": [],
-      "compound": 0.34,
-      "label": "BULLISH",
-      "confidence": 0.34
+      "compound": -0.3818,
+      "label": "BEARISH",
+      "confidence": 0.3818
     },
     {
       "source": "TheBlock",
-      "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
-      "summary": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in  crypto ETFs",
-      "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
-      "published": "2026-12-09T22:20:42+00:00",
+      "title": "Securitize partners with Finstreet, Hanwha to expand tokenization across Middle East and Asia",
+      "summary": "The partnership will explore new distribution channels for tokenized investment products across the Middle East and Asia.",
+      "url": "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
+      "published": "2026-12-10T11:02:06+00:00",
       "coins": [],
-      "compound": -0.3182,
-      "label": "BEARISH",
-      "confidence": 0.3182
+      "compound": 0.3818,
+      "label": "BULLISH",
+      "confidence": 0.3818
     },
     {
-      "source": "CoinDesk",
-      "title": "AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/12/09/ai-threat-isn-t-immediate-but-companies-and-networks-should-be-moving-to-pqc-compliance-cisa-official-says",
-      "published": "2026-12-09T22:19:59+00:00",
+      "source": "TheBlock",
+      "title": "Crypto Regulation Explained",
+      "summary": "Crypto Regulation 101 explains how rules apply to digital assets. It covers why regulation matters, how assets are classified, the Howey Test, exchanges and stablecoins, CBDCs, DeFi and NFTs, taxes and compliance, mining policy, and international coordination.",
+      "url": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
+      "published": "2026-12-10T13:26:20+00:00",
       "coins": [],
-      "compound": -0.296,
-      "label": "BEARISH",
-      "confidence": 0.296
+      "compound": 0.3612,
+      "label": "BULLISH",
+      "confidence": 0.3612
     },
     {
       "source": "Decrypt",
@@ -467,110 +447,121 @@
       "confidence": 0.296
     },
     {
-      "source": "TheBlock",
-      "title": "Broadridge tokenizes its own shares, claiming S&P 500 first",
-      "summary": "Broadridge tokenized its own common stock in an employee pilot that preserves shareholder rights, including onchain voting.",
-      "url": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597",
-      "published": "2026-12-09T11:01:37+00:00",
-      "coins": [],
-      "compound": 0.296,
-      "label": "BULLISH",
-      "confidence": 0.296
-    },
-    {
       "source": "CoinDesk",
-      "title": "Polymarket's $1 billion raise stalls as Kalshi widens lead and regulatory risks mount",
+      "title": "Selling everything is not a security plan",
       "summary": "",
-      "url": "https://www.coindesk.com/business/2026/12/09/polymarket-s-usd1-billion-raise-stalls-as-kalshi-widens-lead-and-regulatory-risks-mount",
-      "published": "2026-12-09T12:24:29+00:00",
+      "url": "https://www.coindesk.com/opinion/2026/12/10/selling-everything-is-not-a-security-plan",
+      "published": "2026-12-10T15:13:14+00:00",
       "coins": [],
-      "compound": -0.2732,
+      "compound": -0.2584,
       "label": "BEARISH",
-      "confidence": 0.2732
-    },
-    {
-      "source": "CoinDesk",
-      "title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
-      "published": "2026-12-09T17:01:14+00:00",
-      "coins": [],
-      "compound": 0.2023,
-      "label": "BULLISH",
-      "confidence": 0.2023
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Crypto Long & Short: Crypto had a head start on last week\u2019s security scare",
-      "summary": "",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
-      "published": "2026-12-09T16:34:25+00:00",
-      "coins": [],
-      "compound": -0.2023,
-      "label": "BEARISH",
-      "confidence": 0.2023
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Crypto exchanges want to replace your bank. They\u2019re building competing \u2018super apps\u2019 in 2027",
-      "summary": "",
-      "url": "https://www.coindesk.com/business/2026/12/09/crypto-exchanges-want-to-replace-your-bank-they-re-building-competing-super-apps-in-2027",
-      "published": "2026-12-09T17:40:23+00:00",
-      "coins": [],
-      "compound": 0.0772,
-      "label": "BULLISH",
-      "confidence": 0.0772
-    },
-    {
-      "source": "TheBlock",
-      "title": "OCC\u2019s Gould says agency is \u2018restoring\u2019 credibility as Democratic oversight looms",
-      "summary": "Since 2025, the OCC has received 56 de novo charter applications, and has approved 28 of those, while just denying two.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669",
-      "published": "2026-12-09T17:46:55+00:00",
-      "coins": [],
-      "compound": -0.0516,
-      "label": "BEARISH",
-      "confidence": 0.0516
-    },
-    {
-      "source": "TheBlock",
-      "title": "SEC staff gives Fiat Chain Foundation no-action relief for \u2018use it or lose it\u2019 token",
-      "summary": "On Wednesday, the SEC said it would not recommend charges to the Commission regarding that token, called the Work and Influence token, or WIT.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
-      "published": "2026-12-09T18:43:49+00:00",
-      "coins": [],
-      "compound": 0.0268,
-      "label": "NEUTRAL",
-      "confidence": 0.0268
+      "confidence": 0.2584
     },
     {
       "source": "Decrypt",
-      "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
-      "summary": "A new bill would criminalize transactions using anonymity-enhancing crypto and make holders declare self-custody wallets over \u20ac50,000.",
-      "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
-      "published": "2026-12-09T15:56:52+00:00",
+      "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+      "summary": "Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer.",
+      "url": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+      "published": "2026-12-10T10:39:26+00:00",
+      "coins": [],
+      "compound": -0.2263,
+      "label": "BEARISH",
+      "confidence": 0.2263
+    },
+    {
+      "source": "TheBlock",
+      "title": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
+      "summary": "Rep. Waters is returning to lead the House Financial Services Committee, where she has previously pressed for tougher rules for crypto.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256",
+      "published": "2026-12-10T17:28:01+00:00",
+      "coins": [],
+      "compound": 0.1779,
+      "label": "BULLISH",
+      "confidence": 0.1779
+    },
+    {
+      "source": "Decrypt",
+      "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
+      "summary": "Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't consistently make AI agents safer overall.",
+      "url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
+      "published": "2026-12-10T19:16:03+00:00",
+      "coins": [],
+      "compound": -0.1406,
+      "label": "BEARISH",
+      "confidence": 0.1406
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bybit targets September 2027 for security upgrade against future quantum attacks",
+      "summary": "",
+      "url": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
+      "published": "2026-12-10T14:54:14+00:00",
+      "coins": [],
+      "compound": -0.128,
+      "label": "BEARISH",
+      "confidence": 0.128
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
+      "summary": "",
+      "url": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
+      "published": "2026-12-10T19:55:57+00:00",
+      "coins": [],
+      "compound": -0.1027,
+      "label": "BEARISH",
+      "confidence": 0.1027
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. CPI fell in November, but core inflation pressures remained well above Fed's 2% target",
+      "summary": "",
+      "url": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
+      "published": "2026-12-10T11:11:25+00:00",
+      "coins": [],
+      "compound": -0.0772,
+      "label": "BEARISH",
+      "confidence": 0.0772
+    },
+    {
+      "source": "Decrypt",
+      "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+      "summary": "Nvidia's CEO returned to Capitol Hill for a classified hearing Thursday, a day after the chipmaker warned investors of potentially substantial fines tied to semiconductor shipments to a customer in Taiwan.",
+      "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
+      "published": "2026-12-10T21:07:22+00:00",
+      "coins": [],
+      "compound": 0.0258,
+      "label": "NEUTRAL",
+      "confidence": 0.0258
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
+      "published": "2026-12-10T20:05:47+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
       "confidence": 0.0
     },
     {
-      "source": "TheBlock",
-      "title": "Starknet open-sources post-quantum Layer 1 code with plans for early 2027 launch",
-      "summary": "Starknet's quantum-resistant base layer is already running on a development network ahead of public testing.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637",
-      "published": "2026-12-09T16:42:24+00:00",
+      "source": "CoinDesk",
+      "title": "How the Trump family's crypto venture became lender, borrower and depositor all at once",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/12/10/how-the-trump-family-s-crypto-venture-became-lender-borrower-and-depositor-all-at-once",
+      "published": "2026-12-10T18:01:59+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
       "confidence": 0.0
     },
     {
-      "source": "TheBlock",
-      "title": "Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs",
-      "summary": "Cboe and Ondo will explore bringing Cboe-listed equities and ETFs on-chain for non-US investors and a possible U.S. tokenized stock venue.",
-      "url": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638",
-      "published": "2026-12-09T16:34:20+00:00",
+      "source": "CoinDesk",
+      "title": "Nasdaq's tokenized stock market gets 2027 launch target with BNY, Kraken parent on board",
+      "summary": "",
+      "url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+      "published": "2026-12-10T13:55:11+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
