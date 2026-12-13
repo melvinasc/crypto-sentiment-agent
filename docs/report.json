@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-12T09:20:18.080682+00:00",
+  "generated_at": "2026-12-13T04:14:54.337988+00:00",
   "total_articles": 55,
   "coins": {
+    "SOL": {
+      "article_count": 1,
+      "avg_compound": -0.7845,
+      "overall": "BEARISH",
+      "bullish": 0,
+      "bearish": 1,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "TheBlock",
+          "title": "\u2018gg no re\u2019: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+          "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
+          "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+          "published": "2026-12-12T16:12:33+00:00",
+          "coins": [
+            "SOL"
+          ],
+          "compound": -0.7845,
+          "label": "BEARISH",
+          "confidence": 0.7845
+        }
+      ],
+      "no_news": false
+    },
+    "XRP": {
+      "article_count": 1,
+      "avg_compound": 0.4019,
+      "overall": "BULLISH",
+      "bullish": 1,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "TheBlock",
+          "title": "Japanese conglomerate SBI\u2019s stake in XRP treasury firm Evernorth plunges 57% in value",
+          "summary": "SBI Holdings is facing a paper loss of about $110.8 million on its investment in Evernorth, a Nasdaq-listed XRP treasury firm.",
+          "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+          "published": "2026-12-11T09:01:13+00:00",
+          "coins": [
+            "XRP"
+          ],
+          "compound": 0.4019,
+          "label": "BULLISH",
+          "confidence": 0.4019
+        }
+      ],
+      "no_news": false
+    },
     "ETH": {
       "article_count": 2,
       "avg_compound": 0.2832,
@@ -40,11 +88,11 @@
       "no_news": false
     },
     "BTC": {
-      "article_count": 34,
-      "avg_compound": -0.2435,
+      "article_count": 33,
+      "avg_compound": -0.2069,
       "overall": "BEARISH",
-      "bullish": 7,
-      "bearish": 22,
+      "bullish": 8,
+      "bearish": 20,
       "neutral": 5,
       "top_articles": [
         {
@@ -75,53 +123,16 @@
         },
         {
           "source": "Bitcoin Magazine",
-          "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Doomberg-Says-Bitcoin-Could-Harden-Itself-Against-Quantum-Before-Banks-Do.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden\" rel=\"nofollow\">Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do</a></p>\n<p>Doomberg said Thursday that bitcoin could harden against quantum threats before banks do, and called the Fed\u2019s rate hike \u201ctheater to provoke the crisis that\u2019s needed to print.\u201d</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden\" rel=\"nofollow\">Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
-          "published": "2026-12-10T21:03:11+00:00",
+          "title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Sinks-Below-Average-Holders-Cost-Basis-First-Time-Since-2023.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target\" rel=\"nofollow\">TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff</a></p>\n<p>TD Cowen analyst Lance Vitanza cut the firm\u2019s end-2027 bitcoin forecast to about $104,000 from $159,000 and lowered its Strategy (MSTR) target to $180 from $260, keeping a Buy rating.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target\" rel=\"nofollow\">TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+          "published": "2026-12-11T16:15:00+00:00",
           "coins": [
             "BTC"
           ],
-          "compound": -0.91,
+          "compound": -0.8779,
           "label": "BEARISH",
-          "confidence": 0.91
-        }
-      ],
-      "no_news": false
-    },
-    "XRP": {
-      "article_count": 2,
-      "avg_compound": 0.1369,
-      "overall": "BULLISH",
-      "bullish": 1,
-      "bearish": 1,
-      "neutral": 0,
-      "top_articles": [
-        {
-          "source": "TheBlock",
-          "title": "Japanese conglomerate SBI\u2019s stake in XRP treasury firm Evernorth plunges 57% in value",
-          "summary": "SBI Holdings is facing a paper loss of about $110.8 million on its investment in Evernorth, a Nasdaq-listed XRP treasury firm.",
-          "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
-          "published": "2026-12-11T09:01:13+00:00",
-          "coins": [
-            "XRP"
-          ],
-          "compound": 0.4019,
-          "label": "BULLISH",
-          "confidence": 0.4019
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
-          "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
-          "published": "2026-12-11T05:31:40+00:00",
-          "coins": [
-            "XRP"
-          ],
-          "compound": -0.128,
-          "label": "BEARISH",
-          "confidence": 0.128
+          "confidence": 0.8779
         }
       ],
       "no_news": false
@@ -250,16 +261,6 @@
       "top_articles": [],
       "no_news": true
     },
-    "SOL": {
-      "article_count": 0,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [],
-      "no_news": true
-    },
     "TRX": {
       "article_count": 0,
       "avg_compound": 0.0,
@@ -326,6 +327,17 @@
     },
     {
       "source": "Decrypt",
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "summary": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+      "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "published": "2026-12-12T15:01:03+00:00",
+      "coins": [],
+      "compound": -0.5423,
+      "label": "BEARISH",
+      "confidence": 0.5423
+    },
+    {
+      "source": "Decrypt",
       "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
       "summary": "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven by a single operator's prompts.",
       "url": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
@@ -380,28 +392,6 @@
       "confidence": 0.2732
     },
     {
-      "source": "CoinDesk",
-      "title": "No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities",
-      "summary": "",
-      "url": "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
-      "published": "2026-12-11T06:42:11+00:00",
-      "coins": [],
-      "compound": -0.2732,
-      "label": "BEARISH",
-      "confidence": 0.2732
-    },
-    {
-      "source": "CoinDesk",
-      "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
-      "published": "2026-12-11T05:09:14+00:00",
-      "coins": [],
-      "compound": -0.2263,
-      "label": "BEARISH",
-      "confidence": 0.2263
-    },
-    {
       "source": "TheBlock",
       "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
       "summary": "The judge ruled that Coinbase's staking service does not constitute the offer of a security under Washington law.",
@@ -424,6 +414,17 @@
       "confidence": 0.1406
     },
     {
+      "source": "CoinDesk",
+      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "published": "2026-12-12T16:55:48+00:00",
+      "coins": [],
+      "compound": -0.0258,
+      "label": "NEUTRAL",
+      "confidence": 0.0258
+    },
+    {
       "source": "Decrypt",
       "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
       "summary": "Nvidia's CEO returned to Capitol Hill for a classified hearing Thursday, a day after the chipmaker warned investors of potentially substantial fines tied to semiconductor shipments to a customer in Taiwan.",
@@ -433,6 +434,28 @@
       "compound": 0.0258,
       "label": "NEUTRAL",
       "confidence": 0.0258
+    },
+    {
+      "source": "CoinDesk",
+      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "published": "2026-12-12T17:16:39+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "CoinDesk",
+      "title": "A 'Darwinian market' is coming, and Fed is the reason",
+      "summary": "",
+      "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+      "published": "2026-12-12T15:00:00+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
     },
     {
       "source": "CoinDesk",
@@ -451,17 +474,6 @@
       "summary": "",
       "url": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
       "published": "2026-12-11T16:03:00+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Zcash\u2019s quantum-resistant payment upgrade goes live on official testnet",
-      "summary": "",
-      "url": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
-      "published": "2026-12-11T06:52:49+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
