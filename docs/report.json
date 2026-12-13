@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:14:54.337988+00:00",
+  "generated_at": "2026-12-13T21:16:07.116431+00:00",
   "total_articles": 55,
   "coins": {
     "SOL": {
@@ -50,49 +50,12 @@
       ],
       "no_news": false
     },
-    "ETH": {
-      "article_count": 2,
-      "avg_compound": 0.2832,
-      "overall": "BULLISH",
-      "bullish": 2,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [
-        {
-          "source": "Decrypt",
-          "title": "Morning Minute: Crypto\u2019s Race to Post-Quantum Accelerates",
-          "summary": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.",
-          "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-          "published": "2026-12-11T13:33:44+00:00",
-          "coins": [
-            "ETH"
-          ],
-          "compound": 0.34,
-          "label": "BULLISH",
-          "confidence": 0.34
-        },
-        {
-          "source": "TheBlock",
-          "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
-          "summary": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy.",
-          "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
-          "published": "2026-12-11T11:45:59+00:00",
-          "coins": [
-            "ETH"
-          ],
-          "compound": 0.2263,
-          "label": "BULLISH",
-          "confidence": 0.2263
-        }
-      ],
-      "no_news": false
-    },
     "BTC": {
-      "article_count": 33,
-      "avg_compound": -0.2069,
+      "article_count": 32,
+      "avg_compound": -0.1737,
       "overall": "BEARISH",
-      "bullish": 8,
-      "bearish": 20,
+      "bullish": 9,
+      "bearish": 18,
       "neutral": 5,
       "top_articles": [
         {
@@ -137,7 +100,58 @@
       ],
       "no_news": false
     },
-    "DOT": {
+    "ETH": {
+      "article_count": 4,
+      "avg_compound": 0.0461,
+      "overall": "NEUTRAL",
+      "bullish": 2,
+      "bearish": 1,
+      "neutral": 1,
+      "top_articles": [
+        {
+          "source": "Decrypt",
+          "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+          "summary": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
+          "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+          "published": "2026-12-13T15:01:03+00:00",
+          "coins": [
+            "ETH",
+            "BTC"
+          ],
+          "compound": -0.3818,
+          "label": "BEARISH",
+          "confidence": 0.3818
+        },
+        {
+          "source": "Decrypt",
+          "title": "Morning Minute: Crypto\u2019s Race to Post-Quantum Accelerates",
+          "summary": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.",
+          "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+          "published": "2026-12-11T13:33:44+00:00",
+          "coins": [
+            "ETH"
+          ],
+          "compound": 0.34,
+          "label": "BULLISH",
+          "confidence": 0.34
+        },
+        {
+          "source": "TheBlock",
+          "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+          "summary": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy.",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+          "published": "2026-12-11T11:45:59+00:00",
+          "coins": [
+            "ETH"
+          ],
+          "compound": 0.2263,
+          "label": "BULLISH",
+          "confidence": 0.2263
+        }
+      ],
+      "no_news": false
+    },
+    "USDT": {
       "article_count": 1,
       "avg_compound": 0.0,
       "overall": "NEUTRAL",
@@ -146,13 +160,13 @@
       "neutral": 1,
       "top_articles": [
         {
-          "source": "Decrypt",
-          "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
-          "summary": "Warsh and the Fed hiked rates 25 bps at FOMC yesterday, but the bigger news was their forward-looking dot plot.",
-          "url": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
-          "published": "2026-12-10T14:11:40+00:00",
+          "source": "TheBlock",
+          "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether\u2019s USDT in $10 billion scheme: FT",
+          "summary": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
+          "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+          "published": "2026-12-13T17:01:42+00:00",
           "coins": [
-            "DOT"
+            "USDT"
           ],
           "compound": 0.0,
           "label": "NEUTRAL",
@@ -202,6 +216,16 @@
       "no_news": true
     },
     "DOGE": {
+      "article_count": 0,
+      "avg_compound": 0.0,
+      "overall": "NEUTRAL",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [],
+      "no_news": true
+    },
+    "DOT": {
       "article_count": 0,
       "avg_compound": 0.0,
       "overall": "NEUTRAL",
@@ -290,16 +314,6 @@
       "neutral": 0,
       "top_articles": [],
       "no_news": true
-    },
-    "USDT": {
-      "article_count": 0,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [],
-      "no_news": true
     }
   },
   "uncategorised": [
@@ -360,6 +374,17 @@
     },
     {
       "source": "CoinDesk",
+      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+      "published": "2026-12-13T17:56:09+00:00",
+      "coins": [],
+      "compound": -0.3818,
+      "label": "BEARISH",
+      "confidence": 0.3818
+    },
+    {
+      "source": "CoinDesk",
       "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
       "summary": "",
       "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
@@ -379,28 +404,6 @@
       "compound": -0.3182,
       "label": "BEARISH",
       "confidence": 0.3182
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Onchain perps are bound for a 2027 boom \u2014 via Wall Street\u2019s rails, and with liquidity risks included",
-      "summary": "",
-      "url": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
-      "published": "2026-12-11T15:24:33+00:00",
-      "coins": [],
-      "compound": -0.2732,
-      "label": "BEARISH",
-      "confidence": 0.2732
-    },
-    {
-      "source": "TheBlock",
-      "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
-      "summary": "The judge ruled that Coinbase's staking service does not constitute the offer of a security under Washington law.",
-      "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
-      "published": "2026-12-11T06:00:20+00:00",
-      "coins": [],
-      "compound": -0.1867,
-      "label": "BEARISH",
-      "confidence": 0.1867
     },
     {
       "source": "Decrypt",
@@ -434,6 +437,17 @@
       "compound": 0.0258,
       "label": "NEUTRAL",
       "confidence": 0.0258
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+      "published": "2026-12-13T19:30:00+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
     },
     {
       "source": "CoinDesk",
