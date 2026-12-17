@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:33:54.785553+00:00",
+  "generated_at": "2026-12-17T12:48:05.590129+00:00",
   "total_articles": 55,
   "coins": {
     "LINK": {
@@ -52,12 +52,12 @@
       "no_news": false
     },
     "BTC": {
-      "article_count": 23,
-      "avg_compound": -0.297,
+      "article_count": 24,
+      "avg_compound": -0.2477,
       "overall": "BEARISH",
-      "bullish": 3,
-      "bearish": 16,
-      "neutral": 4,
+      "bullish": 4,
+      "bearish": 15,
+      "neutral": 5,
       "top_articles": [
         {
           "source": "Decrypt",
@@ -132,6 +132,30 @@
           "coins": [
             "BTC",
             "ETH"
+          ],
+          "compound": 0.0,
+          "label": "NEUTRAL",
+          "confidence": 0.0
+        }
+      ],
+      "no_news": false
+    },
+    "SOL": {
+      "article_count": 1,
+      "avg_compound": 0.0,
+      "overall": "NEUTRAL",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
+      "top_articles": [
+        {
+          "source": "TheBlock",
+          "title": "Solana\u2019s Anatoly Yakovenko says Q1 target for post-quantum finality \u2018pretty easy\u2019",
+          "summary": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
+          "url": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+          "published": "2026-12-17T07:16:27+00:00",
+          "coins": [
+            "SOL"
           ],
           "compound": 0.0,
           "label": "NEUTRAL",
@@ -255,16 +279,6 @@
       "top_articles": [],
       "no_news": true
     },
-    "SOL": {
-      "article_count": 0,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [],
-      "no_news": true
-    },
     "TRX": {
       "article_count": 0,
       "avg_compound": 0.0,
@@ -350,39 +364,6 @@
       "compound": 0.8074,
       "label": "BULLISH",
       "confidence": 0.8074
-    },
-    {
-      "source": "TheBlock",
-      "title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm\u2019s motion for acquittal",
-      "summary": "Last year, a jury convicted Storm of conspiracy to operate an unlicensed money-transmitting business, but failed to decide on other counts.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
-      "published": "2026-12-16T04:23:00+00:00",
-      "coins": [],
-      "compound": -0.7684,
-      "label": "BEARISH",
-      "confidence": 0.7684
-    },
-    {
-      "source": "TheBlock",
-      "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
-      "summary": "Cathie Wood-led Ark Invest bought $8.1 million in Coinbase shares and $8.1 million in Circle shares through its ARKK ETF on Tuesday.",
-      "url": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
-      "published": "2026-12-16T06:34:54+00:00",
-      "coins": [],
-      "compound": 0.7269,
-      "label": "BULLISH",
-      "confidence": 0.7269
-    },
-    {
-      "source": "CoinDesk",
-      "title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
-      "published": "2026-12-16T11:05:11+00:00",
-      "coins": [],
-      "compound": -0.7184,
-      "label": "BEARISH",
-      "confidence": 0.7184
     },
     {
       "source": "Decrypt",
@@ -605,22 +586,33 @@
       "confidence": 0.0
     },
     {
-      "source": "CoinDesk",
-      "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
-      "published": "2026-12-16T10:45:46+00:00",
+      "source": "Decrypt",
+      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+      "summary": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool.",
+      "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+      "published": "2026-12-15T20:46:03+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
       "confidence": 0.0
     },
     {
-      "source": "Decrypt",
-      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-      "summary": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool.",
-      "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
-      "published": "2026-12-15T20:46:03+00:00",
+      "source": "TheBlock",
+      "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
+      "summary": "Zcash has added quantum-resistant signatures to transparent transactions, with shielded protection still in development.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+      "published": "2026-12-17T11:08:57+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "TheBlock",
+      "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+      "summary": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
+      "url": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
+      "published": "2026-12-17T09:56:37+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
