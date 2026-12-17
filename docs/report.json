@@ -1,64 +1,192 @@
 {
-  "generated_at": "2026-12-17T12:48:05.590129+00:00",
+  "generated_at": "2026-12-17T21:56:57.459953+00:00",
   "total_articles": 55,
   "coins": {
-    "LINK": {
+    "AVAX": {
       "article_count": 1,
-      "avg_compound": -0.6908,
+      "avg_compound": 0.6249,
+      "overall": "BULLISH",
+      "bullish": 1,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "TheBlock",
+          "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
+          "summary": "Avalanche's Quill enable existing smart contract wallets to use quantum-resistant signatures.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+          "published": "2026-12-17T14:00:00+00:00",
+          "coins": [
+            "AVAX"
+          ],
+          "compound": 0.6249,
+          "label": "BULLISH",
+          "confidence": 0.6249
+        }
+      ],
+      "no_news": false
+    },
+    "UNI": {
+      "article_count": 1,
+      "avg_compound": -0.4215,
       "overall": "BEARISH",
       "bullish": 0,
       "bearish": 1,
       "neutral": 0,
       "top_articles": [
         {
-          "source": "TheBlock",
-          "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
-          "summary": "The project opted for a 2-of-3 setup, including the Curve Emergency DAO, to resolve disagreements between Chainlink and LayerZero.",
-          "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
-          "published": "2026-12-16T11:00:00+00:00",
+          "source": "CoinDesk",
+          "title": "Coinbase\u2019s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+          "summary": "",
+          "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+          "published": "2026-12-17T18:00:00+00:00",
           "coins": [
-            "LINK"
+            "UNI"
           ],
-          "compound": -0.6908,
+          "compound": -0.4215,
           "label": "BEARISH",
-          "confidence": 0.6908
+          "confidence": 0.4215
+        }
+      ],
+      "no_news": false
+    },
+    "ETH": {
+      "article_count": 4,
+      "avg_compound": -0.3743,
+      "overall": "BEARISH",
+      "bullish": 2,
+      "bearish": 2,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "TheBlock",
+          "title": "Ethereum Foundation researchers found a \u2018much more devastating\u2019 attack on elliptic curve cryptography, Justin Drake says",
+          "summary": "Justin Drake said seven Ethereum Foundation researchers had identified a \"much more devastating attack\" on elliptic curve cryptography.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
+          "published": "2026-12-17T13:31:40+00:00",
+          "coins": [
+            "ETH"
+          ],
+          "compound": -0.9072,
+          "label": "BEARISH",
+          "confidence": 0.9072
+        },
+        {
+          "source": "Decrypt",
+          "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+          "summary": "Justin Drake said Binance was moving into \u201cbunker mode\u201d and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
+          "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+          "published": "2026-12-17T16:26:58+00:00",
+          "coins": [
+            "ETH",
+            "BTC",
+            "BNB"
+          ],
+          "compound": -0.7698,
+          "label": "BEARISH",
+          "confidence": 0.7698
+        },
+        {
+          "source": "TheBlock",
+          "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+          "summary": "S&amp;P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+          "published": "2026-12-17T16:28:17+00:00",
+          "coins": [
+            "ETH",
+            "SOL"
+          ],
+          "compound": 0.128,
+          "label": "BULLISH",
+          "confidence": 0.128
         }
       ],
       "no_news": false
     },
     "BNB": {
-      "article_count": 1,
-      "avg_compound": -0.5809,
+      "article_count": 2,
+      "avg_compound": -0.2149,
       "overall": "BEARISH",
-      "bullish": 0,
+      "bullish": 1,
       "bearish": 1,
       "neutral": 0,
       "top_articles": [
         {
-          "source": "TheBlock",
-          "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
-          "summary": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.",
-          "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
-          "published": "2026-12-16T18:12:13+00:00",
+          "source": "Decrypt",
+          "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+          "summary": "Justin Drake said Binance was moving into \u201cbunker mode\u201d and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
+          "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+          "published": "2026-12-17T16:26:58+00:00",
           "coins": [
+            "ETH",
             "BTC",
             "BNB"
           ],
-          "compound": -0.5809,
+          "compound": -0.7698,
           "label": "BEARISH",
-          "confidence": 0.5809
+          "confidence": 0.7698
+        },
+        {
+          "source": "TheBlock",
+          "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+          "summary": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
+          "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+          "published": "2026-12-17T19:08:48+00:00",
+          "coins": [
+            "BNB"
+          ],
+          "compound": 0.34,
+          "label": "BULLISH",
+          "confidence": 0.34
+        }
+      ],
+      "no_news": false
+    },
+    "LINK": {
+      "article_count": 1,
+      "avg_compound": 0.1779,
+      "overall": "BULLISH",
+      "bullish": 1,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "TheBlock",
+          "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+          "summary": "Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S. stocks and ETFs with 24/5 coverage.",
+          "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+          "published": "2026-12-17T18:05:02+00:00",
+          "coins": [
+            "LINK"
+          ],
+          "compound": 0.1779,
+          "label": "BULLISH",
+          "confidence": 0.1779
         }
       ],
       "no_news": false
     },
     "BTC": {
       "article_count": 24,
-      "avg_compound": -0.2477,
+      "avg_compound": -0.1395,
       "overall": "BEARISH",
-      "bullish": 4,
-      "bearish": 15,
-      "neutral": 5,
+      "bullish": 9,
+      "bearish": 11,
+      "neutral": 4,
       "top_articles": [
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Joe Consorti: Fed Risks Massive Policy Error \u2013 Bitcoin to be the \u201cFastest Horse\u201d in 2027",
+          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=sDZ0PExJwYQ\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/sDZ0PExJwYQ/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027-sDZ0PExJwYQ.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027\" rel=\"nofollow\">Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the \u201cFastest Horse\u201d in 2027</a></p>\n<p>Theya head of growth Joe Consorti warns the Fed risks a massive policy error by hiking rates to fight oil-driven inflation.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027\" rel=\"nofollow\">Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the \u201cFastest Horse\u201d in 2027</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/patrickgreen\" rel=\"nofollow\">Patrick Green</a>.</p>",
+          "url": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
+          "published": "2026-12-17T20:35:38+00:00",
+          "coins": [
+            "BTC"
+          ],
+          "compound": -0.9674,
+          "label": "BEARISH",
+          "confidence": 0.9674
+        },
         {
           "source": "Decrypt",
           "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried?",
@@ -74,80 +202,42 @@
         },
         {
           "source": "Bitcoin Magazine",
-          "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Pics-57.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029\" rel=\"nofollow\">Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029</a></p>\n<p>The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on its yearly change in value from 2029, while a switch to taxing gains at sale from 2030 needs a new bill.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029\" rel=\"nofollow\">Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
-          "published": "2026-12-16T14:16:01+00:00",
+          "title": "Bitcoin Price Rebounds to $45,800 From Wednesday\u2019s $42,450 Low as Chip Stocks Rally",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Holds-Near-60500-as-Treasury-Yields-Top-5.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from\" rel=\"nofollow\">Bitcoin Price Rebounds to $45,800 From Wednesday\u2019s $42,450 Low as Chip Stocks Rally</a></p>\n<p>The bitcoin price climbed to $45,800 at 6:10 a.m. ET Thursday, its highest level since Tuesday afternoon, after bouncing about 7.9% from Wednesday\u2019s low of $42,450 as a chip-led stock rally extended into a second day.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from\" rel=\"nofollow\">Bitcoin Price Rebounds to $45,800 From Wednesday\u2019s $42,450 Low as Chip Stocks Rally</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
+          "published": "2026-12-17T14:00:50+00:00",
           "coins": [
             "BTC"
           ],
-          "compound": 0.8834,
-          "label": "BULLISH",
-          "confidence": 0.8834
-        },
-        {
-          "source": "Bitcoin Magazine",
-          "title": "AI-Built Paper Claims New Method for Bitcoin\u2019s Elliptic Curve Keys, Author Sees No Practical Threat",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/AI-Built-Paper-Claims-New-Method-for-Bitcoins-Elliptic-Curve-Keys-Author-Sees-No-Practical-Threat.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin\" rel=\"nofollow\">AI-Built Paper Claims New Method for Bitcoin\u2019s Elliptic Curve Keys, Author Sees No Practical Threat</a></p>\n<p>Kaiyi Zhang of Tsinghua University posted a preprint, built with OpenAI\u2019s Codex, claiming a classical algorithm for the math behind bitcoin's elliptic curve keys, and wrote that none of his new algorithms poses a practical threat to real-world cryptography.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin\" rel=\"nofollow\">AI-Built Paper Claims New Method for Bitcoin\u2019s Elliptic Curve Keys, Author Sees No Practical Threat</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
-          "published": "2026-12-16T16:44:54+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.8452,
+          "compound": -0.8519,
           "label": "BEARISH",
-          "confidence": 0.8452
-        }
-      ],
-      "no_news": false
-    },
-    "ETH": {
-      "article_count": 2,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 2,
-      "top_articles": [
-        {
-          "source": "CoinDesk",
-          "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-          "summary": "",
-          "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-          "published": "2026-12-16T12:21:44+00:00",
-          "coins": [
-            "ETH",
-            "USDT"
-          ],
-          "compound": 0.0,
-          "label": "NEUTRAL",
-          "confidence": 0.0
-        },
-        {
-          "source": "Decrypt",
-          "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-          "summary": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
-          "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-          "published": "2026-12-15T17:29:27+00:00",
-          "coins": [
-            "BTC",
-            "ETH"
-          ],
-          "compound": 0.0,
-          "label": "NEUTRAL",
-          "confidence": 0.0
+          "confidence": 0.8519
         }
       ],
       "no_news": false
     },
     "SOL": {
-      "article_count": 1,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
+      "article_count": 2,
+      "avg_compound": 0.064,
+      "overall": "BULLISH",
+      "bullish": 1,
       "bearish": 0,
       "neutral": 1,
       "top_articles": [
+        {
+          "source": "TheBlock",
+          "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+          "summary": "S&amp;P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+          "published": "2026-12-17T16:28:17+00:00",
+          "coins": [
+            "ETH",
+            "SOL"
+          ],
+          "compound": 0.128,
+          "label": "BULLISH",
+          "confidence": 0.128
+        },
         {
           "source": "TheBlock",
           "title": "Solana\u2019s Anatoly Yakovenko says Q1 target for post-quantum finality \u2018pretty easy\u2019",
@@ -166,40 +256,31 @@
     },
     "USDT": {
       "article_count": 1,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
+      "avg_compound": 0.0516,
+      "overall": "BULLISH",
+      "bullish": 1,
       "bearish": 0,
-      "neutral": 1,
+      "neutral": 0,
       "top_articles": [
         {
-          "source": "CoinDesk",
-          "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-          "summary": "",
-          "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-          "published": "2026-12-16T12:21:44+00:00",
+          "source": "Decrypt",
+          "title": "Brazil\u2019s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+          "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+          "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+          "published": "2026-12-17T20:05:41+00:00",
           "coins": [
+            "BTC",
             "ETH",
             "USDT"
           ],
-          "compound": 0.0,
-          "label": "NEUTRAL",
-          "confidence": 0.0
+          "compound": 0.0516,
+          "label": "BULLISH",
+          "confidence": 0.0516
         }
       ],
       "no_news": false
     },
     "ADA": {
-      "article_count": 0,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [],
-      "no_news": true
-    },
-    "AVAX": {
       "article_count": 0,
       "avg_compound": 0.0,
       "overall": "NEUTRAL",
@@ -289,16 +370,6 @@
       "top_articles": [],
       "no_news": true
     },
-    "UNI": {
-      "article_count": 0,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [],
-      "no_news": true
-    },
     "USDC": {
       "article_count": 0,
       "avg_compound": 0.0,
@@ -333,70 +404,37 @@
       "confidence": 0.9217
     },
     {
-      "source": "Decrypt",
-      "title": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-      "summary": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding.",
-      "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-      "published": "2026-12-15T22:32:00+00:00",
-      "coins": [],
-      "compound": -0.91,
-      "label": "BEARISH",
-      "confidence": 0.91
-    },
-    {
       "source": "TheBlock",
-      "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
-      "summary": "Three exploits on Initia since late October have resulted in roughly $6.8 million in losses.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
-      "published": "2026-12-16T16:07:03+00:00",
+      "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
+      "summary": "KuCoin Global plans to challenge an EU transaction ban and has advised affected users to withdraw funds before Jan. 7.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
+      "published": "2026-12-17T15:17:39+00:00",
       "coins": [],
-      "compound": -0.8225,
+      "compound": -0.8316,
       "label": "BEARISH",
-      "confidence": 0.8225
+      "confidence": 0.8316
     },
     {
-      "source": "Decrypt",
-      "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-      "summary": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.",
-      "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-      "published": "2026-12-15T19:16:03+00:00",
+      "source": "CoinDesk",
+      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+      "published": "2026-12-17T21:47:02+00:00",
       "coins": [],
-      "compound": 0.8074,
-      "label": "BULLISH",
-      "confidence": 0.8074
-    },
-    {
-      "source": "Decrypt",
-      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-      "summary": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
-      "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-      "published": "2026-12-15T18:46:03+00:00",
-      "coins": [],
-      "compound": 0.7184,
-      "label": "BULLISH",
-      "confidence": 0.7184
-    },
-    {
-      "source": "TheBlock",
-      "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
-      "summary": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
-      "published": "2026-12-17T05:09:21+00:00",
-      "coins": [],
-      "compound": -0.7003,
+      "compound": -0.7717,
       "label": "BEARISH",
-      "confidence": 0.7003
+      "confidence": 0.7717
     },
     {
-      "source": "TheBlock",
-      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
-      "summary": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-      "published": "2026-12-16T22:35:09+00:00",
+      "source": "CoinDesk",
+      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+      "summary": "",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+      "published": "2026-12-17T16:11:38+00:00",
       "coins": [],
-      "compound": 0.6369,
+      "compound": 0.6124,
       "label": "BULLISH",
-      "confidence": 0.6369
+      "confidence": 0.6124
     },
     {
       "source": "Decrypt",
@@ -421,6 +459,17 @@
       "confidence": 0.5994
     },
     {
+      "source": "Decrypt",
+      "title": "Senate Panel Threatens to Compel Nvidia\u2019s Board Chair to Testify Over AI Chip Exports to China",
+      "summary": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.",
+      "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+      "published": "2026-12-17T21:35:52+00:00",
+      "coins": [],
+      "compound": -0.5859,
+      "label": "BEARISH",
+      "confidence": 0.5859
+    },
+    {
       "source": "CoinDesk",
       "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
       "summary": "",
@@ -432,37 +481,37 @@
       "confidence": 0.5719
     },
     {
-      "source": "TheBlock",
-      "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
-      "summary": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
-      "published": "2026-12-16T19:21:42+00:00",
-      "coins": [],
-      "compound": 0.5106,
-      "label": "BULLISH",
-      "confidence": 0.5106
-    },
-    {
       "source": "Decrypt",
-      "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-      "summary": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chips.",
-      "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
-      "published": "2026-12-15T20:26:28+00:00",
+      "title": "The SEC Just Blessed DeFi Lending\u2014Without Writing a Rule",
+      "summary": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction\u2014the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
+      "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+      "published": "2026-12-17T18:46:03+00:00",
       "coins": [],
-      "compound": 0.4939,
+      "compound": 0.461,
       "label": "BULLISH",
-      "confidence": 0.4939
+      "confidence": 0.461
     },
     {
       "source": "CoinDesk",
-      "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
+      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
       "summary": "",
-      "url": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
-      "published": "2026-12-16T13:13:29+00:00",
+      "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+      "published": "2026-12-17T13:00:00+00:00",
       "coins": [],
-      "compound": -0.4404,
-      "label": "BEARISH",
-      "confidence": 0.4404
+      "compound": 0.4019,
+      "label": "BULLISH",
+      "confidence": 0.4019
+    },
+    {
+      "source": "TheBlock",
+      "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
+      "summary": "Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block.",
+      "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+      "published": "2026-12-17T16:55:02+00:00",
+      "coins": [],
+      "compound": 0.3254,
+      "label": "BULLISH",
+      "confidence": 0.3254
     },
     {
       "source": "Decrypt",
@@ -474,6 +523,39 @@
       "compound": 0.3182,
       "label": "BULLISH",
       "confidence": 0.3182
+    },
+    {
+      "source": "CoinDesk",
+      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "published": "2026-12-17T20:44:33+00:00",
+      "coins": [],
+      "compound": 0.296,
+      "label": "BULLISH",
+      "confidence": 0.296
+    },
+    {
+      "source": "CoinDesk",
+      "title": "EU cuts off Kyrgyzstan\u2019s entire crypto sector in latest Russia sanctions package",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+      "published": "2026-12-17T16:09:17+00:00",
+      "coins": [],
+      "compound": -0.296,
+      "label": "BEARISH",
+      "confidence": 0.296
+    },
+    {
+      "source": "TheBlock",
+      "title": "Kraken parent Payward launches xPO to tokenize shares in private companies",
+      "summary": "Kraken's parent unveils xPO, a platform for 1:1 share-backed tokens of private companies, with the first three offerings due in January 2027.",
+      "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+      "published": "2026-12-17T15:09:30+00:00",
+      "coins": [],
+      "compound": 0.296,
+      "label": "BULLISH",
+      "confidence": 0.296
     },
     {
       "source": "Decrypt",
@@ -521,17 +603,6 @@
     },
     {
       "source": "CoinDesk",
-      "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
-      "summary": "",
-      "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-      "published": "2026-12-16T13:00:00+00:00",
-      "coins": [],
-      "compound": 0.128,
-      "label": "BULLISH",
-      "confidence": 0.128
-    },
-    {
-      "source": "CoinDesk",
       "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
       "summary": "",
       "url": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
@@ -540,28 +611,6 @@
       "compound": 0.1027,
       "label": "BULLISH",
       "confidence": 0.1027
-    },
-    {
-      "source": "TheBlock",
-      "title": "Stablecoin Supply Lowest Level Since 2025",
-      "summary": "Stay Calm and Hyperliquid on Hyperliquid volume contracted sharply after posting a record-high-volume week on November 30th, with more than $108 billion in volume. This week, the exchange processed 56% less, at $47.7 billion, showing how sensitive trading is on the platform. Much of the volume in the last week of November was traded on [\u2026]",
-      "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
-      "published": "2026-12-16T16:45:04+00:00",
-      "coins": [],
-      "compound": -0.0772,
-      "label": "BEARISH",
-      "confidence": 0.0772
-    },
-    {
-      "source": "TheBlock",
-      "title": "Securitize\u2019s tokenized funds can now be used as DeFi collateral on Injective",
-      "summary": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
-      "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
-      "published": "2026-12-16T14:00:00+00:00",
-      "coins": [],
-      "compound": 0.0772,
-      "label": "BULLISH",
-      "confidence": 0.0772
     },
     {
       "source": "CoinDesk",
@@ -575,22 +624,11 @@
       "confidence": 0.0
     },
     {
-      "source": "CoinDesk",
-      "title": "Crypto Long & Short:  Pre-IPO perpetuals called Anthropic\u2019s open within 0.2%",
-      "summary": "",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
-      "published": "2026-12-16T16:00:00+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
       "source": "Decrypt",
-      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-      "summary": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool.",
-      "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
-      "published": "2026-12-15T20:46:03+00:00",
+      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+      "summary": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies\u2014with the first three offerings due in January.",
+      "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+      "published": "2026-12-17T17:06:05+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
@@ -613,17 +651,6 @@
       "summary": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
       "url": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
       "published": "2026-12-17T09:56:37+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
-      "source": "TheBlock",
-      "title": "Coinbase launches tokens tracking BlackRock\u2019s IBIT and 10 other iShares ETFs on Base",
-      "summary": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs, including IBIT, IVV, SOXX, and IAU, offering eligible non-U.S. investors 24/7 trading on Base.",
-      "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
-      "published": "2026-12-16T13:00:00+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
