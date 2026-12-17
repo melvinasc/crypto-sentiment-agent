@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:58:06.363060+00:00",
+  "generated_at": "2026-12-17T05:33:54.785553+00:00",
   "total_articles": 55,
   "coins": {
     "LINK": {
@@ -52,10 +52,10 @@
       "no_news": false
     },
     "BTC": {
-      "article_count": 24,
-      "avg_compound": -0.2326,
+      "article_count": 23,
+      "avg_compound": -0.297,
       "overall": "BEARISH",
-      "bullish": 4,
+      "bullish": 3,
       "bearish": 16,
       "neutral": 4,
       "top_articles": [
@@ -331,28 +331,6 @@
     },
     {
       "source": "TheBlock",
-      "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
-      "summary": "Michigan has reached a settlement with Kalshi that resolves a contempt motion alleging the platform violated a preliminary injunction.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
-      "published": "2026-12-16T03:49:09+00:00",
-      "coins": [],
-      "compound": -0.886,
-      "label": "BEARISH",
-      "confidence": 0.886
-    },
-    {
-      "source": "TheBlock",
-      "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
-      "summary": "The U.S. also sanctioned Laos Mobile for allegedly providing internet services to crypto scam centers.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
-      "published": "2026-12-15T21:56:53+00:00",
-      "coins": [],
-      "compound": -0.8591,
-      "label": "BEARISH",
-      "confidence": 0.8591
-    },
-    {
-      "source": "TheBlock",
       "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
       "summary": "Three exploits on Initia since late October have resulted in roughly $6.8 million in losses.",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
@@ -418,6 +396,28 @@
       "confidence": 0.7184
     },
     {
+      "source": "TheBlock",
+      "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+      "summary": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+      "published": "2026-12-17T05:09:21+00:00",
+      "coins": [],
+      "compound": -0.7003,
+      "label": "BEARISH",
+      "confidence": 0.7003
+    },
+    {
+      "source": "TheBlock",
+      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+      "summary": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+      "published": "2026-12-16T22:35:09+00:00",
+      "coins": [],
+      "compound": 0.6369,
+      "label": "BULLISH",
+      "confidence": 0.6369
+    },
+    {
       "source": "Decrypt",
       "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
       "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds\u2014spanning Treasuries, gold and international equities\u2014letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
@@ -474,17 +474,6 @@
     },
     {
       "source": "CoinDesk",
-      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-      "summary": "",
-      "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-      "published": "2026-12-15T17:43:48+00:00",
-      "coins": [],
-      "compound": 0.4767,
-      "label": "BULLISH",
-      "confidence": 0.4767
-    },
-    {
-      "source": "CoinDesk",
       "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
       "summary": "",
       "url": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
@@ -507,6 +496,17 @@
     },
     {
       "source": "Decrypt",
+      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+      "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
+      "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+      "published": "2026-12-16T22:15:02+00:00",
+      "coins": [],
+      "compound": -0.25,
+      "label": "BEARISH",
+      "confidence": 0.25
+    },
+    {
+      "source": "Decrypt",
       "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
       "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
       "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
@@ -526,6 +526,17 @@
       "compound": -0.2111,
       "label": "BEARISH",
       "confidence": 0.2111
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Major privacy coin debuts quantum defenses on its mainnet",
+      "summary": "",
+      "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+      "published": "2026-12-17T05:19:56+00:00",
+      "coins": [],
+      "compound": 0.1779,
+      "label": "BULLISH",
+      "confidence": 0.1779
     },
     {
       "source": "CoinDesk",
@@ -573,6 +584,17 @@
     },
     {
       "source": "CoinDesk",
+      "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
+      "published": "2026-12-16T21:13:58+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "CoinDesk",
       "title": "Crypto Long & Short:  Pre-IPO perpetuals called Anthropic\u2019s open within 0.2%",
       "summary": "",
       "url": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
@@ -588,17 +610,6 @@
       "summary": "",
       "url": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
       "published": "2026-12-16T10:45:46+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
-      "source": "CoinDesk",
-      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
-      "published": "2026-12-15T21:19:08+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
