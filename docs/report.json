@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:56:57.459953+00:00",
+  "generated_at": "2026-12-18T04:58:09.571874+00:00",
   "total_articles": 55,
   "coins": {
     "AVAX": {
@@ -167,11 +167,11 @@
       "no_news": false
     },
     "BTC": {
-      "article_count": 24,
-      "avg_compound": -0.1395,
+      "article_count": 26,
+      "avg_compound": -0.1578,
       "overall": "BEARISH",
-      "bullish": 9,
-      "bearish": 11,
+      "bullish": 10,
+      "bearish": 12,
       "neutral": 4,
       "top_articles": [
         {
@@ -188,6 +188,19 @@
           "confidence": 0.9674
         },
         {
+          "source": "Bitcoin Magazine",
+          "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=aeRmboXM7CU\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/aeRmboXM7CU/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin-aeRmboXM7CU.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin\" rel=\"nofollow\">Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin</a></p>\n<p>BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin\" rel=\"nofollow\">Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/patrickgreen\" rel=\"nofollow\">Patrick Green</a>.</p>",
+          "url": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+          "published": "2026-12-17T22:27:14+00:00",
+          "coins": [
+            "BTC"
+          ],
+          "compound": -0.9371,
+          "label": "BEARISH",
+          "confidence": 0.9371
+        },
+        {
           "source": "Decrypt",
           "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried?",
           "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
@@ -199,30 +212,17 @@
           "compound": -0.8834,
           "label": "BEARISH",
           "confidence": 0.8834
-        },
-        {
-          "source": "Bitcoin Magazine",
-          "title": "Bitcoin Price Rebounds to $45,800 From Wednesday\u2019s $42,450 Low as Chip Stocks Rally",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Holds-Near-60500-as-Treasury-Yields-Top-5.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from\" rel=\"nofollow\">Bitcoin Price Rebounds to $45,800 From Wednesday\u2019s $42,450 Low as Chip Stocks Rally</a></p>\n<p>The bitcoin price climbed to $45,800 at 6:10 a.m. ET Thursday, its highest level since Tuesday afternoon, after bouncing about 7.9% from Wednesday\u2019s low of $42,450 as a chip-led stock rally extended into a second day.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from\" rel=\"nofollow\">Bitcoin Price Rebounds to $45,800 From Wednesday\u2019s $42,450 Low as Chip Stocks Rally</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
-          "published": "2026-12-17T14:00:50+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.8519,
-          "label": "BEARISH",
-          "confidence": 0.8519
         }
       ],
       "no_news": false
     },
     "SOL": {
-      "article_count": 2,
-      "avg_compound": 0.064,
+      "article_count": 1,
+      "avg_compound": 0.128,
       "overall": "BULLISH",
       "bullish": 1,
       "bearish": 0,
-      "neutral": 1,
+      "neutral": 0,
       "top_articles": [
         {
           "source": "TheBlock",
@@ -237,19 +237,6 @@
           "compound": 0.128,
           "label": "BULLISH",
           "confidence": 0.128
-        },
-        {
-          "source": "TheBlock",
-          "title": "Solana\u2019s Anatoly Yakovenko says Q1 target for post-quantum finality \u2018pretty easy\u2019",
-          "summary": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
-          "url": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
-          "published": "2026-12-17T07:16:27+00:00",
-          "coins": [
-            "SOL"
-          ],
-          "compound": 0.0,
-          "label": "NEUTRAL",
-          "confidence": 0.0
         }
       ],
       "no_news": false
@@ -431,17 +418,6 @@
       "summary": "",
       "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
       "published": "2026-12-17T16:11:38+00:00",
-      "coins": [],
-      "compound": 0.6124,
-      "label": "BULLISH",
-      "confidence": 0.6124
-    },
-    {
-      "source": "Decrypt",
-      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-      "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds\u2014spanning Treasuries, gold and international equities\u2014letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
-      "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-      "published": "2026-12-16T13:01:02+00:00",
       "coins": [],
       "compound": 0.6124,
       "label": "BULLISH",
@@ -636,10 +612,10 @@
     },
     {
       "source": "TheBlock",
-      "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
-      "summary": "Zcash has added quantum-resistant signatures to transparent transactions, with shielded protection still in development.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
-      "published": "2026-12-17T11:08:57+00:00",
+      "title": "\u2018No longer just a crypto company\u2019: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+      "summary": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
+      "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+      "published": "2026-12-18T02:36:49+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
@@ -647,10 +623,10 @@
     },
     {
       "source": "TheBlock",
-      "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
-      "summary": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
-      "url": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
-      "published": "2026-12-17T09:56:37+00:00",
+      "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
+      "summary": "Zcash has added quantum-resistant signatures to transparent transactions, with shielded protection still in development.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+      "published": "2026-12-17T11:08:57+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
