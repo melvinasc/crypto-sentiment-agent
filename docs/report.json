@@ -1,31 +1,7 @@
 {
-  "generated_at": "2026-12-18T04:58:09.571874+00:00",
+  "generated_at": "2026-12-18T12:26:24.052924+00:00",
   "total_articles": 55,
   "coins": {
-    "AVAX": {
-      "article_count": 1,
-      "avg_compound": 0.6249,
-      "overall": "BULLISH",
-      "bullish": 1,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [
-        {
-          "source": "TheBlock",
-          "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
-          "summary": "Avalanche's Quill enable existing smart contract wallets to use quantum-resistant signatures.",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
-          "published": "2026-12-17T14:00:00+00:00",
-          "coins": [
-            "AVAX"
-          ],
-          "compound": 0.6249,
-          "label": "BULLISH",
-          "confidence": 0.6249
-        }
-      ],
-      "no_news": false
-    },
     "UNI": {
       "article_count": 1,
       "avg_compound": -0.4215,
@@ -52,7 +28,7 @@
     },
     "ETH": {
       "article_count": 4,
-      "avg_compound": -0.3743,
+      "avg_compound": -0.3876,
       "overall": "BEARISH",
       "bullish": 2,
       "bearish": 2,
@@ -60,16 +36,17 @@
       "top_articles": [
         {
           "source": "TheBlock",
-          "title": "Ethereum Foundation researchers found a \u2018much more devastating\u2019 attack on elliptic curve cryptography, Justin Drake says",
-          "summary": "Justin Drake said seven Ethereum Foundation researchers had identified a \"much more devastating attack\" on elliptic curve cryptography.",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
-          "published": "2026-12-17T13:31:40+00:00",
+          "title": "JPMorgan says quantum fears turn bitcoin traders \u2018extremely bearish\u2019, Justin Drake warns of a more serious cryptographic attack, and more",
+          "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+          "published": "2026-12-18T05:40:00+00:00",
           "coins": [
+            "BTC",
             "ETH"
           ],
-          "compound": -0.9072,
+          "compound": -0.9602,
           "label": "BEARISH",
-          "confidence": 0.9072
+          "confidence": 0.9602
         },
         {
           "source": "Decrypt",
@@ -166,56 +143,6 @@
       ],
       "no_news": false
     },
-    "BTC": {
-      "article_count": 26,
-      "avg_compound": -0.1578,
-      "overall": "BEARISH",
-      "bullish": 10,
-      "bearish": 12,
-      "neutral": 4,
-      "top_articles": [
-        {
-          "source": "Bitcoin Magazine",
-          "title": "Joe Consorti: Fed Risks Massive Policy Error \u2013 Bitcoin to be the \u201cFastest Horse\u201d in 2027",
-          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=sDZ0PExJwYQ\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/sDZ0PExJwYQ/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027-sDZ0PExJwYQ.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027\" rel=\"nofollow\">Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the \u201cFastest Horse\u201d in 2027</a></p>\n<p>Theya head of growth Joe Consorti warns the Fed risks a massive policy error by hiking rates to fight oil-driven inflation.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027\" rel=\"nofollow\">Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the \u201cFastest Horse\u201d in 2027</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/patrickgreen\" rel=\"nofollow\">Patrick Green</a>.</p>",
-          "url": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
-          "published": "2026-12-17T20:35:38+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.9674,
-          "label": "BEARISH",
-          "confidence": 0.9674
-        },
-        {
-          "source": "Bitcoin Magazine",
-          "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
-          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=aeRmboXM7CU\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/aeRmboXM7CU/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin-aeRmboXM7CU.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin\" rel=\"nofollow\">Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin</a></p>\n<p>BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin\" rel=\"nofollow\">Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/patrickgreen\" rel=\"nofollow\">Patrick Green</a>.</p>",
-          "url": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
-          "published": "2026-12-17T22:27:14+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.9371,
-          "label": "BEARISH",
-          "confidence": 0.9371
-        },
-        {
-          "source": "Decrypt",
-          "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried?",
-          "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
-          "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-          "published": "2026-12-16T20:36:03+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.8834,
-          "label": "BEARISH",
-          "confidence": 0.8834
-        }
-      ],
-      "no_news": false
-    },
     "SOL": {
       "article_count": 1,
       "avg_compound": 0.128,
@@ -237,6 +164,57 @@
           "compound": 0.128,
           "label": "BULLISH",
           "confidence": 0.128
+        }
+      ],
+      "no_news": false
+    },
+    "BTC": {
+      "article_count": 32,
+      "avg_compound": -0.1194,
+      "overall": "BEARISH",
+      "bullish": 13,
+      "bearish": 13,
+      "neutral": 6,
+      "top_articles": [
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Joe Consorti: Fed Risks Massive Policy Error \u2013 Bitcoin to be the \u201cFastest Horse\u201d in 2027",
+          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=sDZ0PExJwYQ\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/sDZ0PExJwYQ/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027-sDZ0PExJwYQ.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027\" rel=\"nofollow\">Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the \u201cFastest Horse\u201d in 2027</a></p>\n<p>Theya head of growth Joe Consorti warns the Fed risks a massive policy error by hiking rates to fight oil-driven inflation.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027\" rel=\"nofollow\">Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the \u201cFastest Horse\u201d in 2027</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/patrickgreen\" rel=\"nofollow\">Patrick Green</a>.</p>",
+          "url": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
+          "published": "2026-12-17T20:35:38+00:00",
+          "coins": [
+            "BTC"
+          ],
+          "compound": -0.9674,
+          "label": "BEARISH",
+          "confidence": 0.9674
+        },
+        {
+          "source": "TheBlock",
+          "title": "JPMorgan says quantum fears turn bitcoin traders \u2018extremely bearish\u2019, Justin Drake warns of a more serious cryptographic attack, and more",
+          "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+          "published": "2026-12-18T05:40:00+00:00",
+          "coins": [
+            "BTC",
+            "ETH"
+          ],
+          "compound": -0.9602,
+          "label": "BEARISH",
+          "confidence": 0.9602
+        },
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=aeRmboXM7CU\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/aeRmboXM7CU/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin-aeRmboXM7CU.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin\" rel=\"nofollow\">Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin</a></p>\n<p>BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin\" rel=\"nofollow\">Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/patrickgreen\" rel=\"nofollow\">Patrick Green</a>.</p>",
+          "url": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+          "published": "2026-12-17T22:27:14+00:00",
+          "coins": [
+            "BTC"
+          ],
+          "compound": -0.9371,
+          "label": "BEARISH",
+          "confidence": 0.9371
         }
       ],
       "no_news": false
@@ -268,6 +246,16 @@
       "no_news": false
     },
     "ADA": {
+      "article_count": 0,
+      "avg_compound": 0.0,
+      "overall": "NEUTRAL",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [],
+      "no_news": true
+    },
+    "AVAX": {
       "article_count": 0,
       "avg_compound": 0.0,
       "overall": "NEUTRAL",
@@ -392,14 +380,25 @@
     },
     {
       "source": "TheBlock",
-      "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
-      "summary": "KuCoin Global plans to challenge an EU transaction ban and has advised affected users to withdraw funds before Jan. 7.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
-      "published": "2026-12-17T15:17:39+00:00",
+      "title": "Jack Dorsey\u2019s Block to pay $964 million to settle DOJ anti-money laundering charges",
+      "summary": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+      "published": "2026-12-18T06:12:39+00:00",
       "coins": [],
-      "compound": -0.8316,
+      "compound": -0.891,
       "label": "BEARISH",
-      "confidence": 0.8316
+      "confidence": 0.891
+    },
+    {
+      "source": "Decrypt",
+      "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+      "summary": "The Commerce Secretary faced bipartisan anger at a Senate hearing on chip smuggling, as the attorney general distanced himself from it.",
+      "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+      "published": "2026-12-18T10:31:02+00:00",
+      "coins": [],
+      "compound": -0.8658,
+      "label": "BEARISH",
+      "confidence": 0.8658
     },
     {
       "source": "CoinDesk",
@@ -413,6 +412,28 @@
       "confidence": 0.7717
     },
     {
+      "source": "TheBlock",
+      "title": "Japan\u2019s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
+      "summary": "Existing tax reporting requirements have hindered efforts to make trust-based yen stablecoins freely transferable between external wallets.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
+      "published": "2026-12-18T11:17:06+00:00",
+      "coins": [],
+      "compound": 0.765,
+      "label": "BULLISH",
+      "confidence": 0.765
+    },
+    {
+      "source": "TheBlock",
+      "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
+      "summary": "North Korean hackers used fake recruitment drives and malicious coding tests to breach crypto firms amid record cryptocurrency thefts.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+      "published": "2026-12-18T09:19:56+00:00",
+      "coins": [],
+      "compound": -0.7351,
+      "label": "BEARISH",
+      "confidence": 0.7351
+    },
+    {
       "source": "CoinDesk",
       "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
       "summary": "",
@@ -424,17 +445,6 @@
       "confidence": 0.6124
     },
     {
-      "source": "CoinDesk",
-      "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
-      "summary": "",
-      "url": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
-      "published": "2026-12-16T17:53:34+00:00",
-      "coins": [],
-      "compound": -0.5994,
-      "label": "BEARISH",
-      "confidence": 0.5994
-    },
-    {
       "source": "Decrypt",
       "title": "Senate Panel Threatens to Compel Nvidia\u2019s Board Chair to Testify Over AI Chip Exports to China",
       "summary": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.",
@@ -444,17 +454,6 @@
       "compound": -0.5859,
       "label": "BEARISH",
       "confidence": 0.5859
-    },
-    {
-      "source": "CoinDesk",
-      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
-      "published": "2026-12-16T18:50:08+00:00",
-      "coins": [],
-      "compound": 0.5719,
-      "label": "BULLISH",
-      "confidence": 0.5719
     },
     {
       "source": "Decrypt",
@@ -523,17 +522,6 @@
       "confidence": 0.296
     },
     {
-      "source": "TheBlock",
-      "title": "Kraken parent Payward launches xPO to tokenize shares in private companies",
-      "summary": "Kraken's parent unveils xPO, a platform for 1:1 share-backed tokens of private companies, with the first three offerings due in January 2027.",
-      "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
-      "published": "2026-12-17T15:09:30+00:00",
-      "coins": [],
-      "compound": 0.296,
-      "label": "BULLISH",
-      "confidence": 0.296
-    },
-    {
       "source": "Decrypt",
       "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
       "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
@@ -545,28 +533,6 @@
       "confidence": 0.25
     },
     {
-      "source": "Decrypt",
-      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-      "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
-      "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-      "published": "2026-12-16T18:19:29+00:00",
-      "coins": [],
-      "compound": 0.2263,
-      "label": "BULLISH",
-      "confidence": 0.2263
-    },
-    {
-      "source": "Decrypt",
-      "title": "Nvidia\u2019s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
-      "summary": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate what the chipmaker\u2019s board knew about his affairs and controversial business dealings.",
-      "url": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-      "published": "2026-12-16T17:15:02+00:00",
-      "coins": [],
-      "compound": -0.2111,
-      "label": "BEARISH",
-      "confidence": 0.2111
-    },
-    {
       "source": "CoinDesk",
       "title": "Major privacy coin debuts quantum defenses on its mainnet",
       "summary": "",
@@ -576,17 +542,6 @@
       "compound": 0.1779,
       "label": "BULLISH",
       "confidence": 0.1779
-    },
-    {
-      "source": "CoinDesk",
-      "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
-      "published": "2026-12-16T16:01:47+00:00",
-      "coins": [],
-      "compound": 0.1027,
-      "label": "BULLISH",
-      "confidence": 0.1027
     },
     {
       "source": "CoinDesk",
@@ -616,17 +571,6 @@
       "summary": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
       "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
       "published": "2026-12-18T02:36:49+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
-      "source": "TheBlock",
-      "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
-      "summary": "Zcash has added quantum-resistant signatures to transparent transactions, with shielded protection still in development.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
-      "published": "2026-12-17T11:08:57+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
