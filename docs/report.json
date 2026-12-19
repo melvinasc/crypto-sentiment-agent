@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:48:56.247788+00:00",
+  "generated_at": "2026-12-19T04:51:39.933570+00:00",
   "total_articles": 55,
   "coins": {
     "UNI": {
@@ -22,6 +22,31 @@
           "compound": -0.4215,
           "label": "BEARISH",
           "confidence": 0.4215
+        }
+      ],
+      "no_news": false
+    },
+    "BNB": {
+      "article_count": 1,
+      "avg_compound": 0.3612,
+      "overall": "BULLISH",
+      "bullish": 1,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "TheBlock",
+          "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+          "summary": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+          "published": "2026-12-18T21:16:29+00:00",
+          "coins": [
+            "BNB",
+            "USDC"
+          ],
+          "compound": 0.3612,
+          "label": "BULLISH",
+          "confidence": 0.3612
         }
       ],
       "no_news": false
@@ -51,51 +76,13 @@
       ],
       "no_news": false
     },
-    "BNB": {
-      "article_count": 2,
-      "avg_compound": 0.3506,
-      "overall": "BULLISH",
-      "bullish": 2,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [
-        {
-          "source": "TheBlock",
-          "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-          "summary": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.",
-          "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-          "published": "2026-12-18T21:16:29+00:00",
-          "coins": [
-            "BNB",
-            "USDC"
-          ],
-          "compound": 0.3612,
-          "label": "BULLISH",
-          "confidence": 0.3612
-        },
-        {
-          "source": "TheBlock",
-          "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
-          "summary": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
-          "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
-          "published": "2026-12-17T19:08:48+00:00",
-          "coins": [
-            "BNB"
-          ],
-          "compound": 0.34,
-          "label": "BULLISH",
-          "confidence": 0.34
-        }
-      ],
-      "no_news": false
-    },
     "BTC": {
-      "article_count": 29,
-      "avg_compound": -0.3452,
+      "article_count": 28,
+      "avg_compound": -0.3584,
       "overall": "BEARISH",
       "bullish": 6,
       "bearish": 19,
-      "neutral": 4,
+      "neutral": 3,
       "top_articles": [
         {
           "source": "Bitcoin Magazine",
@@ -484,6 +471,17 @@
       "confidence": 0.5423
     },
     {
+      "source": "TheBlock",
+      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+      "summary": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+      "published": "2026-12-18T22:09:09+00:00",
+      "coins": [],
+      "compound": 0.4774,
+      "label": "BULLISH",
+      "confidence": 0.4774
+    },
+    {
       "source": "Decrypt",
       "title": "The SEC Just Blessed DeFi Lending\u2014Without Writing a Rule",
       "summary": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction\u2014the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
@@ -537,6 +535,17 @@
       "compound": -0.296,
       "label": "BEARISH",
       "confidence": 0.296
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+      "published": "2026-12-18T23:42:28+00:00",
+      "coins": [],
+      "compound": -0.0258,
+      "label": "NEUTRAL",
+      "confidence": 0.0258
     },
     {
       "source": "CoinDesk",
