@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:07:33.740470+00:00",
+  "generated_at": "2026-12-20T04:40:45.239323+00:00",
   "total_articles": 55,
   "coins": {
     "UNI": {
@@ -77,11 +77,11 @@
       "no_news": false
     },
     "BTC": {
-      "article_count": 27,
-      "avg_compound": -0.2453,
+      "article_count": 25,
+      "avg_compound": -0.2075,
       "overall": "BEARISH",
       "bullish": 9,
-      "bearish": 16,
+      "bearish": 14,
       "neutral": 2,
       "top_articles": [
         {
@@ -98,20 +98,6 @@
           "confidence": 0.9723
         },
         {
-          "source": "TheBlock",
-          "title": "JPMorgan says quantum fears turn bitcoin traders \u2018extremely bearish\u2019, Justin Drake warns of a more serious cryptographic attack, and more",
-          "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
-          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-          "published": "2026-12-18T05:40:00+00:00",
-          "coins": [
-            "BTC",
-            "ETH"
-          ],
-          "compound": -0.9602,
-          "label": "BEARISH",
-          "confidence": 0.9602
-        },
-        {
           "source": "Bitcoin Magazine",
           "title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
           "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/07/JPMorgan-Says-the-Real-Threat-to-Bitcoin-Isnt-Strategy-MSTR-\u2014-Its-Private-Blockchains.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish\" rel=\"nofollow\">JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target</a></p>\n<p>JPMorgan analysts said bitcoin positioning gauges reached record bearish levels amid quantum fears, before Reuters reported that CEO Jamie Dimon told bank CEOs the bank targets July 1, 2027, for post-quantum encryption.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish\" rel=\"nofollow\">JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
@@ -123,32 +109,71 @@
           "compound": -0.9136,
           "label": "BEARISH",
           "confidence": 0.9136
+        },
+        {
+          "source": "Decrypt",
+          "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+          "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
+          "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+          "published": "2026-12-17T22:41:13+00:00",
+          "coins": [
+            "BTC"
+          ],
+          "compound": -0.8779,
+          "label": "BEARISH",
+          "confidence": 0.8779
+        }
+      ],
+      "no_news": false
+    },
+    "USDT": {
+      "article_count": 2,
+      "avg_compound": 0.1024,
+      "overall": "BULLISH",
+      "bullish": 2,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "CoinDesk",
+          "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+          "summary": "",
+          "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+          "published": "2026-12-19T13:00:00+00:00",
+          "coins": [
+            "USDT",
+            "BTC"
+          ],
+          "compound": 0.1531,
+          "label": "BULLISH",
+          "confidence": 0.1531
+        },
+        {
+          "source": "Decrypt",
+          "title": "Brazil\u2019s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+          "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+          "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+          "published": "2026-12-17T20:05:41+00:00",
+          "coins": [
+            "BTC",
+            "ETH",
+            "USDT"
+          ],
+          "compound": 0.0516,
+          "label": "BULLISH",
+          "confidence": 0.0516
         }
       ],
       "no_news": false
     },
     "ETH": {
-      "article_count": 6,
-      "avg_compound": -0.2266,
+      "article_count": 5,
+      "avg_compound": -0.0799,
       "overall": "BEARISH",
       "bullish": 2,
-      "bearish": 3,
+      "bearish": 2,
       "neutral": 1,
       "top_articles": [
-        {
-          "source": "TheBlock",
-          "title": "JPMorgan says quantum fears turn bitcoin traders \u2018extremely bearish\u2019, Justin Drake warns of a more serious cryptographic attack, and more",
-          "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
-          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-          "published": "2026-12-18T05:40:00+00:00",
-          "coins": [
-            "BTC",
-            "ETH"
-          ],
-          "compound": -0.9602,
-          "label": "BEARISH",
-          "confidence": 0.9602
-        },
         {
           "source": "TheBlock",
           "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
@@ -175,31 +200,6 @@
           "compound": 0.5106,
           "label": "BULLISH",
           "confidence": 0.5106
-        }
-      ],
-      "no_news": false
-    },
-    "USDT": {
-      "article_count": 2,
-      "avg_compound": 0.1024,
-      "overall": "BULLISH",
-      "bullish": 2,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [
-        {
-          "source": "CoinDesk",
-          "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-          "summary": "",
-          "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-          "published": "2026-12-19T13:00:00+00:00",
-          "coins": [
-            "USDT",
-            "BTC"
-          ],
-          "compound": 0.1531,
-          "label": "BULLISH",
-          "confidence": 0.1531
         },
         {
           "source": "Decrypt",
@@ -462,6 +462,17 @@
       "confidence": 0.6124
     },
     {
+      "source": "TheBlock",
+      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+      "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "published": "2026-12-19T21:47:34+00:00",
+      "coins": [],
+      "compound": -0.5994,
+      "label": "BEARISH",
+      "confidence": 0.5994
+    },
+    {
       "source": "Decrypt",
       "title": "Senate Panel Threatens to Compel Nvidia\u2019s Board Chair to Testify Over AI Chip Exports to China",
       "summary": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.",
@@ -537,6 +548,17 @@
       "compound": -0.296,
       "label": "BEARISH",
       "confidence": 0.296
+    },
+    {
+      "source": "TheBlock",
+      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+      "summary": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "published": "2026-12-19T23:08:53+00:00",
+      "coins": [],
+      "compound": -0.1043,
+      "label": "BEARISH",
+      "confidence": 0.1043
     },
     {
       "source": "CoinDesk",
