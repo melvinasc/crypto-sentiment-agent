@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:55:40.690288+00:00",
+  "generated_at": "2026-12-20T17:08:37.656977+00:00",
   "total_articles": 55,
   "coins": {
     "UNI": {
@@ -22,31 +22,6 @@
           "compound": -0.4215,
           "label": "BEARISH",
           "confidence": 0.4215
-        }
-      ],
-      "no_news": false
-    },
-    "BNB": {
-      "article_count": 1,
-      "avg_compound": 0.3612,
-      "overall": "BULLISH",
-      "bullish": 1,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [
-        {
-          "source": "TheBlock",
-          "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-          "summary": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.",
-          "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-          "published": "2026-12-18T21:16:29+00:00",
-          "coins": [
-            "BNB",
-            "USDC"
-          ],
-          "compound": 0.3612,
-          "label": "BULLISH",
-          "confidence": 0.3612
         }
       ],
       "no_news": false
@@ -219,6 +194,44 @@
       ],
       "no_news": false
     },
+    "BNB": {
+      "article_count": 2,
+      "avg_compound": 0.044,
+      "overall": "NEUTRAL",
+      "bullish": 1,
+      "bearish": 1,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "TheBlock",
+          "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+          "summary": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+          "published": "2026-12-18T21:16:29+00:00",
+          "coins": [
+            "BNB",
+            "USDC"
+          ],
+          "compound": 0.3612,
+          "label": "BULLISH",
+          "confidence": 0.3612
+        },
+        {
+          "source": "Decrypt",
+          "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+          "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation\u2014but faster freezes locked up a record share of October's Binance haul.",
+          "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+          "published": "2026-12-20T15:01:04+00:00",
+          "coins": [
+            "BNB"
+          ],
+          "compound": -0.2732,
+          "label": "BEARISH",
+          "confidence": 0.2732
+        }
+      ],
+      "no_news": false
+    },
     "ADA": {
       "article_count": 0,
       "avg_compound": 0.0,
@@ -351,17 +364,6 @@
     }
   },
   "uncategorised": [
-    {
-      "source": "TheBlock",
-      "title": "Jack Dorsey\u2019s Block to pay $964 million to settle DOJ anti-money laundering charges",
-      "summary": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
-      "published": "2026-12-18T06:12:39+00:00",
-      "coins": [],
-      "compound": -0.891,
-      "label": "BEARISH",
-      "confidence": 0.891
-    },
     {
       "source": "Decrypt",
       "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
@@ -506,17 +508,6 @@
       "confidence": 0.4774
     },
     {
-      "source": "Decrypt",
-      "title": "The SEC Just Blessed DeFi Lending\u2014Without Writing a Rule",
-      "summary": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction\u2014the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
-      "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
-      "published": "2026-12-17T18:46:03+00:00",
-      "coins": [],
-      "compound": 0.461,
-      "label": "BULLISH",
-      "confidence": 0.461
-    },
-    {
       "source": "CoinDesk",
       "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
       "summary": "",
@@ -548,6 +539,17 @@
       "compound": -0.296,
       "label": "BEARISH",
       "confidence": 0.296
+    },
+    {
+      "source": "TheBlock",
+      "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+      "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+      "published": "2026-12-20T14:53:50+00:00",
+      "coins": [],
+      "compound": -0.1531,
+      "label": "BEARISH",
+      "confidence": 0.1531
     },
     {
       "source": "TheBlock",
