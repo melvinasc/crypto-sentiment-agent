@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-20T17:08:37.656977+00:00",
+  "generated_at": "2026-12-20T21:24:01.814174+00:00",
   "total_articles": 55,
   "coins": {
+    "DOGE": {
+      "article_count": 1,
+      "avg_compound": -0.93,
+      "overall": "BEARISH",
+      "bullish": 0,
+      "bearish": 1,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "TheBlock",
+          "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+          "summary": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
+          "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+          "published": "2026-12-20T21:13:10+00:00",
+          "coins": [
+            "DOGE"
+          ],
+          "compound": -0.93,
+          "label": "BEARISH",
+          "confidence": 0.93
+        }
+      ],
+      "no_news": false
+    },
     "UNI": {
       "article_count": 1,
       "avg_compound": -0.4215,
@@ -53,7 +77,7 @@
     },
     "BTC": {
       "article_count": 25,
-      "avg_compound": -0.2075,
+      "avg_compound": -0.2021,
       "overall": "BEARISH",
       "bullish": 9,
       "bearish": 14,
@@ -262,16 +286,6 @@
       "top_articles": [],
       "no_news": true
     },
-    "DOGE": {
-      "article_count": 0,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [],
-      "no_news": true
-    },
     "DOT": {
       "article_count": 0,
       "avg_compound": 0.0,
@@ -418,17 +432,6 @@
       "compound": -0.743,
       "label": "BEARISH",
       "confidence": 0.743
-    },
-    {
-      "source": "TheBlock",
-      "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
-      "summary": "North Korean hackers used fake recruitment drives and malicious coding tests to breach crypto firms amid record cryptocurrency thefts.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
-      "published": "2026-12-18T09:19:56+00:00",
-      "coins": [],
-      "compound": -0.7351,
-      "label": "BEARISH",
-      "confidence": 0.7351
     },
     {
       "source": "Decrypt",
