@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T00:20:39.240450+00:00",
+  "generated_at": "2026-12-22T13:49:39.847902+00:00",
   "total_articles": 54,
   "coins": {
     "DOGE": {
-      "article_count": 2,
-      "avg_compound": -0.8871,
+      "article_count": 1,
+      "avg_compound": -0.93,
       "overall": "BEARISH",
       "bullish": 0,
-      "bearish": 2,
+      "bearish": 1,
       "neutral": 0,
       "top_articles": [
         {
@@ -22,31 +22,31 @@
           "compound": -0.93,
           "label": "BEARISH",
           "confidence": 0.93
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
-          "summary": "",
-          "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
-          "published": "2026-12-21T05:34:26+00:00",
-          "coins": [
-            "DOGE"
-          ],
-          "compound": -0.8442,
-          "label": "BEARISH",
-          "confidence": 0.8442
         }
       ],
       "no_news": false
     },
     "BNB": {
       "article_count": 2,
-      "avg_compound": -0.1366,
-      "overall": "BEARISH",
-      "bullish": 0,
+      "avg_compound": 0.1877,
+      "overall": "BULLISH",
+      "bullish": 1,
       "bearish": 1,
-      "neutral": 1,
+      "neutral": 0,
       "top_articles": [
+        {
+          "source": "CoinDesk",
+          "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+          "summary": "",
+          "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+          "published": "2026-12-22T09:32:09+00:00",
+          "coins": [
+            "BNB"
+          ],
+          "compound": 0.6486,
+          "label": "BULLISH",
+          "confidence": 0.6486
+        },
         {
           "source": "Decrypt",
           "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
@@ -59,30 +59,67 @@
           "compound": -0.2732,
           "label": "BEARISH",
           "confidence": 0.2732
-        },
+        }
+      ],
+      "no_news": false
+    },
+    "ETH": {
+      "article_count": 9,
+      "avg_compound": 0.0312,
+      "overall": "NEUTRAL",
+      "bullish": 4,
+      "bearish": 2,
+      "neutral": 3,
+      "top_articles": [
         {
           "source": "CoinDesk",
-          "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+          "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
           "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
-          "published": "2026-12-21T05:56:45+00:00",
+          "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+          "published": "2026-12-21T12:49:28+00:00",
           "coins": [
-            "BNB"
+            "ETH"
           ],
-          "compound": 0.0,
-          "label": "NEUTRAL",
-          "confidence": 0.0
+          "compound": -0.7184,
+          "label": "BEARISH",
+          "confidence": 0.7184
+        },
+        {
+          "source": "Decrypt",
+          "title": "Morning Minute: Tom Lee\u2019s Bitmine Hits 5% of Ethereum\u2014Now What?",
+          "summary": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
+          "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+          "published": "2026-12-22T13:06:49+00:00",
+          "coins": [
+            "ETH"
+          ],
+          "compound": 0.5204,
+          "label": "BULLISH",
+          "confidence": 0.5204
+        },
+        {
+          "source": "TheBlock",
+          "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+          "summary": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.",
+          "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+          "published": "2026-12-21T08:26:17+00:00",
+          "coins": [
+            "ETH"
+          ],
+          "compound": 0.2263,
+          "label": "BULLISH",
+          "confidence": 0.2263
         }
       ],
       "no_news": false
     },
     "BTC": {
-      "article_count": 23,
-      "avg_compound": -0.1046,
-      "overall": "BEARISH",
-      "bullish": 7,
-      "bearish": 11,
-      "neutral": 5,
+      "article_count": 22,
+      "avg_compound": -0.0128,
+      "overall": "NEUTRAL",
+      "bullish": 8,
+      "bearish": 7,
+      "neutral": 7,
       "top_articles": [
         {
           "source": "Bitcoin Magazine",
@@ -112,66 +149,16 @@
         },
         {
           "source": "Bitcoin Magazine",
-          "title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
-          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=h9JMRnkdMD4\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/h9JMRnkdMD4/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught-h9JMRnkdMD4.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught\" rel=\"nofollow\">Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught</a></p>\n<p>Hydra Host co-founder and CEO Ariel Deschapell warns that every bank you've ever heard of will eventually be hacked as AI finds new holes.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught\" rel=\"nofollow\">Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/mark-mason\" rel=\"nofollow\">Mark Mason</a>.</p>",
-          "url": "https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught",
-          "published": "2026-12-20T16:00:13+00:00",
+          "title": "Former Bitcoin Core Dev Responds to Google\u2019s Cryptography Warning",
+          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=A1vGIHFyCcQ\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/A1vGIHFyCcQ/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-A1vGIHFyCcQ.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2\" rel=\"nofollow\">Former Bitcoin Core Dev Responds to Google\u2019s Cryptography Warning</a></p>\n<p>Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2\" rel=\"nofollow\">Former Bitcoin Core Dev Responds to Google\u2019s Cryptography Warning</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/patrickgreen\" rel=\"nofollow\">Patrick Green</a>.</p>",
+          "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
+          "published": "2026-12-21T23:46:24+00:00",
           "coins": [
             "BTC"
           ],
-          "compound": -0.8074,
+          "compound": -0.7269,
           "label": "BEARISH",
-          "confidence": 0.8074
-        }
-      ],
-      "no_news": false
-    },
-    "ETH": {
-      "article_count": 6,
-      "avg_compound": -0.0228,
-      "overall": "NEUTRAL",
-      "bullish": 3,
-      "bearish": 1,
-      "neutral": 2,
-      "top_articles": [
-        {
-          "source": "CoinDesk",
-          "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-          "summary": "",
-          "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
-          "published": "2026-12-21T12:49:28+00:00",
-          "coins": [
-            "ETH"
-          ],
-          "compound": -0.7184,
-          "label": "BEARISH",
-          "confidence": 0.7184
-        },
-        {
-          "source": "TheBlock",
-          "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
-          "summary": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.",
-          "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
-          "published": "2026-12-21T08:26:17+00:00",
-          "coins": [
-            "ETH"
-          ],
-          "compound": 0.2263,
-          "label": "BULLISH",
-          "confidence": 0.2263
-        },
-        {
-          "source": "Decrypt",
-          "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-          "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
-          "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-          "published": "2026-12-21T14:28:41+00:00",
-          "coins": [
-            "ETH"
-          ],
-          "compound": 0.2023,
-          "label": "BULLISH",
-          "confidence": 0.2023
+          "confidence": 0.7269
         }
       ],
       "no_news": false
@@ -355,17 +342,6 @@
       "confidence": 0.8176
     },
     {
-      "source": "Decrypt",
-      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-      "summary": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
-      "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-      "published": "2026-12-18T13:18:36+00:00",
-      "coins": [],
-      "compound": -0.743,
-      "label": "BEARISH",
-      "confidence": 0.743
-    },
-    {
       "source": "TheBlock",
       "title": "House passes bill banning prediction market bets on war and death, sending it to Trump\u2019s desk",
       "summary": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree.",
@@ -377,22 +353,22 @@
       "confidence": 0.7269
     },
     {
+      "source": "TheBlock",
+      "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+      "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+      "published": "2026-12-22T07:43:19+00:00",
+      "coins": [],
+      "compound": -0.7003,
+      "label": "BEARISH",
+      "confidence": 0.7003
+    },
+    {
       "source": "Decrypt",
       "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
       "summary": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.",
       "url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
       "published": "2026-12-21T09:50:01+00:00",
-      "coins": [],
-      "compound": 0.6908,
-      "label": "BULLISH",
-      "confidence": 0.6908
-    },
-    {
-      "source": "Decrypt",
-      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-      "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange\u2019s customers.",
-      "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-      "published": "2026-12-18T17:52:03+00:00",
       "coins": [],
       "compound": 0.6908,
       "label": "BULLISH",
@@ -466,14 +442,14 @@
     },
     {
       "source": "CoinDesk",
-      "title": "Coinbase CEO says crypto\u2019s speculative token era is over. Industry leaders largely agree.",
+      "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
       "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
-      "published": "2026-12-21T12:02:08+00:00",
+      "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+      "published": "2026-12-22T11:55:12+00:00",
       "coins": [],
-      "compound": 0.4404,
+      "compound": 0.4215,
       "label": "BULLISH",
-      "confidence": 0.4404
+      "confidence": 0.4215
     },
     {
       "source": "Decrypt",
@@ -487,26 +463,37 @@
       "confidence": 0.296
     },
     {
-      "source": "TheBlock",
-      "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
-      "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
-      "published": "2026-12-20T14:53:50+00:00",
+      "source": "Decrypt",
+      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+      "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
+      "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+      "published": "2026-12-22T10:05:07+00:00",
       "coins": [],
-      "compound": -0.1531,
-      "label": "BEARISH",
-      "confidence": 0.1531
+      "compound": 0.1943,
+      "label": "BULLISH",
+      "confidence": 0.1943
     },
     {
-      "source": "TheBlock",
-      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-      "summary": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-      "published": "2026-12-19T23:08:53+00:00",
+      "source": "CoinDesk",
+      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+      "published": "2026-12-22T08:10:47+00:00",
       "coins": [],
-      "compound": -0.1043,
+      "compound": 0.1697,
+      "label": "BULLISH",
+      "confidence": 0.1697
+    },
+    {
+      "source": "Decrypt",
+      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+      "summary": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
+      "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+      "published": "2026-12-22T12:56:57+00:00",
+      "coins": [],
+      "compound": -0.1027,
       "label": "BEARISH",
-      "confidence": 0.1043
+      "confidence": 0.1027
     },
     {
       "source": "TheBlock",
@@ -521,43 +508,43 @@
     },
     {
       "source": "CoinDesk",
+      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+      "summary": "",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+      "published": "2026-12-22T13:42:49+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "CoinDesk",
+      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "summary": "",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "published": "2026-12-22T12:23:21+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
+      "summary": "",
+      "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+      "published": "2026-12-22T06:27:57+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "CoinDesk",
       "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
       "summary": "",
       "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
       "published": "2026-12-21T20:34:32+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
-      "source": "CoinDesk",
-      "title": "OpenAI pulls plug on AI experiment after bots get married, raise a \u2018daughter\u2019",
-      "summary": "",
-      "url": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
-      "published": "2026-12-21T08:45:08+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
-      "source": "CoinDesk",
-      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-      "published": "2026-12-20T22:21:27+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-      "summary": "",
-      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-      "published": "2026-12-19T15:00:00+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
