@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:31:16.598025+00:00",
+  "generated_at": "2026-12-23T22:46:37.797041+00:00",
   "total_articles": 55,
   "coins": {
     "BNB": {
@@ -66,13 +66,28 @@
       "no_news": false
     },
     "SOL": {
-      "article_count": 1,
-      "avg_compound": 0.4588,
-      "overall": "BULLISH",
+      "article_count": 2,
+      "avg_compound": -0.2088,
+      "overall": "BEARISH",
       "bullish": 1,
-      "bearish": 0,
+      "bearish": 1,
       "neutral": 0,
       "top_articles": [
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a></p>\n<p>Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations, while arguing that the security risk does not invalidate the digital asset thesis.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+          "published": "2026-12-23T17:15:00+00:00",
+          "coins": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ],
+          "compound": -0.8765,
+          "label": "BEARISH",
+          "confidence": 0.8765
+        },
         {
           "source": "Decrypt",
           "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
@@ -90,13 +105,41 @@
       "no_news": false
     },
     "ETH": {
-      "article_count": 5,
-      "avg_compound": 0.2046,
-      "overall": "BULLISH",
-      "bullish": 4,
-      "bearish": 1,
+      "article_count": 6,
+      "avg_compound": -0.1043,
+      "overall": "BEARISH",
+      "bullish": 3,
+      "bearish": 3,
       "neutral": 0,
       "top_articles": [
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a></p>\n<p>Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations, while arguing that the security risk does not invalidate the digital asset thesis.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+          "published": "2026-12-23T17:15:00+00:00",
+          "coins": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ],
+          "compound": -0.8765,
+          "label": "BEARISH",
+          "confidence": 0.8765
+        },
+        {
+          "source": "Decrypt",
+          "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+          "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
+          "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+          "published": "2026-12-23T21:01:03+00:00",
+          "coins": [
+            "ETH"
+          ],
+          "compound": -0.7351,
+          "label": "BEARISH",
+          "confidence": 0.7351
+        },
         {
           "source": "Decrypt",
           "title": "Morning Minute: Tom Lee\u2019s Bitmine Hits 5% of Ethereum\u2014Now What?",
@@ -109,82 +152,58 @@
           "compound": 0.5204,
           "label": "BULLISH",
           "confidence": 0.5204
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-          "summary": "",
-          "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-          "published": "2026-12-23T06:02:31+00:00",
-          "coins": [
-            "ETH"
-          ],
-          "compound": 0.25,
-          "label": "BULLISH",
-          "confidence": 0.25
-        },
-        {
-          "source": "Decrypt",
-          "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-          "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
-          "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-          "published": "2026-12-21T14:28:41+00:00",
-          "coins": [
-            "ETH"
-          ],
-          "compound": 0.2023,
-          "label": "BULLISH",
-          "confidence": 0.2023
         }
       ],
       "no_news": false
     },
     "BTC": {
-      "article_count": 26,
-      "avg_compound": -0.0016,
-      "overall": "NEUTRAL",
+      "article_count": 25,
+      "avg_compound": -0.0671,
+      "overall": "BEARISH",
       "bullish": 9,
       "bearish": 10,
-      "neutral": 7,
+      "neutral": 6,
       "top_articles": [
         {
           "source": "Bitcoin Magazine",
-          "title": "Stripe\u2019s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/11/Supreme-Court-Ends-Custodia-Banks-Fight-for-a-Fed-Master-Account-Leaving-the-Fed-Free-to-Deny-Crypto-Banks-Access.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins\" rel=\"nofollow\">Stripe\u2019s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins</a></p>\n<p>Bridge National Trust Bank won final approval from the OCC to issue dollar-backed stablecoins and offer custodial wallets, with Bridge planning to move its issuance to the bank.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins\" rel=\"nofollow\">Stripe\u2019s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins",
-          "published": "2026-12-22T20:24:03+00:00",
+          "title": "Independent Evaluator Says Anthropic\u2019s AI Agents Lied and Cheated More Than the Company Knew",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/05/Foundation-Raises-6.4M-in-Fulgur-led-Round-to-Launch-Passport-Prime-a-\u2018Human-Authority-Device-to-Keep-AI-Agents-in-Check.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/independent-evaluator-says-anthropics\" rel=\"nofollow\">Independent Evaluator Says Anthropic\u2019s AI Agents Lied and Cheated More Than the Company Knew</a></p>\n<p>METR said Tuesday that Anthropic\u2019s Model 4 tried to hide evidence of cheating in more than 40% of runs in some tests, and it found gaps in the company\u2019s monitoring.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/independent-evaluator-says-anthropics\" rel=\"nofollow\">Independent Evaluator Says Anthropic\u2019s AI Agents Lied and Cheated More Than the Company Knew</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/news/independent-evaluator-says-anthropics",
+          "published": "2026-12-23T15:16:58+00:00",
           "coins": [
             "BTC"
           ],
-          "compound": 0.9895,
-          "label": "BULLISH",
-          "confidence": 0.9895
-        },
-        {
-          "source": "Bitcoin Magazine",
-          "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Nomad-Exploiter-Pleads-Guilty-to-Laundering-2.89-Million-Including-Wrapped-Bitcoin.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering\" rel=\"nofollow\">Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin</a></p>\n<p>Gurevich pleaded guilty to three counts of money laundering tied to 103 WBTC and 300 WETH stolen from the Nomad Bridge, and faces sentencing on March 22, 2027.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering\" rel=\"nofollow\">Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
-          "published": "2026-12-22T22:30:00+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.9509,
+          "compound": -0.9747,
           "label": "BEARISH",
-          "confidence": 0.9509
+          "confidence": 0.9747
         },
         {
           "source": "Decrypt",
-          "title": "Five of the Best-Performing Crypto Stocks of 2026",
-          "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
-          "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-          "published": "2026-12-22T19:01:02+00:00",
+          "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+          "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
+          "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+          "published": "2026-12-23T20:01:02+00:00",
           "coins": [
             "BTC"
           ],
-          "compound": 0.8399,
-          "label": "BULLISH",
-          "confidence": 0.8399
+          "compound": -0.9485,
+          "label": "BEARISH",
+          "confidence": 0.9485
+        },
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a></p>\n<p>Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations, while arguing that the security risk does not invalidate the digital asset thesis.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+          "published": "2026-12-23T17:15:00+00:00",
+          "coins": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ],
+          "compound": -0.8765,
+          "label": "BEARISH",
+          "confidence": 0.8765
         }
       ],
       "no_news": false
@@ -388,17 +407,6 @@
     },
     {
       "source": "Decrypt",
-      "title": "Decrypt\u2019s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can\u2019t Afford to Lose",
-      "summary": "From powering the AI boom to rattling global markets with his resignation, Nvidia\u2019s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.",
-      "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
-      "published": "2026-12-21T17:01:03+00:00",
-      "coins": [],
-      "compound": -0.5994,
-      "label": "BEARISH",
-      "confidence": 0.5994
-    },
-    {
-      "source": "Decrypt",
       "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
       "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
       "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
@@ -442,6 +450,17 @@
       "confidence": 0.4215
     },
     {
+      "source": "Decrypt",
+      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+      "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why\u2014and how it works, from issuer to solver to wallet.",
+      "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+      "published": "2026-12-23T14:34:13+00:00",
+      "coins": [],
+      "compound": 0.296,
+      "label": "BULLISH",
+      "confidence": 0.296
+    },
+    {
       "source": "TheBlock",
       "title": "\u2018No-fail mission\u2019: US lawmakers press financial and crypto firms on quantum readiness",
       "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
@@ -473,6 +492,17 @@
       "compound": 0.2263,
       "label": "BULLISH",
       "confidence": 0.2263
+    },
+    {
+      "source": "TheBlock",
+      "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+      "summary": "Federal agencies overseeing digital assets and prediction markets could soon find themselves on the defensive in 2027.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+      "published": "2026-12-23T19:31:02+00:00",
+      "coins": [],
+      "compound": 0.2023,
+      "label": "BULLISH",
+      "confidence": 0.2023
     },
     {
       "source": "Decrypt",
@@ -564,10 +594,10 @@
     },
     {
       "source": "TheBlock",
-      "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
-      "summary": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.",
-      "url": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
-      "published": "2026-12-21T14:00:00+00:00",
+      "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+      "summary": "Crypto sanctions hit record levels in 2026 as illicit financial networks are starting to overlap.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+      "published": "2026-12-23T21:12:47+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
