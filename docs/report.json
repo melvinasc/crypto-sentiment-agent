@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-23T22:46:37.797041+00:00",
+  "generated_at": "2026-12-24T05:48:11.287830+00:00",
   "total_articles": 55,
   "coins": {
+    "USDT": {
+      "article_count": 1,
+      "avg_compound": -0.6369,
+      "overall": "BEARISH",
+      "bullish": 0,
+      "bearish": 1,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Tether\u2019s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=HZ-huuTzRrw\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/HZ-huuTzRrw/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo-HZ-huuTzRrw.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo\" rel=\"nofollow\">Tether\u2019s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO</a></p>\n<p>UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance of Tether's USDT on the Bitcoin network.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo\" rel=\"nofollow\">Tether\u2019s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/patrickgreen\" rel=\"nofollow\">Patrick Green</a>.</p>",
+          "url": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
+          "published": "2026-12-23T22:15:30+00:00",
+          "coins": [
+            "USDT",
+            "BTC"
+          ],
+          "compound": -0.6369,
+          "label": "BEARISH",
+          "confidence": 0.6369
+        }
+      ],
+      "no_news": false
+    },
     "BNB": {
       "article_count": 2,
       "avg_compound": 0.5713,
@@ -66,12 +91,12 @@
       "no_news": false
     },
     "SOL": {
-      "article_count": 2,
-      "avg_compound": -0.2088,
+      "article_count": 3,
+      "avg_compound": -0.1392,
       "overall": "BEARISH",
       "bullish": 1,
       "bearish": 1,
-      "neutral": 0,
+      "neutral": 1,
       "top_articles": [
         {
           "source": "Bitcoin Magazine",
@@ -100,6 +125,19 @@
           "compound": 0.4588,
           "label": "BULLISH",
           "confidence": 0.4588
+        },
+        {
+          "source": "CoinDesk",
+          "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+          "summary": "",
+          "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+          "published": "2026-12-24T05:28:15+00:00",
+          "coins": [
+            "SOL"
+          ],
+          "compound": 0.0,
+          "label": "NEUTRAL",
+          "confidence": 0.0
         }
       ],
       "no_news": false
@@ -157,11 +195,11 @@
       "no_news": false
     },
     "BTC": {
-      "article_count": 25,
-      "avg_compound": -0.0671,
+      "article_count": 26,
+      "avg_compound": -0.0773,
       "overall": "BEARISH",
       "bullish": 9,
-      "bearish": 10,
+      "bearish": 11,
       "neutral": 6,
       "top_articles": [
         {
@@ -337,16 +375,6 @@
       "neutral": 0,
       "top_articles": [],
       "no_news": true
-    },
-    "USDT": {
-      "article_count": 0,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [],
-      "no_news": true
     }
   },
   "uncategorised": [
@@ -415,17 +443,6 @@
       "compound": 0.5984,
       "label": "BULLISH",
       "confidence": 0.5984
-    },
-    {
-      "source": "TheBlock",
-      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-      "summary": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
-      "published": "2026-12-21T16:30:54+00:00",
-      "coins": [],
-      "compound": 0.5859,
-      "label": "BULLISH",
-      "confidence": 0.5859
     },
     {
       "source": "TheBlock",
@@ -514,17 +531,6 @@
       "compound": 0.1943,
       "label": "BULLISH",
       "confidence": 0.1943
-    },
-    {
-      "source": "CoinDesk",
-      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
-      "published": "2026-12-22T08:10:47+00:00",
-      "coins": [],
-      "compound": 0.1697,
-      "label": "BULLISH",
-      "confidence": 0.1697
     },
     {
       "source": "Decrypt",
