@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:39:04.590329+00:00",
+  "generated_at": "2026-12-24T22:41:55.661859+00:00",
   "total_articles": 55,
   "coins": {
     "USDT": {
@@ -53,10 +53,10 @@
       "no_news": false
     },
     "XRP": {
-      "article_count": 1,
-      "avg_compound": 0.4939,
+      "article_count": 2,
+      "avg_compound": 0.4061,
       "overall": "BULLISH",
-      "bullish": 1,
+      "bullish": 2,
       "bearish": 0,
       "neutral": 0,
       "top_articles": [
@@ -73,18 +73,45 @@
           "compound": 0.4939,
           "label": "BULLISH",
           "confidence": 0.4939
+        },
+        {
+          "source": "TheBlock",
+          "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+          "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+          "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+          "published": "2026-12-24T17:01:02+00:00",
+          "coins": [
+            "XRP",
+            "SOL"
+          ],
+          "compound": 0.3182,
+          "label": "BULLISH",
+          "confidence": 0.3182
         }
       ],
       "no_news": false
     },
-    "SOL": {
-      "article_count": 3,
-      "avg_compound": -0.1392,
+    "BTC": {
+      "article_count": 27,
+      "avg_compound": -0.1406,
       "overall": "BEARISH",
-      "bullish": 1,
-      "bearish": 1,
-      "neutral": 1,
+      "bullish": 7,
+      "bearish": 13,
+      "neutral": 7,
       "top_articles": [
+        {
+          "source": "Decrypt",
+          "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+          "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
+          "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+          "published": "2026-12-23T20:01:02+00:00",
+          "coins": [
+            "BTC"
+          ],
+          "compound": -0.9485,
+          "label": "BEARISH",
+          "confidence": 0.9485
+        },
         {
           "source": "Bitcoin Magazine",
           "title": "Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets",
@@ -101,40 +128,27 @@
           "confidence": 0.8765
         },
         {
-          "source": "Decrypt",
-          "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-          "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
-          "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-          "published": "2026-12-23T12:40:51+00:00",
+          "source": "TheBlock",
+          "title": "Bitcoin\u2019s Attention Vacuum",
+          "summary": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through November, up more than 15-fold year-over-year. However, the composition of trading activity has been increasingly focused on a single product. Combos, the prediction market equivalent of sports betting parlays, have emerged [\u2026]",
+          "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+          "published": "2026-12-23T17:27:00+00:00",
           "coins": [
-            "SOL"
+            "BTC"
           ],
-          "compound": 0.4588,
+          "compound": 0.8431,
           "label": "BULLISH",
-          "confidence": 0.4588
-        },
-        {
-          "source": "CoinDesk",
-          "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-          "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
-          "published": "2026-12-24T05:28:15+00:00",
-          "coins": [
-            "SOL"
-          ],
-          "compound": 0.0,
-          "label": "NEUTRAL",
-          "confidence": 0.0
+          "confidence": 0.8431
         }
       ],
       "no_news": false
     },
     "ETH": {
-      "article_count": 6,
-      "avg_compound": -0.1043,
+      "article_count": 5,
+      "avg_compound": -0.1046,
       "overall": "BEARISH",
       "bullish": 3,
-      "bearish": 3,
+      "bearish": 2,
       "neutral": 0,
       "top_articles": [
         {
@@ -181,40 +195,14 @@
       ],
       "no_news": false
     },
-    "BTC": {
-      "article_count": 28,
-      "avg_compound": -0.0718,
-      "overall": "BEARISH",
-      "bullish": 9,
-      "bearish": 11,
-      "neutral": 8,
+    "SOL": {
+      "article_count": 5,
+      "avg_compound": 0.0613,
+      "overall": "BULLISH",
+      "bullish": 3,
+      "bearish": 1,
+      "neutral": 1,
       "top_articles": [
-        {
-          "source": "Bitcoin Magazine",
-          "title": "Independent Evaluator Says Anthropic\u2019s AI Agents Lied and Cheated More Than the Company Knew",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/05/Foundation-Raises-6.4M-in-Fulgur-led-Round-to-Launch-Passport-Prime-a-\u2018Human-Authority-Device-to-Keep-AI-Agents-in-Check.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/independent-evaluator-says-anthropics\" rel=\"nofollow\">Independent Evaluator Says Anthropic\u2019s AI Agents Lied and Cheated More Than the Company Knew</a></p>\n<p>METR said Tuesday that Anthropic\u2019s Model 4 tried to hide evidence of cheating in more than 40% of runs in some tests, and it found gaps in the company\u2019s monitoring.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/independent-evaluator-says-anthropics\" rel=\"nofollow\">Independent Evaluator Says Anthropic\u2019s AI Agents Lied and Cheated More Than the Company Knew</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/independent-evaluator-says-anthropics",
-          "published": "2026-12-23T15:16:58+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.9747,
-          "label": "BEARISH",
-          "confidence": 0.9747
-        },
-        {
-          "source": "Decrypt",
-          "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-          "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-          "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-          "published": "2026-12-23T20:01:02+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.9485,
-          "label": "BEARISH",
-          "confidence": 0.9485
-        },
         {
           "source": "Bitcoin Magazine",
           "title": "Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets",
@@ -229,6 +217,32 @@
           "compound": -0.8765,
           "label": "BEARISH",
           "confidence": 0.8765
+        },
+        {
+          "source": "Decrypt",
+          "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+          "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
+          "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+          "published": "2026-12-23T12:40:51+00:00",
+          "coins": [
+            "SOL"
+          ],
+          "compound": 0.4588,
+          "label": "BULLISH",
+          "confidence": 0.4588
+        },
+        {
+          "source": "Decrypt",
+          "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+          "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
+          "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+          "published": "2026-12-24T14:01:03+00:00",
+          "coins": [
+            "SOL"
+          ],
+          "compound": 0.4059,
+          "label": "BULLISH",
+          "confidence": 0.4059
         }
       ],
       "no_news": false
@@ -377,6 +391,28 @@
       "confidence": 0.936
     },
     {
+      "source": "TheBlock",
+      "title": "One Token Is a Third of Tokenized Commodities",
+      "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares have [\u2026]",
+      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+      "published": "2026-12-24T17:00:00+00:00",
+      "coins": [],
+      "compound": 0.91,
+      "label": "BULLISH",
+      "confidence": 0.91
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Best AI Large Language Models of 2026",
+      "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants.",
+      "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+      "published": "2026-12-24T18:01:03+00:00",
+      "coins": [],
+      "compound": 0.8658,
+      "label": "BULLISH",
+      "confidence": 0.8658
+    },
+    {
       "source": "Decrypt",
       "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
       "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
@@ -388,39 +424,6 @@
       "confidence": 0.7717
     },
     {
-      "source": "TheBlock",
-      "title": "House passes bill banning prediction market bets on war and death, sending it to Trump\u2019s desk",
-      "summary": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
-      "published": "2026-12-21T20:33:31+00:00",
-      "coins": [],
-      "compound": -0.7269,
-      "label": "BEARISH",
-      "confidence": 0.7269
-    },
-    {
-      "source": "TheBlock",
-      "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
-      "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
-      "published": "2026-12-22T07:43:19+00:00",
-      "coins": [],
-      "compound": -0.7003,
-      "label": "BEARISH",
-      "confidence": 0.7003
-    },
-    {
-      "source": "TheBlock",
-      "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-      "summary": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-      "published": "2026-12-21T21:46:39+00:00",
-      "coins": [],
-      "compound": -0.6369,
-      "label": "BEARISH",
-      "confidence": 0.6369
-    },
-    {
       "source": "Decrypt",
       "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
       "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
@@ -430,6 +433,28 @@
       "compound": 0.5984,
       "label": "BULLISH",
       "confidence": 0.5984
+    },
+    {
+      "source": "TheBlock",
+      "title": "Asia\u2019s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+      "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+      "published": "2026-12-24T14:01:02+00:00",
+      "coins": [],
+      "compound": 0.4215,
+      "label": "BULLISH",
+      "confidence": 0.4215
+    },
+    {
+      "source": "TheBlock",
+      "title": "The year in data: 5 charts that show how crypto changed in 2026",
+      "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+      "published": "2026-12-24T20:01:02+00:00",
+      "coins": [],
+      "compound": 0.4019,
+      "label": "BULLISH",
+      "confidence": 0.4019
     },
     {
       "source": "Decrypt",
@@ -485,28 +510,6 @@
       "compound": 0.2023,
       "label": "BULLISH",
       "confidence": 0.2023
-    },
-    {
-      "source": "Decrypt",
-      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-      "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
-      "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-      "published": "2026-12-22T10:05:07+00:00",
-      "coins": [],
-      "compound": 0.1943,
-      "label": "BULLISH",
-      "confidence": 0.1943
-    },
-    {
-      "source": "Decrypt",
-      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-      "summary": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
-      "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
-      "published": "2026-12-22T12:56:57+00:00",
-      "coins": [],
-      "compound": -0.1027,
-      "label": "BEARISH",
-      "confidence": 0.1027
     },
     {
       "source": "CoinDesk",
