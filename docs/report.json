@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:48:11.287830+00:00",
+  "generated_at": "2026-12-24T13:39:04.590329+00:00",
   "total_articles": 55,
   "coins": {
     "USDT": {
@@ -28,26 +28,13 @@
       "no_news": false
     },
     "BNB": {
-      "article_count": 2,
-      "avg_compound": 0.5713,
+      "article_count": 1,
+      "avg_compound": 0.4939,
       "overall": "BULLISH",
-      "bullish": 2,
+      "bullish": 1,
       "bearish": 0,
       "neutral": 0,
       "top_articles": [
-        {
-          "source": "CoinDesk",
-          "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
-          "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
-          "published": "2026-12-22T09:32:09+00:00",
-          "coins": [
-            "BNB"
-          ],
-          "compound": 0.6486,
-          "label": "BULLISH",
-          "confidence": 0.6486
-        },
         {
           "source": "CoinDesk",
           "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
@@ -195,12 +182,12 @@
       "no_news": false
     },
     "BTC": {
-      "article_count": 26,
-      "avg_compound": -0.0773,
+      "article_count": 28,
+      "avg_compound": -0.0718,
       "overall": "BEARISH",
       "bullish": 9,
       "bearish": 11,
-      "neutral": 6,
+      "neutral": 8,
       "top_articles": [
         {
           "source": "Bitcoin Magazine",
@@ -445,28 +432,6 @@
       "confidence": 0.5984
     },
     {
-      "source": "TheBlock",
-      "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
-      "summary": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading.",
-      "url": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
-      "published": "2026-12-21T17:05:02+00:00",
-      "coins": [],
-      "compound": 0.5719,
-      "label": "BULLISH",
-      "confidence": 0.5719
-    },
-    {
-      "source": "CoinDesk",
-      "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
-      "published": "2026-12-22T11:55:12+00:00",
-      "coins": [],
-      "compound": 0.4215,
-      "label": "BULLISH",
-      "confidence": 0.4215
-    },
-    {
       "source": "Decrypt",
       "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
       "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why\u2014and how it works, from issuer to solver to wallet.",
@@ -545,6 +510,17 @@
     },
     {
       "source": "CoinDesk",
+      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+      "summary": "",
+      "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+      "published": "2026-12-24T06:12:18+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "CoinDesk",
       "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
       "summary": "",
       "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
@@ -560,17 +536,6 @@
       "summary": "",
       "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
       "published": "2026-12-22T13:42:49+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
-      "source": "CoinDesk",
-      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-      "summary": "",
-      "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
-      "published": "2026-12-22T12:23:21+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
@@ -593,6 +558,17 @@
       "summary": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
       "url": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
       "published": "2026-12-22T16:01:02+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "TheBlock",
+      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+      "summary": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
+      "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+      "published": "2026-12-24T08:25:11+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
