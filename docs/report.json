@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:38:57.493184+00:00",
+  "generated_at": "2026-12-25T13:29:28.147543+00:00",
   "total_articles": 55,
   "coins": {
     "USDT": {
@@ -53,10 +53,10 @@
       "no_news": false
     },
     "XRP": {
-      "article_count": 2,
-      "avg_compound": 0.4061,
+      "article_count": 3,
+      "avg_compound": 0.384,
       "overall": "BULLISH",
-      "bullish": 2,
+      "bullish": 3,
       "bearish": 0,
       "neutral": 0,
       "top_articles": [
@@ -75,6 +75,19 @@
           "confidence": 0.4939
         },
         {
+          "source": "CoinDesk",
+          "title": "Ripple brings forward XRP\u2019s quantum security upgrade with March 2027 vote target",
+          "summary": "",
+          "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+          "published": "2026-12-25T11:30:00+00:00",
+          "coins": [
+            "XRP"
+          ],
+          "compound": 0.34,
+          "label": "BULLISH",
+          "confidence": 0.34
+        },
+        {
           "source": "TheBlock",
           "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
           "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
@@ -91,63 +104,11 @@
       ],
       "no_news": false
     },
-    "BTC": {
-      "article_count": 27,
-      "avg_compound": -0.1406,
-      "overall": "BEARISH",
-      "bullish": 7,
-      "bearish": 13,
-      "neutral": 7,
-      "top_articles": [
-        {
-          "source": "Decrypt",
-          "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-          "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-          "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-          "published": "2026-12-23T20:01:02+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.9485,
-          "label": "BEARISH",
-          "confidence": 0.9485
-        },
-        {
-          "source": "Bitcoin Magazine",
-          "title": "Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a></p>\n<p>Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations, while arguing that the security risk does not invalidate the digital asset thesis.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
-          "published": "2026-12-23T17:15:00+00:00",
-          "coins": [
-            "BTC",
-            "ETH",
-            "SOL"
-          ],
-          "compound": -0.8765,
-          "label": "BEARISH",
-          "confidence": 0.8765
-        },
-        {
-          "source": "TheBlock",
-          "title": "Bitcoin\u2019s Attention Vacuum",
-          "summary": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through November, up more than 15-fold year-over-year. However, the composition of trading activity has been increasingly focused on a single product. Combos, the prediction market equivalent of sports betting parlays, have emerged [\u2026]",
-          "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
-          "published": "2026-12-23T17:27:00+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": 0.8431,
-          "label": "BULLISH",
-          "confidence": 0.8431
-        }
-      ],
-      "no_news": false
-    },
     "ETH": {
-      "article_count": 5,
-      "avg_compound": -0.1046,
+      "article_count": 4,
+      "avg_compound": -0.1932,
       "overall": "BEARISH",
-      "bullish": 3,
+      "bullish": 2,
       "bearish": 2,
       "neutral": 0,
       "top_articles": [
@@ -191,6 +152,58 @@
           "compound": 0.5204,
           "label": "BULLISH",
           "confidence": 0.5204
+        }
+      ],
+      "no_news": false
+    },
+    "BTC": {
+      "article_count": 28,
+      "avg_compound": -0.1856,
+      "overall": "BEARISH",
+      "bullish": 6,
+      "bearish": 15,
+      "neutral": 7,
+      "top_articles": [
+        {
+          "source": "Decrypt",
+          "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+          "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
+          "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+          "published": "2026-12-23T20:01:02+00:00",
+          "coins": [
+            "BTC"
+          ],
+          "compound": -0.9485,
+          "label": "BEARISH",
+          "confidence": 0.9485
+        },
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a></p>\n<p>Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations, while arguing that the security risk does not invalidate the digital asset thesis.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+          "published": "2026-12-23T17:15:00+00:00",
+          "coins": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ],
+          "compound": -0.8765,
+          "label": "BEARISH",
+          "confidence": 0.8765
+        },
+        {
+          "source": "TheBlock",
+          "title": "Bitcoin\u2019s Attention Vacuum",
+          "summary": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through November, up more than 15-fold year-over-year. However, the composition of trading activity has been increasingly focused on a single product. Combos, the prediction market equivalent of sports betting parlays, have emerged [\u2026]",
+          "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+          "published": "2026-12-23T17:27:00+00:00",
+          "coins": [
+            "BTC"
+          ],
+          "compound": 0.8431,
+          "label": "BULLISH",
+          "confidence": 0.8431
         }
       ],
       "no_news": false
@@ -248,14 +261,28 @@
       "no_news": false
     },
     "ADA": {
-      "article_count": 0,
+      "article_count": 1,
       "avg_compound": 0.0,
       "overall": "NEUTRAL",
       "bullish": 0,
       "bearish": 0,
-      "neutral": 0,
-      "top_articles": [],
-      "no_news": true
+      "neutral": 1,
+      "top_articles": [
+        {
+          "source": "CoinDesk",
+          "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+          "summary": "",
+          "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+          "published": "2026-12-25T09:37:58+00:00",
+          "coins": [
+            "ADA"
+          ],
+          "compound": 0.0,
+          "label": "NEUTRAL",
+          "confidence": 0.0
+        }
+      ],
+      "no_news": false
     },
     "AVAX": {
       "article_count": 0,
@@ -490,17 +517,6 @@
       "confidence": 0.296
     },
     {
-      "source": "CoinDesk",
-      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
-      "published": "2026-12-22T16:39:20+00:00",
-      "coins": [],
-      "compound": -0.25,
-      "label": "BEARISH",
-      "confidence": 0.25
-    },
-    {
       "source": "TheBlock",
       "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
       "summary": "Federal agencies overseeing digital assets and prediction markets could soon find themselves on the defensive in 2027.",
@@ -513,32 +529,21 @@
     },
     {
       "source": "CoinDesk",
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "summary": "",
+      "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "published": "2026-12-25T13:00:00+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "CoinDesk",
       "title": "Experimental crypto projects are ditching decimals to let miners train AI",
       "summary": "",
       "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
       "published": "2026-12-24T06:12:18+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-      "summary": "",
-      "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
-      "published": "2026-12-22T16:28:39+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
-      "summary": "",
-      "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
-      "published": "2026-12-22T13:42:49+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
