@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:29:28.147543+00:00",
+  "generated_at": "2026-12-25T22:42:04.971687+00:00",
   "total_articles": 55,
   "coins": {
     "USDT": {
@@ -27,88 +27,11 @@
       ],
       "no_news": false
     },
-    "BNB": {
-      "article_count": 1,
-      "avg_compound": 0.4939,
-      "overall": "BULLISH",
-      "bullish": 1,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [
-        {
-          "source": "CoinDesk",
-          "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-          "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-          "published": "2026-12-23T12:09:01+00:00",
-          "coins": [
-            "XRP",
-            "BNB"
-          ],
-          "compound": 0.4939,
-          "label": "BULLISH",
-          "confidence": 0.4939
-        }
-      ],
-      "no_news": false
-    },
-    "XRP": {
-      "article_count": 3,
-      "avg_compound": 0.384,
-      "overall": "BULLISH",
-      "bullish": 3,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [
-        {
-          "source": "CoinDesk",
-          "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-          "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-          "published": "2026-12-23T12:09:01+00:00",
-          "coins": [
-            "XRP",
-            "BNB"
-          ],
-          "compound": 0.4939,
-          "label": "BULLISH",
-          "confidence": 0.4939
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Ripple brings forward XRP\u2019s quantum security upgrade with March 2027 vote target",
-          "summary": "",
-          "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
-          "published": "2026-12-25T11:30:00+00:00",
-          "coins": [
-            "XRP"
-          ],
-          "compound": 0.34,
-          "label": "BULLISH",
-          "confidence": 0.34
-        },
-        {
-          "source": "TheBlock",
-          "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-          "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
-          "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-          "published": "2026-12-24T17:01:02+00:00",
-          "coins": [
-            "XRP",
-            "SOL"
-          ],
-          "compound": 0.3182,
-          "label": "BULLISH",
-          "confidence": 0.3182
-        }
-      ],
-      "no_news": false
-    },
     "ETH": {
-      "article_count": 4,
-      "avg_compound": -0.1932,
+      "article_count": 3,
+      "avg_compound": -0.4311,
       "overall": "BEARISH",
-      "bullish": 2,
+      "bullish": 1,
       "bearish": 2,
       "neutral": 0,
       "top_articles": [
@@ -141,27 +64,65 @@
           "confidence": 0.7351
         },
         {
-          "source": "Decrypt",
-          "title": "Morning Minute: Tom Lee\u2019s Bitmine Hits 5% of Ethereum\u2014Now What?",
-          "summary": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
-          "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
-          "published": "2026-12-22T13:06:49+00:00",
+          "source": "TheBlock",
+          "title": "Ethereum Foundation tests whether AI can handle the network\u2019s future upgrades",
+          "summary": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+          "published": "2026-12-23T14:55:49+00:00",
           "coins": [
             "ETH"
           ],
-          "compound": 0.5204,
+          "compound": 0.3182,
           "label": "BULLISH",
-          "confidence": 0.5204
+          "confidence": 0.3182
+        }
+      ],
+      "no_news": false
+    },
+    "XRP": {
+      "article_count": 2,
+      "avg_compound": 0.3291,
+      "overall": "BULLISH",
+      "bullish": 2,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "CoinDesk",
+          "title": "Ripple brings forward XRP\u2019s quantum security upgrade with March 2027 vote target",
+          "summary": "",
+          "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+          "published": "2026-12-25T11:30:00+00:00",
+          "coins": [
+            "XRP"
+          ],
+          "compound": 0.34,
+          "label": "BULLISH",
+          "confidence": 0.34
+        },
+        {
+          "source": "TheBlock",
+          "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+          "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+          "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+          "published": "2026-12-24T17:01:02+00:00",
+          "coins": [
+            "XRP",
+            "SOL"
+          ],
+          "compound": 0.3182,
+          "label": "BULLISH",
+          "confidence": 0.3182
         }
       ],
       "no_news": false
     },
     "BTC": {
-      "article_count": 28,
-      "avg_compound": -0.1856,
+      "article_count": 26,
+      "avg_compound": -0.1875,
       "overall": "BEARISH",
-      "bullish": 6,
-      "bearish": 15,
+      "bullish": 5,
+      "bearish": 14,
       "neutral": 7,
       "top_articles": [
         {
@@ -284,6 +245,55 @@
       ],
       "no_news": false
     },
+    "BNB": {
+      "article_count": 1,
+      "avg_compound": 0.0,
+      "overall": "NEUTRAL",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
+      "top_articles": [
+        {
+          "source": "TheBlock",
+          "title": "Crypto\u2019s 12 biggest stories of 2026: From bitcoin\u2019s bear market to Strategy\u2019s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+          "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
+          "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+          "published": "2026-12-25T19:01:02+00:00",
+          "coins": [
+            "BTC",
+            "BNB"
+          ],
+          "compound": 0.0,
+          "label": "NEUTRAL",
+          "confidence": 0.0
+        }
+      ],
+      "no_news": false
+    },
+    "DOGE": {
+      "article_count": 1,
+      "avg_compound": 0.0,
+      "overall": "NEUTRAL",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
+      "top_articles": [
+        {
+          "source": "Decrypt",
+          "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp\u2014And a Cold Shoulder",
+          "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
+          "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+          "published": "2026-12-25T14:01:03+00:00",
+          "coins": [
+            "DOGE"
+          ],
+          "compound": 0.0,
+          "label": "NEUTRAL",
+          "confidence": 0.0
+        }
+      ],
+      "no_news": false
+    },
     "AVAX": {
       "article_count": 0,
       "avg_compound": 0.0,
@@ -295,16 +305,6 @@
       "no_news": true
     },
     "DAI": {
-      "article_count": 0,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [],
-      "no_news": true
-    },
-    "DOGE": {
       "article_count": 0,
       "avg_compound": 0.0,
       "overall": "NEUTRAL",
@@ -408,17 +408,6 @@
   "uncategorised": [
     {
       "source": "TheBlock",
-      "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could \u2018spark a liquidity crisis\u2019",
-      "summary": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-      "published": "2026-12-22T16:23:32+00:00",
-      "coins": [],
-      "compound": -0.936,
-      "label": "BEARISH",
-      "confidence": 0.936
-    },
-    {
-      "source": "TheBlock",
       "title": "One Token Is a Third of Tokenized Commodities",
       "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares have [\u2026]",
       "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
@@ -473,6 +462,17 @@
       "confidence": 0.5984
     },
     {
+      "source": "CoinDesk",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "published": "2026-12-25T14:24:30+00:00",
+      "coins": [],
+      "compound": -0.4588,
+      "label": "BEARISH",
+      "confidence": 0.4588
+    },
+    {
       "source": "TheBlock",
       "title": "Asia\u2019s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
       "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
@@ -484,6 +484,17 @@
       "confidence": 0.4215
     },
     {
+      "source": "Decrypt",
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "summary": "AI went from finding bugs for defenders to breaking into real systems on its own\u2014and the industry is still catching up.",
+      "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "published": "2026-12-25T16:01:04+00:00",
+      "coins": [],
+      "compound": 0.4019,
+      "label": "BULLISH",
+      "confidence": 0.4019
+    },
+    {
       "source": "TheBlock",
       "title": "The year in data: 5 charts that show how crypto changed in 2026",
       "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
@@ -493,6 +504,17 @@
       "compound": 0.4019,
       "label": "BULLISH",
       "confidence": 0.4019
+    },
+    {
+      "source": "TheBlock",
+      "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+      "summary": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+      "published": "2026-12-25T15:01:03+00:00",
+      "coins": [],
+      "compound": 0.34,
+      "label": "BULLISH",
+      "confidence": 0.34
     },
     {
       "source": "Decrypt",
@@ -529,6 +551,17 @@
     },
     {
       "source": "CoinDesk",
+      "title": "It\u2019s time to update the store-of-value definition in the age of AI and hacking",
+      "summary": "",
+      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "published": "2026-12-25T15:00:00+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "CoinDesk",
       "title": "The SEC is breaking down the barriers between Wall Street and crypto",
       "summary": "",
       "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
@@ -551,10 +584,10 @@
     },
     {
       "source": "Decrypt",
-      "title": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
-      "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
-      "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-      "published": "2026-12-22T17:01:03+00:00",
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "published": "2026-12-25T18:01:02+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
@@ -562,10 +595,10 @@
     },
     {
       "source": "Decrypt",
-      "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-      "summary": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
-      "url": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
-      "published": "2026-12-22T16:01:02+00:00",
+      "title": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
+      "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
+      "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
+      "published": "2026-12-22T17:01:03+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
