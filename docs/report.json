@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T12:58:52.171716+00:00",
+  "generated_at": "2026-12-27T22:02:41.404297+00:00",
   "total_articles": 55,
   "coins": {
     "ETH": {
-      "article_count": 2,
-      "avg_compound": -0.8058,
+      "article_count": 3,
+      "avg_compound": -0.5372,
       "overall": "BEARISH",
       "bullish": 0,
       "bearish": 2,
-      "neutral": 0,
+      "neutral": 1,
       "top_articles": [
         {
           "source": "Bitcoin Magazine",
@@ -37,6 +37,20 @@
           "compound": -0.7351,
           "label": "BEARISH",
           "confidence": 0.7351
+        },
+        {
+          "source": "TheBlock",
+          "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash\u2019s fund takes the crown",
+          "summary": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
+          "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+          "published": "2026-12-27T18:59:19+00:00",
+          "coins": [
+            "BTC",
+            "ETH"
+          ],
+          "compound": 0.0,
+          "label": "NEUTRAL",
+          "confidence": 0.0
         }
       ],
       "no_news": false
@@ -133,11 +147,11 @@
     },
     "BTC": {
       "article_count": 25,
-      "avg_compound": -0.2367,
+      "avg_compound": -0.316,
       "overall": "BEARISH",
-      "bullish": 4,
-      "bearish": 15,
-      "neutral": 6,
+      "bullish": 2,
+      "bearish": 16,
+      "neutral": 7,
       "top_articles": [
         {
           "source": "Decrypt",
@@ -168,17 +182,17 @@
           "confidence": 0.8765
         },
         {
-          "source": "TheBlock",
-          "title": "Bitcoin\u2019s Attention Vacuum",
-          "summary": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through November, up more than 15-fold year-over-year. However, the composition of trading activity has been increasingly focused on a single product. Combos, the prediction market equivalent of sports betting parlays, have emerged [\u2026]",
-          "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
-          "published": "2026-12-23T17:27:00+00:00",
+          "source": "Bitcoin Magazine",
+          "title": "Bitcoin: The Fed Stole Christmas",
+          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=HZxDYo7v8Co\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/HZxDYo7v8Co/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/bitcoin-the-fed-stole-christmas-HZxDYo7v8Co.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas\" rel=\"nofollow\">Bitcoin: The Fed Stole Christmas</a></p>\n<p>BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas\" rel=\"nofollow\">Bitcoin: The Fed Stole Christmas</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/patrickgreen\" rel=\"nofollow\">Patrick Green</a>.</p>",
+          "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+          "published": "2026-12-25T14:00:05+00:00",
           "coins": [
             "BTC"
           ],
-          "compound": 0.8431,
-          "label": "BULLISH",
-          "confidence": 0.8431
+          "compound": -0.6369,
+          "label": "BEARISH",
+          "confidence": 0.6369
         }
       ],
       "no_news": false
@@ -458,14 +472,14 @@
     },
     {
       "source": "Decrypt",
-      "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-      "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
-      "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
-      "published": "2026-12-23T11:38:12+00:00",
+      "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+      "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
+      "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+      "published": "2026-12-27T15:01:03+00:00",
       "coins": [],
-      "compound": 0.7717,
-      "label": "BULLISH",
-      "confidence": 0.7717
+      "compound": -0.7964,
+      "label": "BEARISH",
+      "confidence": 0.7964
     },
     {
       "source": "TheBlock",
@@ -579,17 +593,6 @@
     },
     {
       "source": "TheBlock",
-      "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
-      "summary": "Federal agencies overseeing digital assets and prediction markets could soon find themselves on the defensive in 2027.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
-      "published": "2026-12-23T19:31:02+00:00",
-      "coins": [],
-      "compound": 0.2023,
-      "label": "BULLISH",
-      "confidence": 0.2023
-    },
-    {
-      "source": "TheBlock",
       "title": "Coinbase loses $86 million, more than last quarter\u2019s operating income, to Christmas Day hack: onchain data",
       "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
       "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
@@ -598,6 +601,17 @@
       "compound": -0.1779,
       "label": "BEARISH",
       "confidence": 0.1779
+    },
+    {
+      "source": "CoinDesk",
+      "title": "How to talk to journalists: State of Crypto",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "published": "2026-12-27T19:30:00+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
     },
     {
       "source": "CoinDesk",
@@ -622,11 +636,11 @@
       "confidence": 0.0
     },
     {
-      "source": "CoinDesk",
-      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
-      "published": "2026-12-24T06:12:18+00:00",
+      "source": "Decrypt",
+      "title": "The Year in Gaming 2026: AI Changes the Game",
+      "summary": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't.",
+      "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+      "published": "2026-12-27T18:01:03+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
