@@ -1,30 +1,53 @@
 {
-  "generated_at": "2026-12-28T05:53:56.309616+00:00",
+  "generated_at": "2026-12-28T16:12:11.105926+00:00",
   "total_articles": 55,
   "coins": {
+    "SOL": {
+      "article_count": 2,
+      "avg_compound": 0.362,
+      "overall": "BULLISH",
+      "bullish": 2,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "Decrypt",
+          "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+          "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
+          "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+          "published": "2026-12-24T14:01:03+00:00",
+          "coins": [
+            "SOL"
+          ],
+          "compound": 0.4059,
+          "label": "BULLISH",
+          "confidence": 0.4059
+        },
+        {
+          "source": "TheBlock",
+          "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+          "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+          "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+          "published": "2026-12-24T17:01:02+00:00",
+          "coins": [
+            "XRP",
+            "SOL"
+          ],
+          "compound": 0.3182,
+          "label": "BULLISH",
+          "confidence": 0.3182
+        }
+      ],
+      "no_news": false
+    },
     "ETH": {
       "article_count": 3,
-      "avg_compound": -0.5372,
+      "avg_compound": -0.3437,
       "overall": "BEARISH",
       "bullish": 0,
       "bearish": 2,
       "neutral": 1,
       "top_articles": [
-        {
-          "source": "Bitcoin Magazine",
-          "title": "Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a></p>\n<p>Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations, while arguing that the security risk does not invalidate the digital asset thesis.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
-          "published": "2026-12-23T17:15:00+00:00",
-          "coins": [
-            "BTC",
-            "ETH",
-            "SOL"
-          ],
-          "compound": -0.8765,
-          "label": "BEARISH",
-          "confidence": 0.8765
-        },
         {
           "source": "Decrypt",
           "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
@@ -37,6 +60,19 @@
           "compound": -0.7351,
           "label": "BEARISH",
           "confidence": 0.7351
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+          "summary": "",
+          "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+          "published": "2026-12-28T10:20:49+00:00",
+          "coins": [
+            "ETH"
+          ],
+          "compound": -0.296,
+          "label": "BEARISH",
+          "confidence": 0.296
         },
         {
           "source": "TheBlock",
@@ -95,13 +131,26 @@
       "no_news": false
     },
     "BTC": {
-      "article_count": 24,
-      "avg_compound": -0.3067,
+      "article_count": 25,
+      "avg_compound": -0.2948,
       "overall": "BEARISH",
       "bullish": 3,
       "bearish": 15,
-      "neutral": 6,
+      "neutral": 7,
       "top_articles": [
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Mark Valek: The Sovereign Debt Crisis Is Just Beginning",
+          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=tuXlWZgm-fA\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/tuXlWZgm-fA/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/mark-valek-the-sovereign-debt-crisis-is-just-beginning-tuXlWZgm-fA.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/mark-valek-the-sovereign-debt-crisis-is-just-beginning\" rel=\"nofollow\">Mark Valek: The Sovereign Debt Crisis Is Just Beginning</a></p>\n<p>Mark Valek, partner at Incrementum and co-author of the In Gold We Trust report, explains why the sovereign debt crisis is still in its early stages.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/mark-valek-the-sovereign-debt-crisis-is-just-beginning\" rel=\"nofollow\">Mark Valek: The Sovereign Debt Crisis Is Just Beginning</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/mark-mason\" rel=\"nofollow\">Mark Mason</a>.</p>",
+          "url": "https://bitcoinmagazine.com/videos/mark-valek-the-sovereign-debt-crisis-is-just-beginning",
+          "published": "2026-12-27T15:00:07+00:00",
+          "coins": [
+            "BTC"
+          ],
+          "compound": -0.9805,
+          "label": "BEARISH",
+          "confidence": 0.9805
+        },
         {
           "source": "Decrypt",
           "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
@@ -117,40 +166,25 @@
         },
         {
           "source": "Bitcoin Magazine",
-          "title": "Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a></p>\n<p>Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations, while arguing that the security risk does not invalidate the digital asset thesis.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
-          "published": "2026-12-23T17:15:00+00:00",
-          "coins": [
-            "BTC",
-            "ETH",
-            "SOL"
-          ],
-          "compound": -0.8765,
-          "label": "BEARISH",
-          "confidence": 0.8765
-        },
-        {
-          "source": "Bitcoin Magazine",
-          "title": "Bitcoin: The Fed Stole Christmas",
-          "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=HZxDYo7v8Co\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/HZxDYo7v8Co/hqdefault.jpg\" /><span>&#9654;</span></a></div><hr style=\"border: 0; border-top: 1px solid #eee; margin-bottom: 20px;\" /><p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/bitcoin-the-fed-stole-christmas-HZxDYo7v8Co.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas\" rel=\"nofollow\">Bitcoin: The Fed Stole Christmas</a></p>\n<p>BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas\" rel=\"nofollow\">Bitcoin: The Fed Stole Christmas</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/patrickgreen\" rel=\"nofollow\">Patrick Green</a>.</p>",
-          "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
-          "published": "2026-12-25T14:00:05+00:00",
+          "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/11/Coinbase-Launches-ChatGPT-Plugin-for-Trading-Bitcoin-Stocks-and-Derivatives-.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit\" rel=\"nofollow\">Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals</a></p>\n<p>Coinbase said a deposit processing bug let attackers take \u201ca small amount\u201d of its corporate cash on Christmas Day, while on-chain trackers counted $80 million to $86 million in withdrawals.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit\" rel=\"nofollow\">Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
+          "published": "2026-12-28T16:03:41+00:00",
           "coins": [
             "BTC"
           ],
-          "compound": -0.6369,
+          "compound": -0.8316,
           "label": "BEARISH",
-          "confidence": 0.6369
+          "confidence": 0.8316
         }
       ],
       "no_news": false
     },
     "XRP": {
-      "article_count": 4,
-      "avg_compound": 0.1714,
+      "article_count": 3,
+      "avg_compound": 0.1152,
       "overall": "BULLISH",
-      "bullish": 3,
+      "bullish": 2,
       "bearish": 1,
       "neutral": 0,
       "top_articles": [
@@ -181,93 +215,18 @@
           "confidence": 0.5445
         },
         {
-          "source": "CoinDesk",
-          "title": "Ripple brings forward XRP\u2019s quantum security upgrade with March 2027 vote target",
-          "summary": "",
-          "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
-          "published": "2026-12-25T11:30:00+00:00",
+          "source": "TheBlock",
+          "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+          "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+          "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+          "published": "2026-12-24T17:01:02+00:00",
           "coins": [
-            "XRP"
-          ],
-          "compound": 0.34,
-          "label": "BULLISH",
-          "confidence": 0.34
-        }
-      ],
-      "no_news": false
-    },
-    "SOL": {
-      "article_count": 4,
-      "avg_compound": 0.0766,
-      "overall": "BULLISH",
-      "bullish": 3,
-      "bearish": 1,
-      "neutral": 0,
-      "top_articles": [
-        {
-          "source": "Bitcoin Magazine",
-          "title": "Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a></p>\n<p>Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations, while arguing that the security risk does not invalidate the digital asset thesis.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin\" rel=\"nofollow\">Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
-          "published": "2026-12-23T17:15:00+00:00",
-          "coins": [
-            "BTC",
-            "ETH",
+            "XRP",
             "SOL"
           ],
-          "compound": -0.8765,
-          "label": "BEARISH",
-          "confidence": 0.8765
-        },
-        {
-          "source": "Decrypt",
-          "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-          "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
-          "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-          "published": "2026-12-23T12:40:51+00:00",
-          "coins": [
-            "SOL"
-          ],
-          "compound": 0.4588,
+          "compound": 0.3182,
           "label": "BULLISH",
-          "confidence": 0.4588
-        },
-        {
-          "source": "Decrypt",
-          "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-          "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
-          "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-          "published": "2026-12-24T14:01:03+00:00",
-          "coins": [
-            "SOL"
-          ],
-          "compound": 0.4059,
-          "label": "BULLISH",
-          "confidence": 0.4059
-        }
-      ],
-      "no_news": false
-    },
-    "ADA": {
-      "article_count": 1,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "top_articles": [
-        {
-          "source": "CoinDesk",
-          "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-          "summary": "",
-          "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
-          "published": "2026-12-25T09:37:58+00:00",
-          "coins": [
-            "ADA"
-          ],
-          "compound": 0.0,
-          "label": "NEUTRAL",
-          "confidence": 0.0
+          "confidence": 0.3182
         }
       ],
       "no_news": false
@@ -334,6 +293,16 @@
         }
       ],
       "no_news": false
+    },
+    "ADA": {
+      "article_count": 0,
+      "avg_compound": 0.0,
+      "overall": "NEUTRAL",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [],
+      "no_news": true
     },
     "AVAX": {
       "article_count": 0,
@@ -448,17 +417,6 @@
   },
   "uncategorised": [
     {
-      "source": "TheBlock",
-      "title": "One Token Is a Third of Tokenized Commodities",
-      "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares have [\u2026]",
-      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
-      "published": "2026-12-24T17:00:00+00:00",
-      "coins": [],
-      "compound": 0.91,
-      "label": "BULLISH",
-      "confidence": 0.91
-    },
-    {
       "source": "Decrypt",
       "title": "The Best AI Large Language Models of 2026",
       "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants.",
@@ -468,6 +426,17 @@
       "compound": 0.8658,
       "label": "BULLISH",
       "confidence": 0.8658
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+      "summary": "",
+      "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+      "published": "2026-12-28T07:07:51+00:00",
+      "coins": [],
+      "compound": -0.8581,
+      "label": "BEARISH",
+      "confidence": 0.8581
     },
     {
       "source": "Decrypt",
@@ -492,17 +461,6 @@
       "confidence": 0.7184
     },
     {
-      "source": "Decrypt",
-      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-      "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
-      "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-      "published": "2026-12-23T13:16:26+00:00",
-      "coins": [],
-      "compound": 0.5984,
-      "label": "BULLISH",
-      "confidence": 0.5984
-    },
-    {
       "source": "TheBlock",
       "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
       "summary": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
@@ -525,6 +483,17 @@
       "confidence": 0.5267
     },
     {
+      "source": "Decrypt",
+      "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+      "summary": "In 2026, quantum computers got more reliable and estimates for cracking modern cryptography fell sharply, pushing crypto to prepare.",
+      "url": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
+      "published": "2026-12-28T15:01:03+00:00",
+      "coins": [],
+      "compound": 0.4939,
+      "label": "BULLISH",
+      "confidence": 0.4939
+    },
+    {
       "source": "CoinDesk",
       "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
       "summary": "",
@@ -534,17 +503,6 @@
       "compound": -0.4588,
       "label": "BEARISH",
       "confidence": 0.4588
-    },
-    {
-      "source": "TheBlock",
-      "title": "Asia\u2019s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
-      "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
-      "published": "2026-12-24T14:01:02+00:00",
-      "coins": [],
-      "compound": 0.4215,
-      "label": "BULLISH",
-      "confidence": 0.4215
     },
     {
       "source": "Decrypt",
@@ -647,6 +605,17 @@
     },
     {
       "source": "Decrypt",
+      "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+      "summary": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year.",
+      "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+      "published": "2026-12-28T12:01:03+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "Decrypt",
       "title": "The Year in Gaming 2026: AI Changes the Game",
       "summary": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't.",
       "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
@@ -669,10 +638,21 @@
     },
     {
       "source": "TheBlock",
-      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
-      "summary": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
-      "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
-      "published": "2026-12-24T08:25:11+00:00",
+      "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+      "summary": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+      "published": "2026-12-28T09:51:23+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "TheBlock",
+      "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+      "summary": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
+      "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+      "published": "2026-12-28T09:45:58+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
