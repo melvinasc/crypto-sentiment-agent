@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:02:41.404297+00:00",
+  "generated_at": "2026-12-28T05:53:56.309616+00:00",
   "total_articles": 55,
   "coins": {
     "ETH": {
@@ -55,57 +55,6 @@
       ],
       "no_news": false
     },
-    "XRP": {
-      "article_count": 3,
-      "avg_compound": 0.41,
-      "overall": "BULLISH",
-      "bullish": 3,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [
-        {
-          "source": "Decrypt",
-          "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-          "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
-          "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-          "published": "2026-12-26T17:01:03+00:00",
-          "coins": [
-            "XRP"
-          ],
-          "compound": 0.5719,
-          "label": "BULLISH",
-          "confidence": 0.5719
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Ripple brings forward XRP\u2019s quantum security upgrade with March 2027 vote target",
-          "summary": "",
-          "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
-          "published": "2026-12-25T11:30:00+00:00",
-          "coins": [
-            "XRP"
-          ],
-          "compound": 0.34,
-          "label": "BULLISH",
-          "confidence": 0.34
-        },
-        {
-          "source": "TheBlock",
-          "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-          "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
-          "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-          "published": "2026-12-24T17:01:02+00:00",
-          "coins": [
-            "XRP",
-            "SOL"
-          ],
-          "compound": 0.3182,
-          "label": "BULLISH",
-          "confidence": 0.3182
-        }
-      ],
-      "no_news": false
-    },
     "USDT": {
       "article_count": 2,
       "avg_compound": -0.3185,
@@ -146,12 +95,12 @@
       "no_news": false
     },
     "BTC": {
-      "article_count": 25,
-      "avg_compound": -0.316,
+      "article_count": 24,
+      "avg_compound": -0.3067,
       "overall": "BEARISH",
-      "bullish": 2,
-      "bearish": 16,
-      "neutral": 7,
+      "bullish": 3,
+      "bearish": 15,
+      "neutral": 6,
       "top_articles": [
         {
           "source": "Decrypt",
@@ -193,6 +142,56 @@
           "compound": -0.6369,
           "label": "BEARISH",
           "confidence": 0.6369
+        }
+      ],
+      "no_news": false
+    },
+    "XRP": {
+      "article_count": 4,
+      "avg_compound": 0.1714,
+      "overall": "BULLISH",
+      "bullish": 3,
+      "bearish": 1,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "Decrypt",
+          "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+          "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+          "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+          "published": "2026-12-26T17:01:03+00:00",
+          "coins": [
+            "XRP"
+          ],
+          "compound": 0.5719,
+          "label": "BULLISH",
+          "confidence": 0.5719
+        },
+        {
+          "source": "CoinDesk",
+          "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+          "summary": "",
+          "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+          "published": "2026-12-28T05:31:28+00:00",
+          "coins": [
+            "XRP"
+          ],
+          "compound": -0.5445,
+          "label": "BEARISH",
+          "confidence": 0.5445
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Ripple brings forward XRP\u2019s quantum security upgrade with March 2027 vote target",
+          "summary": "",
+          "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+          "published": "2026-12-25T11:30:00+00:00",
+          "coins": [
+            "XRP"
+          ],
+          "compound": 0.34,
+          "label": "BULLISH",
+          "confidence": 0.34
         }
       ],
       "no_news": false
@@ -505,6 +504,17 @@
     },
     {
       "source": "TheBlock",
+      "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+      "summary": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+      "published": "2026-12-28T02:09:09+00:00",
+      "coins": [],
+      "compound": -0.5267,
+      "label": "BEARISH",
+      "confidence": 0.5267
+    },
+    {
+      "source": "TheBlock",
       "title": "UAE \u2018spy sheikh\u2019 gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
       "summary": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
       "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
@@ -663,17 +673,6 @@
       "summary": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
       "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
       "published": "2026-12-24T08:25:11+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
-      "source": "TheBlock",
-      "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
-      "summary": "Crypto sanctions hit record levels in 2026 as illicit financial networks are starting to overlap.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
-      "published": "2026-12-23T21:12:47+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
