@@ -1,38 +1,14 @@
 {
-  "generated_at": "2026-12-29T23:23:27.102988+00:00",
+  "generated_at": "2026-12-30T05:55:58.258260+00:00",
   "total_articles": 55,
   "coins": {
-    "XRP": {
-      "article_count": 1,
-      "avg_compound": -0.5445,
-      "overall": "BEARISH",
-      "bullish": 0,
-      "bearish": 1,
-      "neutral": 0,
-      "top_articles": [
-        {
-          "source": "CoinDesk",
-          "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-          "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
-          "published": "2026-12-28T05:31:28+00:00",
-          "coins": [
-            "XRP"
-          ],
-          "compound": -0.5445,
-          "label": "BEARISH",
-          "confidence": 0.5445
-        }
-      ],
-      "no_news": false
-    },
     "BNB": {
-      "article_count": 2,
-      "avg_compound": 0.2202,
+      "article_count": 1,
+      "avg_compound": 0.4404,
       "overall": "BULLISH",
       "bullish": 1,
       "bearish": 0,
-      "neutral": 1,
+      "neutral": 0,
       "top_articles": [
         {
           "source": "Bitcoin Magazine",
@@ -47,31 +23,68 @@
           "compound": 0.4404,
           "label": "BULLISH",
           "confidence": 0.4404
-        },
+        }
+      ],
+      "no_news": false
+    },
+    "USDT": {
+      "article_count": 1,
+      "avg_compound": -0.3182,
+      "overall": "BEARISH",
+      "bullish": 0,
+      "bearish": 1,
+      "neutral": 0,
+      "top_articles": [
         {
-          "source": "TheBlock",
-          "title": "North Korean hackers breached two Binance executives\u2019 computers before separate group stole $6.3 billion: WSJ",
-          "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-          "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-          "published": "2026-12-26T19:09:56+00:00",
+          "source": "CoinDesk",
+          "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+          "summary": "",
+          "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+          "published": "2026-12-29T11:15:28+00:00",
           "coins": [
-            "BNB",
-            "USDT"
+            "USDT",
+            "BTC"
           ],
-          "compound": 0.0,
-          "label": "NEUTRAL",
-          "confidence": 0.0
+          "compound": -0.3182,
+          "label": "BEARISH",
+          "confidence": 0.3182
+        }
+      ],
+      "no_news": false
+    },
+    "DOGE": {
+      "article_count": 1,
+      "avg_compound": -0.296,
+      "overall": "BEARISH",
+      "bullish": 0,
+      "bearish": 1,
+      "neutral": 0,
+      "top_articles": [
+        {
+          "source": "CoinDesk",
+          "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+          "summary": "",
+          "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+          "published": "2026-12-30T05:04:37+00:00",
+          "coins": [
+            "DOGE",
+            "ETH",
+            "SOL"
+          ],
+          "compound": -0.296,
+          "label": "BEARISH",
+          "confidence": 0.296
         }
       ],
       "no_news": false
     },
     "BTC": {
-      "article_count": 25,
-      "avg_compound": -0.1896,
+      "article_count": 26,
+      "avg_compound": -0.1854,
       "overall": "BEARISH",
       "bullish": 6,
       "bearish": 12,
-      "neutral": 7,
+      "neutral": 8,
       "top_articles": [
         {
           "source": "Bitcoin Magazine",
@@ -115,9 +128,9 @@
       ],
       "no_news": false
     },
-    "USDT": {
+    "SOL": {
       "article_count": 2,
-      "avg_compound": -0.1591,
+      "avg_compound": -0.148,
       "overall": "BEARISH",
       "bullish": 0,
       "bearish": 1,
@@ -125,27 +138,29 @@
       "top_articles": [
         {
           "source": "CoinDesk",
-          "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+          "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
           "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
-          "published": "2026-12-29T11:15:28+00:00",
+          "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+          "published": "2026-12-30T05:04:37+00:00",
           "coins": [
-            "USDT",
-            "BTC"
+            "DOGE",
+            "ETH",
+            "SOL"
           ],
-          "compound": -0.3182,
+          "compound": -0.296,
           "label": "BEARISH",
-          "confidence": 0.3182
+          "confidence": 0.296
         },
         {
-          "source": "TheBlock",
-          "title": "North Korean hackers breached two Binance executives\u2019 computers before separate group stole $6.3 billion: WSJ",
-          "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-          "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-          "published": "2026-12-26T19:09:56+00:00",
+          "source": "CoinDesk",
+          "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+          "summary": "",
+          "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+          "published": "2026-12-29T05:10:02+00:00",
           "coins": [
-            "BNB",
-            "USDT"
+            "BTC",
+            "ETH",
+            "SOL"
           ],
           "compound": 0.0,
           "label": "NEUTRAL",
@@ -155,11 +170,11 @@
       "no_news": false
     },
     "ETH": {
-      "article_count": 5,
-      "avg_compound": -0.1176,
+      "article_count": 6,
+      "avg_compound": -0.1473,
       "overall": "BEARISH",
       "bullish": 1,
-      "bearish": 2,
+      "bearish": 3,
       "neutral": 2,
       "top_articles": [
         {
@@ -190,12 +205,14 @@
         },
         {
           "source": "CoinDesk",
-          "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+          "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
           "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
-          "published": "2026-12-28T10:20:49+00:00",
+          "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+          "published": "2026-12-30T05:04:37+00:00",
           "coins": [
-            "ETH"
+            "DOGE",
+            "ETH",
+            "SOL"
           ],
           "compound": -0.296,
           "label": "BEARISH",
@@ -204,7 +221,7 @@
       ],
       "no_news": false
     },
-    "SOL": {
+    "XRP": {
       "article_count": 1,
       "avg_compound": 0.0,
       "overall": "NEUTRAL",
@@ -214,14 +231,13 @@
       "top_articles": [
         {
           "source": "CoinDesk",
-          "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+          "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
           "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
-          "published": "2026-12-29T05:10:02+00:00",
+          "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+          "published": "2026-12-30T05:47:16+00:00",
           "coins": [
             "BTC",
-            "ETH",
-            "SOL"
+            "XRP"
           ],
           "compound": 0.0,
           "label": "NEUTRAL",
@@ -251,16 +267,6 @@
       "no_news": true
     },
     "DAI": {
-      "article_count": 0,
-      "avg_compound": 0.0,
-      "overall": "NEUTRAL",
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "top_articles": [],
-      "no_news": true
-    },
-    "DOGE": {
       "article_count": 0,
       "avg_compound": 0.0,
       "overall": "NEUTRAL",
@@ -374,15 +380,15 @@
       "confidence": 0.9618
     },
     {
-      "source": "CoinDesk",
-      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
-      "published": "2026-12-28T07:07:51+00:00",
+      "source": "TheBlock",
+      "title": "Massachusetts judge holds firm, denies Kalshi\u2019s bid to dismiss state\u2019s sports betting lawsuit",
+      "summary": "A judge denied Kalshi\u2019s motion to dismiss the state\u2019s complaint, which alleges the platform illegally offered sports betting.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+      "published": "2026-12-30T01:07:39+00:00",
       "coins": [],
-      "compound": -0.8581,
+      "compound": -0.8316,
       "label": "BEARISH",
-      "confidence": 0.8581
+      "confidence": 0.8316
     },
     {
       "source": "TheBlock",
