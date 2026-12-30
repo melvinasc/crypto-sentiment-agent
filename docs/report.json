@@ -1,105 +1,107 @@
 {
-  "generated_at": "2026-12-30T14:00:23.186959+00:00",
+  "generated_at": "2026-12-30T23:56:12.092171+00:00",
   "total_articles": 55,
   "coins": {
-    "BNB": {
-      "article_count": 1,
-      "avg_compound": 0.4404,
-      "overall": "BULLISH",
-      "bullish": 1,
-      "bearish": 0,
-      "neutral": 0,
+    "SOL": {
+      "article_count": 5,
+      "avg_compound": -0.4489,
+      "overall": "BEARISH",
+      "bullish": 0,
+      "bearish": 4,
+      "neutral": 1,
       "top_articles": [
         {
           "source": "Bitcoin Magazine",
-          "title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/South-Koreas-NIS-Puts-North-Koreas-2026-Crypto-Thefts-at-Record-6.96-Billion-as-Binance-Hack-Dominates.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026\" rel=\"nofollow\">North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns</a></p>\n<p>South Korea\u2019s intelligence agency said North Korea took 9.3 trillion won from overseas crypto firms, including Binance, to evade international sanctions.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026\" rel=\"nofollow\">North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
-          "published": "2026-12-29T13:00:54+00:00",
+          "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss\" rel=\"nofollow\">Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing</a></p>\n<p>Coinbase said an attacker used a flaw in its Solana deposit processing to make fake deposits across 54 accounts, and that the attacker had tested the method since May 2025.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss\" rel=\"nofollow\">Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+          "published": "2026-12-30T16:16:26+00:00",
           "coins": [
             "BTC",
-            "BNB"
+            "SOL"
           ],
-          "compound": 0.4404,
-          "label": "BULLISH",
-          "confidence": 0.4404
+          "compound": -0.9648,
+          "label": "BEARISH",
+          "confidence": 0.9648
+        },
+        {
+          "source": "Decrypt",
+          "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+          "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
+          "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+          "published": "2026-12-30T16:36:58+00:00",
+          "coins": [
+            "SOL"
+          ],
+          "compound": -0.8555,
+          "label": "BEARISH",
+          "confidence": 0.8555
+        },
+        {
+          "source": "CoinDesk",
+          "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+          "summary": "",
+          "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+          "published": "2026-12-30T05:04:37+00:00",
+          "coins": [
+            "DOGE",
+            "ETH",
+            "SOL"
+          ],
+          "compound": -0.296,
+          "label": "BEARISH",
+          "confidence": 0.296
         }
       ],
       "no_news": false
     },
-    "USDT": {
-      "article_count": 1,
-      "avg_compound": -0.3182,
+    "BTC": {
+      "article_count": 18,
+      "avg_compound": -0.2425,
       "overall": "BEARISH",
-      "bullish": 0,
-      "bearish": 1,
-      "neutral": 0,
+      "bullish": 5,
+      "bearish": 10,
+      "neutral": 3,
       "top_articles": [
         {
-          "source": "CoinDesk",
-          "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-          "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
-          "published": "2026-12-29T11:15:28+00:00",
+          "source": "Bitcoin Magazine",
+          "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss\" rel=\"nofollow\">Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing</a></p>\n<p>Coinbase said an attacker used a flaw in its Solana deposit processing to make fake deposits across 54 accounts, and that the attacker had tested the method since May 2025.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss\" rel=\"nofollow\">Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+          "published": "2026-12-30T16:16:26+00:00",
           "coins": [
-            "USDT",
+            "BTC",
+            "SOL"
+          ],
+          "compound": -0.9648,
+          "label": "BEARISH",
+          "confidence": 0.9648
+        },
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2025/12/Bitcoin-Price-Fights-For-90000-Despite-Fed-Rate-Cuts.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600\" rel=\"nofollow\">Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom</a></p>\n<p>The bitcoin price traded near $48,600 Wednesday morning after an overnight bounce from $47,640.41, leaving bitcoin 44.5% lower for 2026 after a December sell-off driven by cryptography fears.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600\" rel=\"nofollow\">Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
+          "published": "2026-12-30T13:57:01+00:00",
+          "coins": [
             "BTC"
           ],
-          "compound": -0.3182,
+          "compound": -0.9601,
           "label": "BEARISH",
-          "confidence": 0.3182
-        }
-      ],
-      "no_news": false
-    },
-    "DOGE": {
-      "article_count": 1,
-      "avg_compound": -0.296,
-      "overall": "BEARISH",
-      "bullish": 0,
-      "bearish": 1,
-      "neutral": 0,
-      "top_articles": [
+          "confidence": 0.9601
+        },
         {
-          "source": "CoinDesk",
-          "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-          "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-          "published": "2026-12-30T05:04:37+00:00",
+          "source": "Bitcoin Magazine",
+          "title": "India\u2019s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
+          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Indias-Parliamentary-Finance-Committee-Says-Country-Is-Not-Ready-for-Comprehensive-Crypto-Regulation-Urges-Review-of-30-Tax.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax\" rel=\"nofollow\">India\u2019s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax</a></p>\n<p>India's Standing Committee on Finance presented its report on virtual digital assets to Parliament on Tuesday and asked the tax board to assess the 30% tax and 1% TDS.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax\" rel=\"nofollow\">India\u2019s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
+          "url": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
+          "published": "2026-12-29T19:50:17+00:00",
           "coins": [
-            "DOGE",
-            "ETH",
-            "SOL"
+            "BTC"
           ],
-          "compound": -0.296,
+          "compound": -0.8674,
           "label": "BEARISH",
-          "confidence": 0.296
-        }
-      ],
-      "no_news": false
-    },
-    "SOL": {
-      "article_count": 1,
-      "avg_compound": -0.296,
-      "overall": "BEARISH",
-      "bullish": 0,
-      "bearish": 1,
-      "neutral": 0,
-      "top_articles": [
-        {
-          "source": "CoinDesk",
-          "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-          "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-          "published": "2026-12-30T05:04:37+00:00",
-          "coins": [
-            "DOGE",
-            "ETH",
-            "SOL"
-          ],
-          "compound": -0.296,
-          "label": "BEARISH",
-          "confidence": 0.296
+          "confidence": 0.8674
         }
       ],
       "no_news": false
@@ -142,62 +144,53 @@
       ],
       "no_news": false
     },
-    "BTC": {
-      "article_count": 22,
-      "avg_compound": -0.1962,
+    "DOGE": {
+      "article_count": 2,
+      "avg_compound": -0.212,
       "overall": "BEARISH",
-      "bullish": 6,
-      "bearish": 11,
-      "neutral": 5,
+      "bullish": 0,
+      "bearish": 2,
+      "neutral": 0,
       "top_articles": [
         {
-          "source": "Bitcoin Magazine",
-          "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Putin-Signs-Law-Making-Illegal-Crypto-Mining-in-Russia-a-Crime-With-Prison-Terms-of-Up-to-Five-Years.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min\" rel=\"nofollow\">Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years</a></p>\n<p>Putin signed a law on Dec. 28 setting criminal penalties for unregistered crypto miners and mining infrastructure operators, with an effective date of Jan. 7, 2027.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min\" rel=\"nofollow\">Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
-          "published": "2026-12-29T13:45:00+00:00",
+          "source": "CoinDesk",
+          "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+          "summary": "",
+          "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+          "published": "2026-12-30T05:04:37+00:00",
           "coins": [
-            "BTC"
+            "DOGE",
+            "ETH",
+            "SOL"
           ],
-          "compound": -0.9876,
+          "compound": -0.296,
           "label": "BEARISH",
-          "confidence": 0.9876
+          "confidence": 0.296
         },
         {
-          "source": "Bitcoin Magazine",
-          "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2025/12/Bitcoin-Price-Fights-For-90000-Despite-Fed-Rate-Cuts.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600\" rel=\"nofollow\">Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom</a></p>\n<p>The bitcoin price traded near $48,600 Wednesday morning after an overnight bounce from $47,640.41, leaving bitcoin 44.5% lower for 2026 after a December sell-off driven by cryptography fears.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600\" rel=\"nofollow\">Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
-          "published": "2026-12-30T13:57:01+00:00",
+          "source": "Decrypt",
+          "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+          "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
+          "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+          "published": "2026-12-30T17:01:02+00:00",
           "coins": [
-            "BTC"
+            "DOGE",
+            "ETH",
+            "SOL"
           ],
-          "compound": -0.9601,
+          "compound": -0.128,
           "label": "BEARISH",
-          "confidence": 0.9601
-        },
-        {
-          "source": "Bitcoin Magazine",
-          "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
-          "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Mining-Difficulty-Falls-5.94-to-126.67-Trillion-Locking-In-Its-First-Annual-Decline-on-Record.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to\" rel=\"nofollow\">Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record</a></p>\n<p>Bitcoin\u2019s mining difficulty fell 5.94% to 126.67 trillion on Sunday, leaving it 14.6% below its 2025 close with one adjustment left before the year ends in January.</p>\n<p>This post <a href=\"https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to\" rel=\"nofollow\">Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record</a> first appeared on <a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a> and is written by <a href=\"https://bitcoinmagazine.com/authors/micahzimmerman\" rel=\"nofollow\">Micah Zimmerman</a>.</p>",
-          "url": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
-          "published": "2026-12-28T17:36:00+00:00",
-          "coins": [
-            "BTC"
-          ],
-          "compound": -0.8885,
-          "label": "BEARISH",
-          "confidence": 0.8885
+          "confidence": 0.128
         }
       ],
       "no_news": false
     },
     "ETH": {
-      "article_count": 4,
-      "avg_compound": -0.147,
+      "article_count": 6,
+      "avg_compound": -0.1987,
       "overall": "BEARISH",
       "bullish": 1,
-      "bearish": 2,
+      "bearish": 4,
       "neutral": 1,
       "top_articles": [
         {
@@ -214,6 +207,19 @@
           "confidence": 0.7506
         },
         {
+          "source": "TheBlock",
+          "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+          "summary": "Antonio Sanso said his team's AI-assisted cryptanalysis now outperforms the standard method to crack the P-521 curve, with P-256 still under development.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+          "published": "2026-12-30T15:40:48+00:00",
+          "coins": [
+            "ETH"
+          ],
+          "compound": -0.4767,
+          "label": "BEARISH",
+          "confidence": 0.4767
+        },
+        {
           "source": "Decrypt",
           "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
           "summary": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak\u2014pivoting to share buybacks and staking yield.",
@@ -225,21 +231,6 @@
           "compound": 0.4588,
           "label": "BULLISH",
           "confidence": 0.4588
-        },
-        {
-          "source": "CoinDesk",
-          "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-          "summary": "",
-          "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-          "published": "2026-12-30T05:04:37+00:00",
-          "coins": [
-            "DOGE",
-            "ETH",
-            "SOL"
-          ],
-          "compound": -0.296,
-          "label": "BEARISH",
-          "confidence": 0.296
         }
       ],
       "no_news": false
@@ -255,6 +246,16 @@
       "no_news": true
     },
     "AVAX": {
+      "article_count": 0,
+      "avg_compound": 0.0,
+      "overall": "NEUTRAL",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [],
+      "no_news": true
+    },
+    "BNB": {
       "article_count": 0,
       "avg_compound": 0.0,
       "overall": "NEUTRAL",
@@ -363,6 +364,16 @@
       "neutral": 0,
       "top_articles": [],
       "no_news": true
+    },
+    "USDT": {
+      "article_count": 0,
+      "avg_compound": 0.0,
+      "overall": "NEUTRAL",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "top_articles": [],
+      "no_news": true
     }
   },
   "uncategorised": [
@@ -376,6 +387,17 @@
       "compound": -0.9618,
       "label": "BEARISH",
       "confidence": 0.9618
+    },
+    {
+      "source": "TheBlock",
+      "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+      "summary": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+      "published": "2026-12-30T19:13:50+00:00",
+      "coins": [],
+      "compound": -0.9251,
+      "label": "BEARISH",
+      "confidence": 0.9251
     },
     {
       "source": "TheBlock",
@@ -412,14 +434,14 @@
     },
     {
       "source": "Decrypt",
-      "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
-      "summary": "China\u2019s 81-article bill would set safety rules from development through deployment, leaving open how far developers\u2019 responsibilities extend once someone overseas downloads and modifies a model like DeepSeek\u2019s V4 Pro.",
-      "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
-      "published": "2026-12-28T20:29:52+00:00",
+      "title": "An Anonymous GitHub User May Have Solved One of Math\u2019s Biggest Problems With Claude",
+      "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic\u2019s Claude having a hand in the proof.",
+      "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+      "published": "2026-12-30T18:46:04+00:00",
       "coins": [],
-      "compound": 0.7906,
+      "compound": 0.6488,
       "label": "BULLISH",
-      "confidence": 0.7906
+      "confidence": 0.6488
     },
     {
       "source": "TheBlock",
@@ -434,13 +456,13 @@
     },
     {
       "source": "Decrypt",
-      "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-      "summary": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those requests apart.",
-      "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
-      "published": "2026-12-28T22:12:01+00:00",
+      "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
+      "summary": "SpaceX reportedly cut off employees\u2019 access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
+      "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+      "published": "2026-12-30T17:46:32+00:00",
       "coins": [],
-      "compound": 0.6124,
-      "label": "BULLISH",
+      "compound": -0.6124,
+      "label": "BEARISH",
       "confidence": 0.6124
     },
     {
@@ -463,17 +485,6 @@
       "coins": [],
       "compound": 0.5267,
       "label": "BULLISH",
-      "confidence": 0.5267
-    },
-    {
-      "source": "TheBlock",
-      "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
-      "summary": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
-      "published": "2026-12-28T02:09:09+00:00",
-      "coins": [],
-      "compound": -0.5267,
-      "label": "BEARISH",
       "confidence": 0.5267
     },
     {
@@ -522,28 +533,6 @@
     },
     {
       "source": "CoinDesk",
-      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-      "summary": "",
-      "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
-      "published": "2026-12-29T15:36:05+00:00",
-      "coins": [],
-      "compound": 0.3818,
-      "label": "BULLISH",
-      "confidence": 0.3818
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-      "summary": "",
-      "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
-      "published": "2026-12-29T07:05:23+00:00",
-      "coins": [],
-      "compound": -0.3818,
-      "label": "BEARISH",
-      "confidence": 0.3818
-    },
-    {
-      "source": "CoinDesk",
       "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
       "summary": "",
       "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
@@ -563,6 +552,17 @@
       "compound": 0.296,
       "label": "BULLISH",
       "confidence": 0.296
+    },
+    {
+      "source": "CoinDesk",
+      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+      "summary": "",
+      "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+      "published": "2026-12-30T19:32:04+00:00",
+      "coins": [],
+      "compound": -0.2732,
+      "label": "BEARISH",
+      "confidence": 0.2732
     },
     {
       "source": "CoinDesk",
@@ -587,6 +587,17 @@
       "confidence": 0.2263
     },
     {
+      "source": "TheBlock",
+      "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+      "summary": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+      "published": "2026-12-30T17:22:18+00:00",
+      "coins": [],
+      "compound": 0.2023,
+      "label": "BULLISH",
+      "confidence": 0.2023
+    },
+    {
       "source": "Decrypt",
       "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
       "summary": "Stablecoin rules took shape and regulators stepped in, but crypto's market structure bill stalled in the Senate before the midterms.",
@@ -596,6 +607,39 @@
       "compound": -0.09,
       "label": "BEARISH",
       "confidence": 0.09
+    },
+    {
+      "source": "Decrypt",
+      "title": "Meta\u2019s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+      "summary": "Alexandr Wang called humans \u201cso stupid\u201d and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative",
+      "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+      "published": "2026-12-30T20:56:52+00:00",
+      "coins": [],
+      "compound": 0.0516,
+      "label": "BULLISH",
+      "confidence": 0.0516
+    },
+    {
+      "source": "CoinDesk",
+      "title": "New York says new stablecoin regime meets GENIUS Act standards",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+      "published": "2026-12-30T16:47:55+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+      "summary": "",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
+      "published": "2026-12-30T15:00:53+00:00",
+      "coins": [],
+      "compound": 0.0,
+      "label": "NEUTRAL",
+      "confidence": 0.0
     },
     {
       "source": "CoinDesk",
@@ -620,17 +664,6 @@
       "confidence": 0.0
     },
     {
-      "source": "CoinDesk",
-      "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
-      "published": "2026-12-29T06:55:28+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
       "source": "Decrypt",
       "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
       "summary": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto's biggest thefts. Here's who they are and how they work.",
@@ -642,44 +675,11 @@
       "confidence": 0.0
     },
     {
-      "source": "Decrypt",
-      "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-      "summary": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the \u201cexperiment\u201d after developers uncovered the hidden Windows device checks.",
-      "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-      "published": "2026-12-28T18:56:30+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
       "source": "TheBlock",
       "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
       "summary": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
       "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
       "published": "2026-12-29T09:17:57+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
-      "source": "TheBlock",
-      "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
-      "summary": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
-      "published": "2026-12-28T09:51:23+00:00",
-      "coins": [],
-      "compound": 0.0,
-      "label": "NEUTRAL",
-      "confidence": 0.0
-    },
-    {
-      "source": "TheBlock",
-      "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
-      "summary": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
-      "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
-      "published": "2026-12-28T09:45:58+00:00",
       "coins": [],
       "compound": 0.0,
       "label": "NEUTRAL",
